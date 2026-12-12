@@ -1,0 +1,712 @@
+year,scope,occ,title,report_hires,report_exits,effective_hires,effective_exits,report_hires_per_exit,effective_hires_per_exit
+2024,OPM-covered workforce,,All covered occupations (including unknown),226926,155370,224716,152446,1.460552,1.47407
+2024,Large occupational group,0006,Correctional Institution Administration,14,91,14,91,0.153846,0.153846
+2024,Large occupational group,0007,Correctional Officer,2161,851,2163,845,2.539365,2.559763
+2024,Large occupational group,0018,Safety and Occupational Health Management,351,346,345,336,1.014451,1.026786
+2024,Large occupational group,0020,Community Planning,125,42,124,40,2.97619,3.1
+2024,Large occupational group,0025,Park Ranger,2203,1858,2209,1825,1.185684,1.210411
+2024,Large occupational group,0028,Environmental Protection Specialist,469,291,460,284,1.611684,1.619718
+2024,Large occupational group,0060,Chaplain,202,188,196,184,1.074468,1.065217
+2024,Large occupational group,0080,Security Administration,1727,1006,1707,989,1.7167,1.725986
+2024,Large occupational group,0081,Fire Protection and Prevention,945,600,949,598,1.575,1.586957
+2024,Large occupational group,0083,Police,1754,1319,1742,1289,1.329795,1.351435
+2024,Large occupational group,0085,Security Guard,1043,683,1048,676,1.527086,1.550296
+2024,Large occupational group,0086,Security Clerical and Assistance,486,413,479,411,1.176755,1.16545
+2024,Large occupational group,0089,Emergency Management Specialist,1398,1208,1393,1178,1.157285,1.182513
+2024,Large occupational group,0101,Social Science,1839,834,1817,826,2.205036,2.199758
+2024,Large occupational group,0102,Social Science Aid and Technician,386,332,375,327,1.162651,1.146789
+2024,Large occupational group,0105,Social Insurance Administration,419,1011,391,997,0.414441,0.392177
+2024,Large occupational group,0107,Health Insurance Administration,94,86,94,85,1.093023,1.105882
+2024,Large occupational group,0110,Economist,347,182,324,177,1.906593,1.830508
+2024,Large occupational group,0130,Foreign Affairs,532,254,523,244,2.094488,2.143443
+2024,Large occupational group,0132,Intelligence,1271,722,1279,709,1.760388,1.803949
+2024,Large occupational group,0150,Geography,83,37,83,37,2.243243,2.243243
+2024,Large occupational group,0180,Psychology,1619,1209,1582,1205,1.339123,1.312863
+2024,Large occupational group,0185,Social Work,2590,1734,2567,1728,1.493656,1.485532
+2024,Large occupational group,0186,Social Services Aid and Assistant,172,132,172,133,1.30303,1.293233
+2024,Large occupational group,0188,Recreation Specialist,54,62,53,62,0.870968,0.854839
+2024,Large occupational group,0193,Archeology,208,85,209,81,2.447059,2.580247
+2024,Large occupational group,0201,Human Resources Management,2396,1743,2322,1708,1.374641,1.359485
+2024,Large occupational group,0203,Human Resources Assistance,1569,923,1560,904,1.699892,1.725664
+2024,Large occupational group,0260,Equal Employment Opportunity,231,151,222,151,1.529801,1.470199
+2024,Large occupational group,0301,Miscellaneous Administration and Program,8625,6536,8501,6397,1.319614,1.328904
+2024,Large occupational group,0303,Miscellaneous Clerk and Assistant,9017,6999,8926,6632,1.288327,1.345899
+2024,Large occupational group,0305,Mail and File,195,207,189,205,0.942029,0.921951
+2024,Large occupational group,0306,Government Information Specialist,157,108,152,107,1.453704,1.420561
+2024,Large occupational group,0308,Records and Information Management,78,45,77,43,1.733333,1.790698
+2024,Large occupational group,0318,Secretary,879,632,873,624,1.390823,1.399038
+2024,Large occupational group,0326,Office Automation Clerical and Assistance,269,208,270,205,1.293269,1.317073
+2024,Large occupational group,0340,Program Management,623,942,625,930,0.661359,0.672043
+2024,Large occupational group,0341,Administrative Officer,407,452,399,444,0.900442,0.898649
+2024,Large occupational group,0342,Support Services Administration,168,121,166,119,1.38843,1.394958
+2024,Large occupational group,0343,Management and Program Analysis,5141,3411,5087,3360,1.507183,1.513988
+2024,Large occupational group,0344,Management and Program Clerical and Assistance,483,273,484,266,1.769231,1.819549
+2024,Large occupational group,0346,Logistics Management,1406,1171,1415,1147,1.200683,1.233653
+2024,Large occupational group,0391,Telecommunications,343,291,340,281,1.178694,1.209964
+2024,Large occupational group,0399,Administration and Office Support Student Trainee,3013,2184,3008,2140,1.379579,1.405607
+2024,Large occupational group,0401,General Natural Resources Management and Biological Sciences,2204,1004,2187,989,2.195219,2.211325
+2024,Large occupational group,0403,Microbiology,86,93,85,90,0.924731,0.944444
+2024,Large occupational group,0404,Biological Science Technician,3010,2307,3009,2204,1.304725,1.365245
+2024,Large occupational group,0408,Ecology,78,43,77,41,1.813953,1.878049
+2024,Large occupational group,0457,Soil Conservation,228,178,226,171,1.280899,1.321637
+2024,Large occupational group,0460,Forestry,95,66,94,65,1.439394,1.446154
+2024,Large occupational group,0482,Fish Biology,104,87,104,83,1.195402,1.253012
+2024,Large occupational group,0486,Wildlife Biology,77,71,73,71,1.084507,1.028169
+2024,Large occupational group,0501,Financial Administration and Program,1807,1278,1785,1267,1.413928,1.40884
+2024,Large occupational group,0503,Financial Clerical and Assistance,1402,854,1394,840,1.641686,1.659524
+2024,Large occupational group,0505,Financial Management,26,50,25,49,0.52,0.510204
+2024,Large occupational group,0510,Accounting,621,422,595,412,1.471564,1.444175
+2024,Large occupational group,0511,Auditing,664,455,657,452,1.459341,1.45354
+2024,Large occupational group,0512,Internal Revenue Agent,3213,456,3209,452,7.046053,7.099558
+2024,Large occupational group,0525,Accounting Technician,557,335,552,327,1.662687,1.688073
+2024,Large occupational group,0544,Civilian Pay,166,72,165,72,2.305556,2.291667
+2024,Large occupational group,0545,Military Pay,198,108,200,107,1.833333,1.869159
+2024,Large occupational group,0560,Budget Analysis,883,591,866,576,1.494078,1.503472
+2024,Large occupational group,0570,Financial Institution Examining,500,322,496,320,1.552795,1.55
+2024,Large occupational group,0592,Tax Examining,2598,1101,2581,1085,2.359673,2.378802
+2024,Large occupational group,0601,General Health Science,1574,1052,1563,1040,1.496198,1.502885
+2024,Large occupational group,0602,Medical Officer,3164,2530,3136,2505,1.250593,1.251896
+2024,Large occupational group,0603,Physician Assistant,354,237,351,236,1.493671,1.487288
+2024,Large occupational group,0610,Nurse,7640,6215,7600,6170,1.229284,1.231767
+2024,Large occupational group,0620,Practical Nurse,1255,1355,1240,1341,0.926199,0.924683
+2024,Large occupational group,0621,Nursing Assistant,1379,1471,1357,1462,0.937458,0.928181
+2024,Large occupational group,0622,Medical Supply Aide and Technician,307,259,305,258,1.185328,1.182171
+2024,Large occupational group,0630,Dietitian and Nutritionist,360,251,355,251,1.434263,1.414343
+2024,Large occupational group,0631,Occupational Therapist,177,116,175,114,1.525862,1.535088
+2024,Large occupational group,0633,Physical Therapist,305,172,295,170,1.773256,1.735294
+2024,Large occupational group,0636,Rehabilitation Therapy Assistant,103,90,101,89,1.144444,1.134831
+2024,Large occupational group,0638,Recreation/creative Arts Therapist,49,50,49,50,0.98,0.98
+2024,Large occupational group,0640,Health Aid and Technician,1389,1349,1381,1331,1.029652,1.037566
+2024,Large occupational group,0644,Medical Technologist,452,364,442,361,1.241758,1.224377
+2024,Large occupational group,0645,Medical Technician,395,323,392,321,1.22291,1.221184
+2024,Large occupational group,0647,Diagnostic Radiologic Technologist,408,304,400,296,1.342105,1.351351
+2024,Large occupational group,0649,Medical Instrument Technician,290,252,286,251,1.150794,1.139442
+2024,Large occupational group,0660,Pharmacist,1320,762,1309,754,1.732283,1.736074
+2024,Large occupational group,0661,Pharmacy Technician,602,434,602,426,1.387097,1.413146
+2024,Large occupational group,0662,Optometrist,296,220,294,217,1.345455,1.354839
+2024,Large occupational group,0665,Speech Pathology and Audiology,282,234,285,234,1.205128,1.217949
+2024,Large occupational group,0671,Health System Specialist,447,403,444,401,1.109181,1.107232
+2024,Large occupational group,0675,Medical Records Technician,474,361,470,359,1.313019,1.309192
+2024,Large occupational group,0679,Medical Support Assistance,4170,2976,4152,2951,1.40121,1.406981
+2024,Large occupational group,0680,Dental Officer,336,299,336,296,1.123746,1.135135
+2024,Large occupational group,0681,Dental Assistant,433,256,430,249,1.691406,1.726908
+2024,Large occupational group,0685,Public Health Program Specialist,323,270,324,269,1.196296,1.204461
+2024,Large occupational group,0690,Industrial Hygiene,109,99,103,98,1.10101,1.05102
+2024,Large occupational group,0696,Consumer Safety,194,86,193,86,2.255814,2.244186
+2024,Large occupational group,0701,Veterinary Medical Science,99,108,98,105,0.916667,0.933333
+2024,Large occupational group,0801,General Engineering,2201,1402,2156,1386,1.5699,1.555556
+2024,Large occupational group,0802,Engineering Technical,1182,809,1171,798,1.461063,1.467419
+2024,Large occupational group,0806,Materials Engineering,71,51,71,49,1.392157,1.44898
+2024,Large occupational group,0808,Architecture,203,98,198,96,2.071429,2.0625
+2024,Large occupational group,0809,Construction Control Technical,169,108,169,107,1.564815,1.579439
+2024,Large occupational group,0810,Civil Engineering,921,490,914,486,1.879592,1.880658
+2024,Large occupational group,0819,Environmental Engineering,180,148,175,147,1.216216,1.190476
+2024,Large occupational group,0828,Construction Analyst,46,65,48,70,0.707692,0.685714
+2024,Large occupational group,0830,Mechanical Engineering,1058,475,1050,471,2.227368,2.229299
+2024,Large occupational group,0840,Nuclear Engineering,284,105,284,105,2.704762,2.704762
+2024,Large occupational group,0850,Electrical Engineering,462,206,464,205,2.242718,2.263415
+2024,Large occupational group,0854,Computer Engineering,299,184,292,183,1.625,1.595628
+2024,Large occupational group,0855,Electronics Engineering,710,673,708,673,1.054978,1.052006
+2024,Large occupational group,0856,Electronics Technical,468,370,465,362,1.264865,1.28453
+2024,Large occupational group,0858,Bioengineering & Biomedical Engineering,101,30,102,30,3.366667,3.4
+2024,Large occupational group,0861,Aerospace Engineering,631,329,621,328,1.917933,1.893293
+2024,Large occupational group,0895,Industrial Engineering Technical,9,35,9,35,0.257143,0.257143
+2024,Large occupational group,0899,Engineering and Architecture Student Trainee,1808,925,1806,911,1.954595,1.982437
+2024,Large occupational group,0901,General Legal and Kindred Administration,1105,800,1055,791,1.38125,1.333755
+2024,Large occupational group,0905,General Attorney,3202,2018,3023,1986,1.58672,1.522155
+2024,Large occupational group,0930,Hearings and Appeals,561,106,441,105,5.292453,4.2
+2024,Large occupational group,0935,Administrative Law Judge,8,70,6,71,0.114286,0.084507
+2024,Large occupational group,0950,Paralegal Specialist,498,510,492,507,0.976471,0.970414
+2024,Large occupational group,0962,Contact Representative,6825,3414,6766,3366,1.999121,2.010101
+2024,Large occupational group,0963,Legal Instruments Examining,203,59,201,59,3.440678,3.40678
+2024,Large occupational group,0967,Passport and Visa Examining,338,105,315,100,3.219048,3.15
+2024,Large occupational group,0986,Legal Assistance,417,310,402,303,1.345161,1.326733
+2024,Large occupational group,0991,Worker's Compensation Claims Examining,31,37,29,36,0.837838,0.805556
+2024,Large occupational group,0996,Veterans Claims Examining,2163,876,2101,873,2.469178,2.406644
+2024,Large occupational group,0998,Claims Assistance and Examining,20,82,21,80,0.243902,0.2625
+2024,Large occupational group,1001,General Arts and Information,362,277,361,273,1.306859,1.322344
+2024,Large occupational group,1035,Public Affairs,774,418,764,410,1.851675,1.863415
+2024,Large occupational group,1082,Writing and Editing,95,63,96,62,1.507937,1.548387
+2024,Large occupational group,1083,Technical Writing and Editing,78,46,79,45,1.695652,1.755556
+2024,Large occupational group,1084,Visual Information,133,82,130,77,1.621951,1.688312
+2024,Large occupational group,1101,General Business and Industry,3030,1869,3007,1839,1.621188,1.635128
+2024,Large occupational group,1102,Contracting,3623,1390,3544,1361,2.606475,2.603968
+2024,Large occupational group,1105,Purchasing,276,233,274,233,1.184549,1.175966
+2024,Large occupational group,1109,Grants Management,401,115,399,112,3.486957,3.5625
+2024,Large occupational group,1144,Commissary Management,6,63,6,56,0.095238,0.107143
+2024,Large occupational group,1150,Industrial Specialist,41,44,41,43,0.931818,0.953488
+2024,Large occupational group,1152,Production Control,346,390,347,384,0.887179,0.903646
+2024,Large occupational group,1160,Financial Analysis,112,44,105,43,2.545455,2.44186
+2024,Large occupational group,1165,Loan Specialist,632,560,640,557,1.128571,1.149013
+2024,Large occupational group,1169,Internal Revenue Officer,550,209,541,208,2.631579,2.600962
+2024,Large occupational group,1170,Realty,278,179,273,175,1.553073,1.56
+2024,Large occupational group,1173,Housing Management,203,134,202,132,1.514925,1.530303
+2024,Large occupational group,1176,Building Management,81,59,79,59,1.372881,1.338983
+2024,Large occupational group,1224,Patent Examining,1191,401,1192,396,2.970075,3.010101
+2024,Large occupational group,1301,General Physical Science,823,424,812,417,1.941038,1.947242
+2024,Large occupational group,1310,Physics,158,109,157,109,1.449541,1.440367
+2024,Large occupational group,1311,Physical Science Technician,255,137,256,133,1.861314,1.924812
+2024,Large occupational group,1315,Hydrology,95,88,93,87,1.079545,1.068966
+2024,Large occupational group,1316,Hydrologic Technician,217,167,216,166,1.299401,1.301205
+2024,Large occupational group,1320,Chemistry,259,205,259,202,1.263415,1.282178
+2024,Large occupational group,1340,Meteorology,86,88,85,87,0.977273,0.977011
+2024,Large occupational group,1350,Geology,83,80,79,79,1.0375,1.0
+2024,Large occupational group,1421,Archives Technician,237,101,234,101,2.346535,2.316832
+2024,Large occupational group,1515,Operations Research,475,225,477,222,2.111111,2.148649
+2024,Large occupational group,1520,Mathematics,70,42,68,42,1.666667,1.619048
+2024,Large occupational group,1529,Mathematical Statistics,125,60,127,60,2.083333,2.116667
+2024,Large occupational group,1530,Statistics,272,119,250,118,2.285714,2.118644
+2024,Large occupational group,1550,Computer Science,1084,418,1077,416,2.593301,2.588942
+2024,Large occupational group,1560,Data Science Series,411,32,410,32,12.84375,12.8125
+2024,Large occupational group,1601,"Equipment Facilities, and Services",267,259,266,255,1.030888,1.043137
+2024,Large occupational group,1640,Facility Operations Services,242,177,239,174,1.367232,1.373563
+2024,Large occupational group,1670,Equipment Services,303,276,301,272,1.097826,1.106618
+2024,Large occupational group,1701,General Education and Training,2189,1500,2239,1480,1.459333,1.512838
+2024,Large occupational group,1702,Education and Training Technician,1389,1019,1378,1004,1.363101,1.37251
+2024,Large occupational group,1710,Education and Vocational Training,692,635,694,614,1.089764,1.130293
+2024,Large occupational group,1712,Training Instruction,1113,748,1109,738,1.487968,1.50271
+2024,Large occupational group,1750,Instructional Systems,195,115,195,112,1.695652,1.741071
+2024,Large occupational group,1801,"General Inspection, Investigation, Enforcement, and Compliance Series",3071,1630,2936,1594,1.884049,1.841907
+2024,Large occupational group,1802,Compliance Inspection and Support,7374,4108,7347,4027,1.795034,1.824435
+2024,Large occupational group,1805,Investigative Analysis,169,55,158,55,3.072727,2.872727
+2024,Large occupational group,1810,General Investigation,290,131,281,129,2.21374,2.178295
+2024,Large occupational group,1811,Criminal Investigation,2037,2009,2029,1964,1.013937,1.033096
+2024,Large occupational group,1822,Mine Safety and Health Inspection Series,85,73,85,71,1.164384,1.197183
+2024,Large occupational group,1825,Aviation Safety,261,214,265,212,1.219626,1.25
+2024,Large occupational group,1849,Wage and Hour Investigation Series,28,50,28,49,0.56,0.571429
+2024,Large occupational group,1862,Consumer Safety Inspection,245,238,244,230,1.029412,1.06087
+2024,Large occupational group,1889,Import Compliance Series,84,30,84,29,2.8,2.896552
+2024,Large occupational group,1895,Customs and Border Protection,1071,567,1073,551,1.888889,1.947368
+2024,Large occupational group,1896,Border Patrol Enforcement Series,903,517,905,518,1.746615,1.747104
+2024,Large occupational group,1910,Quality Assurance,508,508,504,487,1.0,1.034908
+2024,Large occupational group,1980,Agricultural Commodity Grading,133,137,130,122,0.970803,1.065574
+2024,Large occupational group,2001,General Supply,301,235,296,231,1.280851,1.281385
+2024,Large occupational group,2003,Supply Program Management,449,347,448,332,1.293948,1.349398
+2024,Large occupational group,2005,Supply Clerical and Technician,1256,1053,1248,1032,1.192783,1.209302
+2024,Large occupational group,2010,Inventory Management,274,320,274,307,0.85625,0.892508
+2024,Large occupational group,2091,Sales Store Clerical,694,433,688,416,1.602771,1.653846
+2024,Large occupational group,2101,Transportation Specialist,637,467,651,459,1.364026,1.418301
+2024,Large occupational group,2102,Transportation Clerk and Assistant,404,271,404,259,1.490775,1.559846
+2024,Large occupational group,2130,Traffic Management,106,102,104,100,1.039216,1.04
+2024,Large occupational group,2150,Transportation Operations,132,122,130,119,1.081967,1.092437
+2024,Large occupational group,2151,Dispatching,330,223,328,219,1.479821,1.497717
+2024,Large occupational group,2152,Air Traffic Control,1756,1128,1758,1128,1.556738,1.558511
+2024,Large occupational group,2181,Aircraft Operation,366,439,365,427,0.833713,0.854801
+2024,Large occupational group,2210,Information Technology Management,7832,4217,7662,4128,1.857244,1.856105
+2024,Large occupational group,2604,Electronics Mechanic,327,230,325,227,1.421739,1.431718
+2024,Large occupational group,2606,Electronic Industrial Controls Mechanic,89,67,88,67,1.328358,1.313433
+2024,Large occupational group,2610,Electronic Integrated Systems Mechanic,240,275,238,271,0.872727,0.878229
+2024,Large occupational group,2805,Electrician,466,275,466,271,1.694545,1.719557
+2024,Large occupational group,2810,High Voltage Electrician,138,92,136,92,1.5,1.478261
+2024,Large occupational group,2892,Aircraft Electrician,183,166,180,160,1.10241,1.125
+2024,Large occupational group,3414,Machining,244,194,245,191,1.257732,1.282723
+2024,Large occupational group,3502,Laboring,1201,862,1201,812,1.393271,1.479064
+2024,Large occupational group,3566,Custodial Working,1820,1876,1796,1859,0.970149,0.966111
+2024,Large occupational group,3703,Welding,222,138,222,135,1.608696,1.644444
+2024,Large occupational group,3806,Sheet Metal Mechanic,566,407,565,404,1.390663,1.398515
+2024,Large occupational group,3820,Shipfitting,98,49,98,49,2.0,2.0
+2024,Large occupational group,4102,Painting,378,229,378,223,1.650655,1.695067
+2024,Large occupational group,4204,Pipefitting,253,165,252,164,1.533333,1.536585
+2024,Large occupational group,4352,Composite/plastic Fabricating,87,88,86,87,0.988636,0.988506
+2024,Large occupational group,4607,Carpentry,103,80,103,81,1.2875,1.271605
+2024,Large occupational group,4701,Misc General Maintenance & Operations Work,139,174,139,172,0.798851,0.80814
+2024,Large occupational group,4742,Utility Systems Repairing-operating,157,115,154,113,1.365217,1.362832
+2024,Large occupational group,4749,Maintenance Mechanic,1864,1392,1856,1352,1.33908,1.372781
+2024,Large occupational group,5210,Rigging,139,105,139,99,1.32381,1.40404
+2024,Large occupational group,5306,Air Conditioning Equipment Mechanic,248,128,249,128,1.9375,1.945312
+2024,Large occupational group,5334,Marine Machinery Mechanic,267,154,263,152,1.733766,1.730263
+2024,Large occupational group,5352,Industrial Equipment Mechanic,59,45,58,45,1.311111,1.288889
+2024,Large occupational group,5378,Powered Support Systems Mechanic,179,174,179,168,1.028736,1.065476
+2024,Large occupational group,5426,Lock and Dam Operating,114,68,115,67,1.676471,1.716418
+2024,Large occupational group,5703,Motor Vehicle Operating,566,474,552,467,1.194093,1.182013
+2024,Large occupational group,5716,Engineering Equipment Operating,272,240,270,234,1.133333,1.153846
+2024,Large occupational group,5801,Misc Transportation/mobile Equipmt Maintne,895,766,897,750,1.168407,1.196
+2024,Large occupational group,5803,Heavy Mobile Equipment Mechanic,485,421,495,418,1.152019,1.184211
+2024,Large occupational group,5823,Automotive Mechanic,95,68,96,65,1.397059,1.476923
+2024,Large occupational group,6901,Misc Warehousing and Stock Handling,324,211,321,202,1.535545,1.589109
+2024,Large occupational group,6904,Tools and Parts Attending,169,88,170,86,1.920455,1.976744
+2024,Large occupational group,6907,Materials Handler,809,543,807,526,1.489871,1.534221
+2024,Large occupational group,6910,Materials Expediting,115,75,114,73,1.533333,1.561644
+2024,Large occupational group,6912,Materials Examining and Identifying,219,128,220,124,1.710938,1.774194
+2024,Large occupational group,6914,Store Working,491,368,487,352,1.334239,1.383523
+2024,Large occupational group,7404,Cooking,273,323,276,322,0.845201,0.857143
+2024,Large occupational group,7407,Meatcutting,63,82,63,80,0.768293,0.7875
+2024,Large occupational group,7408,Food Service Working,997,799,995,792,1.24781,1.256313
+2024,Large occupational group,8602,Aircraft Engine Mechanic,169,272,170,264,0.621324,0.643939
+2024,Large occupational group,8801,Miscellaneous Aircraft Overhaul,44,112,43,110,0.392857,0.390909
+2024,Large occupational group,8852,Aircraft Mechanic,1265,1046,1263,1013,1.209369,1.246792
+2024,Large occupational group,WFIRE,Wildland Fire Management and Forestry Technician (0456 + 0462 combined),8117,4929,8139,4838,1.646784,1.682307
+2025,OPM-covered workforce,,All covered occupations (including unknown),92916,295218,100120,318915,0.314737,0.313939
+2025,Large occupational group,0006,Correctional Institution Administration,5,218,4,217,0.022936,0.018433
+2025,Large occupational group,0007,Correctional Officer,1212,1393,1233,1395,0.870065,0.883871
+2025,Large occupational group,0018,Safety and Occupational Health Management,125,657,129,676,0.190259,0.190828
+2025,Large occupational group,0020,Community Planning,19,243,19,261,0.078189,0.072797
+2025,Large occupational group,0025,Park Ranger,1617,1130,1664,1619,1.430973,1.027795
+2025,Large occupational group,0028,Environmental Protection Specialist,115,892,118,929,0.128924,0.127018
+2025,Large occupational group,0060,Chaplain,82,186,95,193,0.44086,0.492228
+2025,Large occupational group,0080,Security Administration,577,2170,603,2261,0.265899,0.266696
+2025,Large occupational group,0081,Fire Protection and Prevention,403,693,420,715,0.58153,0.587413
+2025,Large occupational group,0083,Police,1055,1449,1092,1512,0.728088,0.722222
+2025,Large occupational group,0085,Security Guard,349,709,356,744,0.492243,0.478495
+2025,Large occupational group,0086,Security Clerical and Assistance,131,546,140,577,0.239927,0.242634
+2025,Large occupational group,0089,Emergency Management Specialist,386,1625,394,1735,0.237538,0.227089
+2025,Large occupational group,0101,Social Science,484,2226,493,2303,0.21743,0.214069
+2025,Large occupational group,0102,Social Science Aid and Technician,123,280,128,304,0.439286,0.421053
+2025,Large occupational group,0105,Social Insurance Administration,3,2511,3,2545,0.001195,0.001179
+2025,Large occupational group,0107,Health Insurance Administration,62,454,61,496,0.136564,0.122984
+2025,Large occupational group,0110,Economist,40,879,44,905,0.045506,0.048619
+2025,Large occupational group,0130,Foreign Affairs,187,1171,211,1260,0.159693,0.16746
+2025,Large occupational group,0132,Intelligence,452,1305,468,1378,0.34636,0.339623
+2025,Large occupational group,0150,Geography,25,135,25,141,0.185185,0.177305
+2025,Large occupational group,0180,Psychology,1186,1775,1267,1829,0.668169,0.692728
+2025,Large occupational group,0185,Social Work,1475,2318,1635,2415,0.636324,0.677019
+2025,Large occupational group,0186,Social Services Aid and Assistant,52,148,54,152,0.351351,0.355263
+2025,Large occupational group,0188,Recreation Specialist,15,111,15,116,0.135135,0.12931
+2025,Large occupational group,0193,Archeology,42,230,42,238,0.182609,0.176471
+2025,Large occupational group,0201,Human Resources Management,609,5675,620,6023,0.107313,0.102939
+2025,Large occupational group,0203,Human Resources Assistance,322,1801,326,1875,0.17879,0.173867
+2025,Large occupational group,0260,Equal Employment Opportunity,39,604,42,643,0.06457,0.065319
+2025,Large occupational group,0301,Miscellaneous Administration and Program,4862,21032,5086,21820,0.231172,0.233089
+2025,Large occupational group,0303,Miscellaneous Clerk and Assistant,3450,9769,3530,10428,0.353158,0.338512
+2025,Large occupational group,0305,Mail and File,28,334,30,354,0.083832,0.084746
+2025,Large occupational group,0306,Government Information Specialist,26,420,25,469,0.061905,0.053305
+2025,Large occupational group,0308,Records and Information Management,18,167,19,181,0.107784,0.104972
+2025,Large occupational group,0318,Secretary,210,1326,209,1422,0.158371,0.146976
+2025,Large occupational group,0326,Office Automation Clerical and Assistance,45,360,42,376,0.125,0.111702
+2025,Large occupational group,0340,Program Management,341,2935,374,3150,0.116184,0.11873
+2025,Large occupational group,0341,Administrative Officer,110,1459,113,1532,0.075394,0.07376
+2025,Large occupational group,0342,Support Services Administration,28,387,28,433,0.072351,0.064665
+2025,Large occupational group,0343,Management and Program Analysis,1139,15585,1175,16701,0.073083,0.070355
+2025,Large occupational group,0344,Management and Program Clerical and Assistance,90,774,93,920,0.116279,0.101087
+2025,Large occupational group,0346,Logistics Management,415,2298,419,2389,0.180592,0.175387
+2025,Large occupational group,0391,Telecommunications,100,500,99,522,0.2,0.189655
+2025,Large occupational group,0399,Administration and Office Support Student Trainee,404,1166,404,1186,0.346484,0.340641
+2025,Large occupational group,0401,General Natural Resources Management and Biological Sciences,398,3690,401,3777,0.107859,0.106169
+2025,Large occupational group,0403,Microbiology,15,193,16,201,0.07772,0.079602
+2025,Large occupational group,0404,Biological Science Technician,1116,2019,1170,2324,0.552749,0.503442
+2025,Large occupational group,0408,Ecology,10,194,10,200,0.051546,0.05
+2025,Large occupational group,0457,Soil Conservation,45,617,45,625,0.072934,0.072
+2025,Large occupational group,0460,Forestry,10,186,11,193,0.053763,0.056995
+2025,Large occupational group,0482,Fish Biology,18,282,17,285,0.06383,0.059649
+2025,Large occupational group,0486,Wildlife Biology,13,212,17,216,0.061321,0.078704
+2025,Large occupational group,0501,Financial Administration and Program,401,3943,408,4448,0.101699,0.091727
+2025,Large occupational group,0503,Financial Clerical and Assistance,627,1570,632,1852,0.399363,0.341253
+2025,Large occupational group,0505,Financial Management,12,216,14,225,0.055556,0.062222
+2025,Large occupational group,0510,Accounting,128,1611,126,1678,0.079454,0.075089
+2025,Large occupational group,0511,Auditing,188,1568,189,1604,0.119898,0.11783
+2025,Large occupational group,0512,Internal Revenue Agent,462,3191,463,3563,0.144782,0.129947
+2025,Large occupational group,0525,Accounting Technician,160,754,163,787,0.212202,0.207116
+2025,Large occupational group,0544,Civilian Pay,39,186,38,192,0.209677,0.197917
+2025,Large occupational group,0545,Military Pay,49,208,50,214,0.235577,0.233645
+2025,Large occupational group,0560,Budget Analysis,205,2105,215,2213,0.097387,0.097153
+2025,Large occupational group,0570,Financial Institution Examining,16,939,17,940,0.017039,0.018085
+2025,Large occupational group,0592,Tax Examining,275,3970,278,4491,0.06927,0.061902
+2025,Large occupational group,0601,General Health Science,458,2900,497,2985,0.157931,0.166499
+2025,Large occupational group,0602,Medical Officer,1897,3670,2029,3873,0.516894,0.523883
+2025,Large occupational group,0603,Physician Assistant,204,304,228,328,0.671053,0.695122
+2025,Large occupational group,0610,Nurse,4256,8174,4596,8585,0.520675,0.535352
+2025,Large occupational group,0620,Practical Nurse,872,1617,976,1695,0.53927,0.575811
+2025,Large occupational group,0621,Nursing Assistant,1019,1375,1164,1466,0.741091,0.793997
+2025,Large occupational group,0622,Medical Supply Aide and Technician,201,296,226,309,0.679054,0.731392
+2025,Large occupational group,0630,Dietitian and Nutritionist,261,411,285,420,0.635036,0.678571
+2025,Large occupational group,0631,Occupational Therapist,95,148,104,152,0.641892,0.684211
+2025,Large occupational group,0633,Physical Therapist,208,242,220,257,0.859504,0.856031
+2025,Large occupational group,0636,Rehabilitation Therapy Assistant,41,102,46,106,0.401961,0.433962
+2025,Large occupational group,0638,Recreation/creative Arts Therapist,17,102,18,107,0.166667,0.168224
+2025,Large occupational group,0640,Health Aid and Technician,721,1291,773,1371,0.558482,0.563822
+2025,Large occupational group,0644,Medical Technologist,236,340,276,361,0.694118,0.764543
+2025,Large occupational group,0645,Medical Technician,182,281,200,303,0.647687,0.660066
+2025,Large occupational group,0647,Diagnostic Radiologic Technologist,230,382,250,400,0.602094,0.625
+2025,Large occupational group,0649,Medical Instrument Technician,189,300,215,324,0.63,0.66358
+2025,Large occupational group,0660,Pharmacist,838,1079,908,1109,0.776645,0.818756
+2025,Large occupational group,0661,Pharmacy Technician,332,528,359,547,0.628788,0.656307
+2025,Large occupational group,0662,Optometrist,231,244,240,247,0.946721,0.97166
+2025,Large occupational group,0665,Speech Pathology and Audiology,233,278,250,286,0.838129,0.874126
+2025,Large occupational group,0671,Health System Specialist,157,786,169,804,0.199746,0.210199
+2025,Large occupational group,0675,Medical Records Technician,169,623,185,653,0.271268,0.283308
+2025,Large occupational group,0679,Medical Support Assistance,2233,3600,2509,3811,0.620278,0.658357
+2025,Large occupational group,0680,Dental Officer,289,361,313,368,0.800554,0.850543
+2025,Large occupational group,0681,Dental Assistant,230,273,256,288,0.842491,0.888889
+2025,Large occupational group,0685,Public Health Program Specialist,81,1407,88,1423,0.057569,0.061841
+2025,Large occupational group,0690,Industrial Hygiene,42,143,43,152,0.293706,0.282895
+2025,Large occupational group,0696,Consumer Safety,11,318,12,328,0.034591,0.036585
+2025,Large occupational group,0701,Veterinary Medical Science,29,296,32,304,0.097973,0.105263
+2025,Large occupational group,0801,General Engineering,591,3763,616,3942,0.157056,0.156266
+2025,Large occupational group,0802,Engineering Technical,291,1361,298,1416,0.213813,0.210452
+2025,Large occupational group,0806,Materials Engineering,23,96,25,99,0.239583,0.252525
+2025,Large occupational group,0808,Architecture,44,283,43,293,0.155477,0.146758
+2025,Large occupational group,0809,Construction Control Technical,32,186,31,194,0.172043,0.159794
+2025,Large occupational group,0810,Civil Engineering,195,1563,197,1649,0.12476,0.119466
+2025,Large occupational group,0819,Environmental Engineering,31,378,32,387,0.082011,0.082687
+2025,Large occupational group,0828,Construction Analyst,5,222,4,242,0.022523,0.016529
+2025,Large occupational group,0830,Mechanical Engineering,357,1307,358,1361,0.273145,0.263042
+2025,Large occupational group,0840,Nuclear Engineering,114,236,116,240,0.483051,0.483333
+2025,Large occupational group,0850,Electrical Engineering,131,554,132,582,0.236462,0.226804
+2025,Large occupational group,0854,Computer Engineering,67,484,67,501,0.13843,0.133733
+2025,Large occupational group,0855,Electronics Engineering,198,1501,207,1559,0.131912,0.132777
+2025,Large occupational group,0856,Electronics Technical,166,618,172,644,0.268608,0.267081
+2025,Large occupational group,0858,Bioengineering & Biomedical Engineering,45,96,47,101,0.46875,0.465347
+2025,Large occupational group,0861,Aerospace Engineering,227,797,232,818,0.284818,0.283619
+2025,Large occupational group,0895,Industrial Engineering Technical,3,82,3,83,0.036585,0.036145
+2025,Large occupational group,0899,Engineering and Architecture Student Trainee,162,910,154,924,0.178022,0.166667
+2025,Large occupational group,0901,General Legal and Kindred Administration,50,1124,46,1163,0.044484,0.039553
+2025,Large occupational group,0905,General Attorney,1699,8052,1821,8317,0.211003,0.218949
+2025,Large occupational group,0930,Hearings and Appeals,64,429,61,501,0.149184,0.121756
+2025,Large occupational group,0935,Administrative Law Judge,2,168,2,169,0.011905,0.011834
+2025,Large occupational group,0950,Paralegal Specialist,213,1233,205,1255,0.172749,0.163347
+2025,Large occupational group,0962,Contact Representative,719,8117,753,8536,0.08858,0.088215
+2025,Large occupational group,0963,Legal Instruments Examining,37,186,38,191,0.198925,0.198953
+2025,Large occupational group,0967,Passport and Visa Examining,89,96,98,110,0.927083,0.890909
+2025,Large occupational group,0986,Legal Assistance,105,608,106,626,0.172697,0.169329
+2025,Large occupational group,0991,Worker's Compensation Claims Examining,0,126,0,129,0.0,0.0
+2025,Large occupational group,0996,Veterans Claims Examining,21,1601,13,1641,0.013117,0.007922
+2025,Large occupational group,0998,Claims Assistance and Examining,1,162,1,176,0.006173,0.005682
+2025,Large occupational group,1001,General Arts and Information,54,1032,54,1053,0.052326,0.051282
+2025,Large occupational group,1035,Public Affairs,258,1685,265,1765,0.153116,0.150142
+2025,Large occupational group,1082,Writing and Editing,21,326,21,341,0.064417,0.061584
+2025,Large occupational group,1083,Technical Writing and Editing,11,204,11,211,0.053922,0.052133
+2025,Large occupational group,1084,Visual Information,58,282,56,302,0.205674,0.18543
+2025,Large occupational group,1101,General Business and Industry,608,5603,614,5856,0.108513,0.10485
+2025,Large occupational group,1102,Contracting,951,6081,983,6270,0.156389,0.156778
+2025,Large occupational group,1105,Purchasing,68,490,85,511,0.138776,0.166341
+2025,Large occupational group,1109,Grants Management,76,1006,79,1031,0.075547,0.076625
+2025,Large occupational group,1144,Commissary Management,0,89,0,95,0.0,0.0
+2025,Large occupational group,1150,Industrial Specialist,14,112,14,112,0.125,0.125
+2025,Large occupational group,1152,Production Control,136,535,139,550,0.254206,0.252727
+2025,Large occupational group,1160,Financial Analysis,9,276,9,285,0.032609,0.031579
+2025,Large occupational group,1165,Loan Specialist,37,1685,33,1698,0.021958,0.019435
+2025,Large occupational group,1169,Internal Revenue Officer,33,904,32,1090,0.036504,0.029358
+2025,Large occupational group,1170,Realty,62,669,63,704,0.092676,0.089489
+2025,Large occupational group,1173,Housing Management,61,221,66,229,0.276018,0.28821
+2025,Large occupational group,1176,Building Management,8,249,8,259,0.032129,0.030888
+2025,Large occupational group,1224,Patent Examining,625,712,642,714,0.877809,0.89916
+2025,Large occupational group,1301,General Physical Science,191,1353,191,1377,0.141168,0.138707
+2025,Large occupational group,1310,Physics,30,235,33,244,0.12766,0.135246
+2025,Large occupational group,1311,Physical Science Technician,99,244,99,261,0.405738,0.37931
+2025,Large occupational group,1315,Hydrology,9,249,11,257,0.036145,0.042802
+2025,Large occupational group,1316,Hydrologic Technician,29,223,31,230,0.130045,0.134783
+2025,Large occupational group,1320,Chemistry,60,492,69,513,0.121951,0.134503
+2025,Large occupational group,1340,Meteorology,17,276,17,279,0.061594,0.060932
+2025,Large occupational group,1350,Geology,24,167,24,173,0.143713,0.138728
+2025,Large occupational group,1421,Archives Technician,17,180,18,186,0.094444,0.096774
+2025,Large occupational group,1515,Operations Research,112,724,116,761,0.154696,0.152431
+2025,Large occupational group,1520,Mathematics,20,123,20,127,0.162602,0.15748
+2025,Large occupational group,1529,Mathematical Statistics,9,258,9,263,0.034884,0.034221
+2025,Large occupational group,1530,Statistics,40,726,36,752,0.055096,0.047872
+2025,Large occupational group,1550,Computer Science,208,1312,215,1352,0.158537,0.159024
+2025,Large occupational group,1560,Data Science Series,83,332,85,348,0.25,0.244253
+2025,Large occupational group,1601,"Equipment Facilities, and Services",106,469,125,485,0.226013,0.257732
+2025,Large occupational group,1640,Facility Operations Services,56,378,57,389,0.148148,0.14653
+2025,Large occupational group,1670,Equipment Services,66,512,68,530,0.128906,0.128302
+2025,Large occupational group,1701,General Education and Training,1087,1504,1351,1559,0.722739,0.866581
+2025,Large occupational group,1702,Education and Training Technician,619,1257,648,1325,0.492442,0.489057
+2025,Large occupational group,1710,Education and Vocational Training,470,769,513,776,0.611183,0.661082
+2025,Large occupational group,1712,Training Instruction,474,1306,476,1390,0.36294,0.342446
+2025,Large occupational group,1750,Instructional Systems,42,309,41,335,0.135922,0.122388
+2025,Large occupational group,1801,"General Inspection, Investigation, Enforcement, and Compliance Series",3340,3734,3821,4022,0.894483,0.950025
+2025,Large occupational group,1802,Compliance Inspection and Support,5496,5336,5602,5959,1.029985,0.940091
+2025,Large occupational group,1805,Investigative Analysis,88,241,89,261,0.365145,0.340996
+2025,Large occupational group,1810,General Investigation,54,337,57,341,0.160237,0.167155
+2025,Large occupational group,1811,Criminal Investigation,2517,2890,2673,2966,0.870934,0.901214
+2025,Large occupational group,1822,Mine Safety and Health Inspection Series,1,104,1,103,0.009615,0.009709
+2025,Large occupational group,1825,Aviation Safety,246,357,268,390,0.689076,0.687179
+2025,Large occupational group,1849,Wage and Hour Investigation Series,1,102,1,104,0.009804,0.009615
+2025,Large occupational group,1862,Consumer Safety Inspection,127,372,138,413,0.341398,0.33414
+2025,Large occupational group,1889,Import Compliance Series,72,68,72,70,1.058824,1.028571
+2025,Large occupational group,1895,Customs and Border Protection,1475,638,1503,641,2.311912,2.344774
+2025,Large occupational group,1896,Border Patrol Enforcement Series,1610,678,1634,693,2.374631,2.357864
+2025,Large occupational group,1910,Quality Assurance,198,736,205,771,0.269022,0.265888
+2025,Large occupational group,1980,Agricultural Commodity Grading,63,179,69,190,0.351955,0.363158
+2025,Large occupational group,2001,General Supply,127,382,129,401,0.332461,0.321696
+2025,Large occupational group,2003,Supply Program Management,90,506,91,536,0.177866,0.169776
+2025,Large occupational group,2005,Supply Clerical and Technician,392,1237,430,1301,0.316896,0.330515
+2025,Large occupational group,2010,Inventory Management,97,635,110,656,0.152756,0.167683
+2025,Large occupational group,2091,Sales Store Clerical,178,351,193,387,0.507123,0.498708
+2025,Large occupational group,2101,Transportation Specialist,479,840,510,876,0.570238,0.582192
+2025,Large occupational group,2102,Transportation Clerk and Assistant,108,502,112,537,0.215139,0.208566
+2025,Large occupational group,2130,Traffic Management,44,191,50,196,0.230366,0.255102
+2025,Large occupational group,2150,Transportation Operations,37,249,40,255,0.148594,0.156863
+2025,Large occupational group,2151,Dispatching,133,204,137,215,0.651961,0.637209
+2025,Large occupational group,2152,Air Traffic Control,1817,1336,1839,1398,1.36003,1.315451
+2025,Large occupational group,2181,Aircraft Operation,161,369,169,395,0.436314,0.427848
+2025,Large occupational group,2210,Information Technology Management,1963,13575,2012,14545,0.144604,0.138329
+2025,Large occupational group,2604,Electronics Mechanic,93,263,105,278,0.353612,0.377698
+2025,Large occupational group,2606,Electronic Industrial Controls Mechanic,18,72,18,76,0.25,0.236842
+2025,Large occupational group,2610,Electronic Integrated Systems Mechanic,98,242,132,250,0.404959,0.528
+2025,Large occupational group,2805,Electrician,131,280,175,296,0.467857,0.591216
+2025,Large occupational group,2810,High Voltage Electrician,21,77,25,80,0.272727,0.3125
+2025,Large occupational group,2892,Aircraft Electrician,49,119,66,122,0.411765,0.540984
+2025,Large occupational group,3414,Machining,83,184,92,188,0.451087,0.489362
+2025,Large occupational group,3502,Laboring,308,294,503,447,1.047619,1.12528
+2025,Large occupational group,3566,Custodial Working,871,1653,1384,1959,0.526921,0.706483
+2025,Large occupational group,3703,Welding,67,149,80,154,0.449664,0.519481
+2025,Large occupational group,3806,Sheet Metal Mechanic,158,384,174,400,0.411458,0.435
+2025,Large occupational group,3820,Shipfitting,35,66,40,66,0.530303,0.606061
+2025,Large occupational group,4102,Painting,85,259,102,263,0.328185,0.387833
+2025,Large occupational group,4204,Pipefitting,107,180,125,195,0.594444,0.641026
+2025,Large occupational group,4352,Composite/plastic Fabricating,18,48,22,51,0.375,0.431373
+2025,Large occupational group,4607,Carpentry,39,91,44,108,0.428571,0.407407
+2025,Large occupational group,4701,Misc General Maintenance & Operations Work,22,143,28,164,0.153846,0.170732
+2025,Large occupational group,4742,Utility Systems Repairing-operating,43,154,72,174,0.279221,0.413793
+2025,Large occupational group,4749,Maintenance Mechanic,858,928,1157,1509,0.924569,0.766733
+2025,Large occupational group,5210,Rigging,44,110,45,112,0.4,0.401786
+2025,Large occupational group,5306,Air Conditioning Equipment Mechanic,74,132,101,154,0.560606,0.655844
+2025,Large occupational group,5334,Marine Machinery Mechanic,110,169,121,175,0.650888,0.691429
+2025,Large occupational group,5352,Industrial Equipment Mechanic,15,58,20,61,0.258621,0.327869
+2025,Large occupational group,5378,Powered Support Systems Mechanic,51,173,64,179,0.294798,0.357542
+2025,Large occupational group,5426,Lock and Dam Operating,46,63,50,66,0.730159,0.757576
+2025,Large occupational group,5703,Motor Vehicle Operating,168,435,239,528,0.386207,0.452652
+2025,Large occupational group,5716,Engineering Equipment Operating,64,224,82,274,0.285714,0.29927
+2025,Large occupational group,5801,Misc Transportation/mobile Equipmt Maintne,296,726,352,763,0.407713,0.461337
+2025,Large occupational group,5803,Heavy Mobile Equipment Mechanic,158,341,202,356,0.463343,0.567416
+2025,Large occupational group,5823,Automotive Mechanic,24,77,28,87,0.311688,0.321839
+2025,Large occupational group,6901,Misc Warehousing and Stock Handling,173,208,304,210,0.831731,1.447619
+2025,Large occupational group,6904,Tools and Parts Attending,36,83,41,85,0.433735,0.482353
+2025,Large occupational group,6907,Materials Handler,275,545,489,569,0.504587,0.859402
+2025,Large occupational group,6910,Materials Expediting,43,49,45,51,0.877551,0.882353
+2025,Large occupational group,6912,Materials Examining and Identifying,85,151,140,152,0.562914,0.921053
+2025,Large occupational group,6914,Store Working,92,364,98,385,0.252747,0.254545
+2025,Large occupational group,7404,Cooking,118,327,186,366,0.360856,0.508197
+2025,Large occupational group,7407,Meatcutting,21,87,26,94,0.241379,0.276596
+2025,Large occupational group,7408,Food Service Working,573,766,916,914,0.748042,1.002188
+2025,Large occupational group,8602,Aircraft Engine Mechanic,41,176,58,180,0.232955,0.322222
+2025,Large occupational group,8801,Miscellaneous Aircraft Overhaul,10,86,10,91,0.116279,0.10989
+2025,Large occupational group,8852,Aircraft Mechanic,363,940,505,968,0.38617,0.521694
+2025,Large occupational group,WFIRE,Wildland Fire Management and Forestry Technician (0456 + 0462 combined),5138,4455,5295,4731,1.153311,1.119214
+2026,OPM-covered workforce,,All covered occupations (including unknown),168726,175591,155560,139157,0.960903,1.117874
+2026,Large occupational group,0006,Correctional Institution Administration,9,172,9,116,0.052326,0.077586
+2026,Large occupational group,0007,Correctional Officer,2861,1428,2790,1310,2.003501,2.129771
+2026,Large occupational group,0018,Safety and Occupational Health Management,261,403,251,287,0.647643,0.874564
+2026,Large occupational group,0020,Community Planning,21,47,21,34,0.446809,0.617647
+2026,Large occupational group,0025,Park Ranger,1994,1014,1946,950,1.966469,2.048421
+2026,Large occupational group,0028,Environmental Protection Specialist,127,448,119,290,0.283482,0.410345
+2026,Large occupational group,0060,Chaplain,210,163,197,154,1.288344,1.279221
+2026,Large occupational group,0080,Security Administration,1089,1094,1017,895,0.99543,1.136313
+2026,Large occupational group,0081,Fire Protection and Prevention,833,542,790,461,1.5369,1.713666
+2026,Large occupational group,0083,Police,1884,1126,1780,1016,1.673179,1.751969
+2026,Large occupational group,0085,Security Guard,796,444,756,374,1.792793,2.02139
+2026,Large occupational group,0086,Security Clerical and Assistance,307,329,278,280,0.933131,0.992857
+2026,Large occupational group,0089,Emergency Management Specialist,527,1314,514,1113,0.401065,0.461815
+2026,Large occupational group,0101,Social Science,1187,1060,1145,894,1.119811,1.280761
+2026,Large occupational group,0102,Social Science Aid and Technician,212,172,203,152,1.232558,1.335526
+2026,Large occupational group,0105,Social Insurance Administration,804,929,804,840,0.865447,0.957143
+2026,Large occupational group,0107,Health Insurance Administration,148,156,147,114,0.948718,1.289474
+2026,Large occupational group,0110,Economist,187,312,178,193,0.599359,0.92228
+2026,Large occupational group,0130,Foreign Affairs,144,263,121,191,0.547529,0.633508
+2026,Large occupational group,0132,Intelligence,705,839,642,675,0.840286,0.951111
+2026,Large occupational group,0150,Geography,13,32,12,27,0.40625,0.444444
+2026,Large occupational group,0180,Psychology,1615,1425,1524,1357,1.133333,1.123066
+2026,Large occupational group,0185,Social Work,2657,2023,2477,1888,1.313396,1.31197
+2026,Large occupational group,0186,Social Services Aid and Assistant,63,86,57,74,0.732558,0.77027
+2026,Large occupational group,0188,Recreation Specialist,31,71,31,57,0.43662,0.54386
+2026,Large occupational group,0193,Archeology,40,64,33,59,0.625,0.559322
+2026,Large occupational group,0201,Human Resources Management,1239,2318,1173,1665,0.534513,0.704505
+2026,Large occupational group,0203,Human Resources Assistance,597,611,569,498,0.977087,1.14257
+2026,Large occupational group,0260,Equal Employment Opportunity,77,207,72,137,0.371981,0.525547
+2026,Large occupational group,0301,Miscellaneous Administration and Program,5136,8613,4736,6769,0.596308,0.69966
+2026,Large occupational group,0303,Miscellaneous Clerk and Assistant,5962,5758,5685,4618,1.035429,1.231052
+2026,Large occupational group,0305,Mail and File,83,159,78,133,0.522013,0.586466
+2026,Large occupational group,0306,Government Information Specialist,54,151,54,102,0.357616,0.529412
+2026,Large occupational group,0308,Records and Information Management,32,89,30,62,0.359551,0.483871
+2026,Large occupational group,0318,Secretary,302,573,287,431,0.527051,0.665893
+2026,Large occupational group,0326,Office Automation Clerical and Assistance,50,107,47,78,0.46729,0.602564
+2026,Large occupational group,0340,Program Management,389,1500,349,999,0.259333,0.349349
+2026,Large occupational group,0341,Administrative Officer,183,579,175,424,0.316062,0.412736
+2026,Large occupational group,0342,Support Services Administration,40,151,36,95,0.264901,0.378947
+2026,Large occupational group,0343,Management and Program Analysis,2149,5235,2044,3525,0.410506,0.579858
+2026,Large occupational group,0344,Management and Program Clerical and Assistance,64,281,54,173,0.227758,0.312139
+2026,Large occupational group,0346,Logistics Management,764,1379,724,970,0.554025,0.746392
+2026,Large occupational group,0391,Telecommunications,180,295,174,222,0.610169,0.783784
+2026,Large occupational group,0399,Administration and Office Support Student Trainee,673,377,652,349,1.785146,1.868195
+2026,Large occupational group,0401,General Natural Resources Management and Biological Sciences,580,1241,552,988,0.467365,0.558704
+2026,Large occupational group,0403,Microbiology,19,99,16,86,0.191919,0.186047
+2026,Large occupational group,0404,Biological Science Technician,1827,1033,1748,846,1.768635,2.066194
+2026,Large occupational group,0408,Ecology,8,85,6,63,0.094118,0.095238
+2026,Large occupational group,0457,Soil Conservation,2,217,0,189,0.009217,0.0
+2026,Large occupational group,0460,Forestry,3,75,1,62,0.04,0.016129
+2026,Large occupational group,0482,Fish Biology,13,83,13,72,0.156627,0.180556
+2026,Large occupational group,0486,Wildlife Biology,30,76,25,70,0.394737,0.357143
+2026,Large occupational group,0501,Financial Administration and Program,775,1757,742,1111,0.441093,0.667867
+2026,Large occupational group,0503,Financial Clerical and Assistance,875,724,859,589,1.208564,1.458404
+2026,Large occupational group,0505,Financial Management,26,90,22,68,0.288889,0.323529
+2026,Large occupational group,0510,Accounting,400,610,389,435,0.655738,0.894253
+2026,Large occupational group,0511,Auditing,447,544,433,397,0.821691,1.09068
+2026,Large occupational group,0512,Internal Revenue Agent,3,611,1,348,0.00491,0.002874
+2026,Large occupational group,0525,Accounting Technician,231,276,227,225,0.836957,1.008889
+2026,Large occupational group,0544,Civilian Pay,81,53,79,45,1.528302,1.755556
+2026,Large occupational group,0545,Military Pay,66,102,62,78,0.647059,0.794872
+2026,Large occupational group,0560,Budget Analysis,501,720,475,501,0.695833,0.948104
+2026,Large occupational group,0570,Financial Institution Examining,66,563,64,335,0.117229,0.191045
+2026,Large occupational group,0592,Tax Examining,1665,1296,1650,887,1.284722,1.860203
+2026,Large occupational group,0601,General Health Science,1168,1337,1102,1208,0.873598,0.912252
+2026,Large occupational group,0602,Medical Officer,2883,3404,2721,3130,0.846945,0.869329
+2026,Large occupational group,0603,Physician Assistant,378,289,347,256,1.307958,1.355469
+2026,Large occupational group,0610,Nurse,8864,7101,8355,6556,1.248275,1.274405
+2026,Large occupational group,0620,Practical Nurse,1586,1378,1464,1261,1.150943,1.160983
+2026,Large occupational group,0621,Nursing Assistant,1966,1448,1802,1341,1.357735,1.343773
+2026,Large occupational group,0622,Medical Supply Aide and Technician,409,318,379,301,1.286164,1.259136
+2026,Large occupational group,0630,Dietitian and Nutritionist,445,352,418,337,1.264205,1.240356
+2026,Large occupational group,0631,Occupational Therapist,155,100,142,97,1.55,1.463918
+2026,Large occupational group,0633,Physical Therapist,336,217,313,201,1.548387,1.557214
+2026,Large occupational group,0636,Rehabilitation Therapy Assistant,79,79,74,68,1.0,1.088235
+2026,Large occupational group,0638,Recreation/creative Arts Therapist,62,48,61,43,1.291667,1.418605
+2026,Large occupational group,0640,Health Aid and Technician,1134,1180,1066,1082,0.961017,0.985213
+2026,Large occupational group,0644,Medical Technologist,464,327,414,297,1.41896,1.393939
+2026,Large occupational group,0645,Medical Technician,400,305,364,275,1.311475,1.323636
+2026,Large occupational group,0647,Diagnostic Radiologic Technologist,434,336,406,318,1.291667,1.27673
+2026,Large occupational group,0649,Medical Instrument Technician,334,291,304,263,1.147766,1.155894
+2026,Large occupational group,0660,Pharmacist,1417,1027,1336,979,1.379747,1.364658
+2026,Large occupational group,0661,Pharmacy Technician,597,430,561,400,1.388372,1.4025
+2026,Large occupational group,0662,Optometrist,287,223,280,217,1.286996,1.290323
+2026,Large occupational group,0665,Speech Pathology and Audiology,347,236,329,224,1.470339,1.46875
+2026,Large occupational group,0671,Health System Specialist,312,479,282,395,0.651357,0.713924
+2026,Large occupational group,0675,Medical Records Technician,538,338,499,299,1.591716,1.668896
+2026,Large occupational group,0679,Medical Support Assistance,4515,3384,4157,3094,1.33422,1.343568
+2026,Large occupational group,0680,Dental Officer,386,323,356,313,1.195046,1.13738
+2026,Large occupational group,0681,Dental Assistant,375,268,342,242,1.399254,1.413223
+2026,Large occupational group,0685,Public Health Program Specialist,65,259,56,243,0.250965,0.230453
+2026,Large occupational group,0690,Industrial Hygiene,99,98,93,79,1.010204,1.177215
+2026,Large occupational group,0696,Consumer Safety,185,158,184,146,1.170886,1.260274
+2026,Large occupational group,0701,Veterinary Medical Science,101,120,86,104,0.841667,0.826923
+2026,Large occupational group,0801,General Engineering,2467,2049,2403,1624,1.204002,1.47968
+2026,Large occupational group,0802,Engineering Technical,879,896,860,666,0.981027,1.291291
+2026,Large occupational group,0806,Materials Engineering,85,77,84,67,1.103896,1.253731
+2026,Large occupational group,0808,Architecture,57,128,55,99,0.445312,0.555556
+2026,Large occupational group,0809,Construction Control Technical,54,102,52,56,0.529412,0.928571
+2026,Large occupational group,0810,Civil Engineering,216,590,206,381,0.366102,0.540682
+2026,Large occupational group,0819,Environmental Engineering,42,277,39,130,0.151625,0.3
+2026,Large occupational group,0828,Construction Analyst,32,160,28,132,0.2,0.212121
+2026,Large occupational group,0830,Mechanical Engineering,1049,664,1038,508,1.579819,2.043307
+2026,Large occupational group,0840,Nuclear Engineering,203,112,201,105,1.8125,1.914286
+2026,Large occupational group,0850,Electrical Engineering,487,317,482,269,1.536278,1.791822
+2026,Large occupational group,0854,Computer Engineering,423,304,417,234,1.391447,1.782051
+2026,Large occupational group,0855,Electronics Engineering,468,818,448,626,0.572127,0.715655
+2026,Large occupational group,0856,Electronics Technical,354,394,338,310,0.898477,1.090323
+2026,Large occupational group,0858,Bioengineering & Biomedical Engineering,80,58,77,54,1.37931,1.425926
+2026,Large occupational group,0861,Aerospace Engineering,981,823,972,758,1.191981,1.282322
+2026,Large occupational group,0895,Industrial Engineering Technical,3,24,3,20,0.125,0.15
+2026,Large occupational group,0899,Engineering and Architecture Student Trainee,1048,346,1040,324,3.028902,3.209877
+2026,Large occupational group,0901,General Legal and Kindred Administration,404,489,358,433,0.826176,0.82679
+2026,Large occupational group,0905,General Attorney,3641,3543,3365,2973,1.02766,1.131853
+2026,Large occupational group,0930,Hearings and Appeals,70,203,70,143,0.344828,0.48951
+2026,Large occupational group,0935,Administrative Law Judge,26,93,26,87,0.27957,0.298851
+2026,Large occupational group,0950,Paralegal Specialist,433,425,423,348,1.018824,1.215517
+2026,Large occupational group,0962,Contact Representative,2677,3117,2312,2655,0.858839,0.87081
+2026,Large occupational group,0963,Legal Instruments Examining,125,85,119,71,1.470588,1.676056
+2026,Large occupational group,0967,Passport and Visa Examining,108,80,99,72,1.35,1.375
+2026,Large occupational group,0986,Legal Assistance,333,268,302,231,1.242537,1.307359
+2026,Large occupational group,0991,Worker's Compensation Claims Examining,2,168,0,26,0.011905,0.0
+2026,Large occupational group,0996,Veterans Claims Examining,411,990,382,966,0.415152,0.395445
+2026,Large occupational group,0998,Claims Assistance and Examining,14,88,14,63,0.159091,0.222222
+2026,Large occupational group,1001,General Arts and Information,90,199,85,162,0.452261,0.524691
+2026,Large occupational group,1035,Public Affairs,338,555,310,410,0.609009,0.756098
+2026,Large occupational group,1082,Writing and Editing,35,69,32,51,0.507246,0.627451
+2026,Large occupational group,1083,Technical Writing and Editing,24,71,23,51,0.338028,0.45098
+2026,Large occupational group,1084,Visual Information,33,100,30,70,0.33,0.428571
+2026,Large occupational group,1101,General Business and Industry,1404,2306,1357,1759,0.608846,0.771461
+2026,Large occupational group,1102,Contracting,1833,1802,1738,1366,1.017203,1.272328
+2026,Large occupational group,1105,Purchasing,193,214,178,173,0.901869,1.028902
+2026,Large occupational group,1109,Grants Management,94,183,88,144,0.513661,0.611111
+2026,Large occupational group,1144,Commissary Management,6,74,5,69,0.081081,0.072464
+2026,Large occupational group,1150,Industrial Specialist,13,63,13,51,0.206349,0.254902
+2026,Large occupational group,1152,Production Control,256,288,252,258,0.888889,0.976744
+2026,Large occupational group,1160,Financial Analysis,38,93,38,47,0.408602,0.808511
+2026,Large occupational group,1165,Loan Specialist,181,351,170,276,0.51567,0.615942
+2026,Large occupational group,1169,Internal Revenue Officer,4,268,0,126,0.014925,0.0
+2026,Large occupational group,1170,Realty,194,211,184,153,0.919431,1.202614
+2026,Large occupational group,1173,Housing Management,151,138,147,106,1.094203,1.386792
+2026,Large occupational group,1176,Building Management,6,46,6,27,0.130435,0.222222
+2026,Large occupational group,1224,Patent Examining,830,682,813,639,1.217009,1.2723
+2026,Large occupational group,1301,General Physical Science,251,597,241,395,0.420436,0.610127
+2026,Large occupational group,1310,Physics,81,120,77,107,0.675,0.719626
+2026,Large occupational group,1311,Physical Science Technician,149,115,146,92,1.295652,1.586957
+2026,Large occupational group,1315,Hydrology,14,86,9,59,0.162791,0.152542
+2026,Large occupational group,1316,Hydrologic Technician,136,96,135,86,1.416667,1.569767
+2026,Large occupational group,1320,Chemistry,123,229,112,178,0.537118,0.629213
+2026,Large occupational group,1340,Meteorology,198,95,186,77,2.084211,2.415584
+2026,Large occupational group,1350,Geology,18,69,17,53,0.26087,0.320755
+2026,Large occupational group,1421,Archives Technician,77,100,75,95,0.77,0.789474
+2026,Large occupational group,1515,Operations Research,194,321,186,227,0.604361,0.819383
+2026,Large occupational group,1520,Mathematics,25,57,25,49,0.438596,0.510204
+2026,Large occupational group,1529,Mathematical Statistics,50,66,47,47,0.757576,1.0
+2026,Large occupational group,1530,Statistics,104,185,100,137,0.562162,0.729927
+2026,Large occupational group,1550,Computer Science,830,479,810,396,1.732777,2.045455
+2026,Large occupational group,1560,Data Science Series,217,82,204,67,2.646341,3.044776
+2026,Large occupational group,1601,"Equipment Facilities, and Services",205,339,190,268,0.60472,0.708955
+2026,Large occupational group,1640,Facility Operations Services,137,201,132,142,0.681592,0.929577
+2026,Large occupational group,1670,Equipment Services,127,305,120,211,0.416393,0.56872
+2026,Large occupational group,1701,General Education and Training,1966,1075,1456,862,1.828837,1.689095
+2026,Large occupational group,1702,Education and Training Technician,943,800,913,699,1.17875,1.306152
+2026,Large occupational group,1710,Education and Vocational Training,682,572,625,536,1.192308,1.166045
+2026,Large occupational group,1712,Training Instruction,459,831,435,652,0.552347,0.667178
+2026,Large occupational group,1750,Instructional Systems,71,143,67,97,0.496503,0.690722
+2026,Large occupational group,1801,"General Inspection, Investigation, Enforcement, and Compliance Series",5053,4374,2676,3590,1.155235,0.745404
+2026,Large occupational group,1802,Compliance Inspection and Support,3257,6013,3103,5163,0.54166,0.601007
+2026,Large occupational group,1805,Investigative Analysis,135,140,130,106,0.964286,1.226415
+2026,Large occupational group,1810,General Investigation,52,321,42,291,0.161994,0.14433
+2026,Large occupational group,1811,Criminal Investigation,3543,2825,2747,2376,1.254159,1.156145
+2026,Large occupational group,1822,Mine Safety and Health Inspection Series,43,71,40,46,0.605634,0.869565
+2026,Large occupational group,1825,Aviation Safety,400,355,370,294,1.126761,1.258503
+2026,Large occupational group,1849,Wage and Hour Investigation Series,7,93,7,38,0.075269,0.184211
+2026,Large occupational group,1862,Consumer Safety Inspection,300,338,290,282,0.887574,1.028369
+2026,Large occupational group,1889,Import Compliance Series,71,55,68,45,1.290909,1.511111
+2026,Large occupational group,1895,Customs and Border Protection,2284,877,2177,757,2.604333,2.875826
+2026,Large occupational group,1896,Border Patrol Enforcement Series,4270,955,4222,841,4.471204,5.020214
+2026,Large occupational group,1910,Quality Assurance,282,544,272,441,0.518382,0.61678
+2026,Large occupational group,1980,Agricultural Commodity Grading,131,144,124,125,0.909722,0.992
+2026,Large occupational group,2001,General Supply,210,246,208,202,0.853659,1.029703
+2026,Large occupational group,2003,Supply Program Management,90,306,88,256,0.294118,0.34375
+2026,Large occupational group,2005,Supply Clerical and Technician,836,705,785,602,1.185816,1.303987
+2026,Large occupational group,2010,Inventory Management,179,357,164,309,0.501401,0.530744
+2026,Large occupational group,2091,Sales Store Clerical,426,295,395,265,1.444068,1.490566
+2026,Large occupational group,2101,Transportation Specialist,776,544,718,436,1.426471,1.646789
+2026,Large occupational group,2102,Transportation Clerk and Assistant,234,228,222,189,1.026316,1.174603
+2026,Large occupational group,2130,Traffic Management,86,112,82,86,0.767857,0.953488
+2026,Large occupational group,2150,Transportation Operations,110,92,106,75,1.195652,1.413333
+2026,Large occupational group,2151,Dispatching,241,162,230,151,1.487654,1.523179
+2026,Large occupational group,2152,Air Traffic Control,2188,1454,2167,1355,1.504814,1.599262
+2026,Large occupational group,2181,Aircraft Operation,273,264,262,228,1.034091,1.149123
+2026,Large occupational group,2210,Information Technology Management,4762,5491,4577,3897,0.867237,1.174493
+2026,Large occupational group,2604,Electronics Mechanic,282,221,263,173,1.276018,1.520231
+2026,Large occupational group,2606,Electronic Industrial Controls Mechanic,51,56,51,43,0.910714,1.186047
+2026,Large occupational group,2610,Electronic Integrated Systems Mechanic,217,165,175,150,1.315152,1.166667
+2026,Large occupational group,2805,Electrician,397,240,344,214,1.654167,1.607477
+2026,Large occupational group,2810,High Voltage Electrician,106,89,101,78,1.191011,1.294872
+2026,Large occupational group,2892,Aircraft Electrician,96,79,78,68,1.21519,1.147059
+2026,Large occupational group,3414,Machining,206,143,189,122,1.440559,1.54918
+2026,Large occupational group,3502,Laboring,926,523,701,366,1.770554,1.915301
+2026,Large occupational group,3566,Custodial Working,2158,2066,1982,1869,1.04453,1.06046
+2026,Large occupational group,3703,Welding,137,98,122,84,1.397959,1.452381
+2026,Large occupational group,3806,Sheet Metal Mechanic,483,289,457,249,1.67128,1.835341
+2026,Large occupational group,3820,Shipfitting,133,41,125,40,3.243902,3.125
+2026,Large occupational group,4102,Painting,288,194,254,175,1.484536,1.451429
+2026,Large occupational group,4204,Pipefitting,236,164,221,147,1.439024,1.503401
+2026,Large occupational group,4352,Composite/plastic Fabricating,74,56,69,48,1.321429,1.4375
+2026,Large occupational group,4607,Carpentry,76,89,68,68,0.853933,1.0
+2026,Large occupational group,4701,Misc General Maintenance & Operations Work,210,167,203,141,1.257485,1.439716
+2026,Large occupational group,4742,Utility Systems Repairing-operating,154,137,129,113,1.124088,1.141593
+2026,Large occupational group,4749,Maintenance Mechanic,1917,1557,1651,970,1.231214,1.702062
+2026,Large occupational group,5210,Rigging,91,81,90,74,1.123457,1.216216
+2026,Large occupational group,5306,Air Conditioning Equipment Mechanic,188,157,166,132,1.197452,1.257576
+2026,Large occupational group,5334,Marine Machinery Mechanic,264,127,248,120,2.07874,2.066667
+2026,Large occupational group,5352,Industrial Equipment Mechanic,68,41,66,28,1.658537,2.357143
+2026,Large occupational group,5378,Powered Support Systems Mechanic,225,147,199,134,1.530612,1.485075
+2026,Large occupational group,5426,Lock and Dam Operating,57,37,43,29,1.540541,1.482759
+2026,Large occupational group,5703,Motor Vehicle Operating,454,457,368,376,0.993435,0.978723
+2026,Large occupational group,5716,Engineering Equipment Operating,142,235,124,161,0.604255,0.770186
+2026,Large occupational group,5801,Misc Transportation/mobile Equipmt Maintne,902,507,798,468,1.779093,1.705128
+2026,Large occupational group,5803,Heavy Mobile Equipment Mechanic,525,302,441,241,1.738411,1.829876
+2026,Large occupational group,5823,Automotive Mechanic,87,79,80,56,1.101266,1.428571
+2026,Large occupational group,6901,Misc Warehousing and Stock Handling,396,173,245,170,2.289017,1.441176
+2026,Large occupational group,6904,Tools and Parts Attending,127,60,116,58,2.116667,2.0
+2026,Large occupational group,6907,Materials Handler,746,504,557,453,1.480159,1.229581
+2026,Large occupational group,6910,Materials Expediting,68,42,64,27,1.619048,2.37037
+2026,Large occupational group,6912,Materials Examining and Identifying,207,110,152,102,1.881818,1.490196
+2026,Large occupational group,6914,Store Working,395,261,379,234,1.51341,1.619658
+2026,Large occupational group,7404,Cooking,299,400,246,336,0.7475,0.732143
+2026,Large occupational group,7407,Meatcutting,83,90,78,84,0.922222,0.928571
+2026,Large occupational group,7408,Food Service Working,1348,975,1172,879,1.382564,1.333333
+2026,Large occupational group,8602,Aircraft Engine Mechanic,166,185,141,158,0.897297,0.892405
+2026,Large occupational group,8801,Miscellaneous Aircraft Overhaul,24,76,23,65,0.315789,0.353846
+2026,Large occupational group,8852,Aircraft Mechanic,1228,681,1045,614,1.803231,1.701954
+2026,Large occupational group,WFIRE,Wildland Fire Management and Forestry Technician (0456 + 0462 combined),7505,4943,7341,4828,1.518309,1.520505

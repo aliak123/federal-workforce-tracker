@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Federal Workforce Recovery Tracker, 2024-2026 (v1.2)</title>
+<title>Federal Workforce Recovery Tracker, 2024-2026 (v1.2.1)</title>
 <script>/*! d3 v7.9.0 (https://d3js.org), included so this page works offline.
 Copyright 2010-2023 Mike Bostock
 
@@ -80,14 +80,15 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
 </style>
 <div class="fw-wrap">
   <h1 class="fw-title" id="top">Federal workforce recovery tracker, 2024&ndash;2026</h1>
-  <p class="fw-byline">Ali Akram &middot; Data Scientist, Workforce Analytics, Minneapolis, MN &middot; ORCID 0009-0004-2728-4127 &middot; Version 1.2, December 12, 2026</p>
-  <p class="fw-note" id="resources"><a href="https://federalworkforcetracker.org/brief/Recovery_Without_Restoration_Brief_v1.2.pdf">Practitioner brief (PDF)</a> &middot; <a href="https://github.com/aliak123/federal-workforce-tracker/blob/main/rules.md">Methodology</a> &middot; <a href="https://github.com/aliak123/federal-workforce-tracker/tree/main/data">Data (CSV)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25137058">Archived data &amp; citation (DOI)</a> &middot; <a href="https://data.opm.gov">OPM source</a> &middot; <a href="mailto:contact@federalworkforcetracker.org">Contact</a></p>
-  <h2 style="font-size:var(--cds-font-size-heading);font-weight:600;margin:12px 0 5px">Hiring has rebounded. Staffing has not recovered.</h2>
-  <p class="fw-sub" style="margin-bottom:8px">Recorded external hires increased <b>81.6%</b> in January&ndash;October 2026 compared with the same months of 2025. Yet <b>219 of 236</b> large occupational groups (at least 1,000 employees in October 2024) remained below their October 2024 staffing levels. These figures reflect OPM&rsquo;s coverage and are subject to the reporting cautions below.</p>
+  <p class="fw-byline">Ali Akram &middot; Data Scientist, Workforce Analytics, Minneapolis, MN &middot; ORCID 0009-0004-2728-4127 &middot; Version 1.2.1, December 12, 2026</p>
+  <p class="fw-note">Not an official U.S. government website.</p>
+  <p class="fw-note" id="resources"><a href="https://federalworkforcetracker.org/brief/Recovery_Without_Restoration_Brief_v1.2.1.pdf">Practitioner brief (PDF)</a> &middot; <a href="https://github.com/aliak123/federal-workforce-tracker/blob/main/rules.md">Methodology</a> &middot; <a href="https://github.com/aliak123/federal-workforce-tracker/tree/main/data">Data (CSV)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25137057">Archived data &amp; citation (DOI)</a> &middot; <a href="https://data.opm.gov">OPM source</a> &middot; <a href="mailto:contact@federalworkforcetracker.org">Contact</a></p>
+  <h2 style="font-size:var(--cds-font-size-heading);font-weight:600;margin:12px 0 5px">Hiring has rebounded. Most large occupations remain below their 2024 staffing levels.</h2>
+  <p class="fw-sub" style="margin-bottom:8px">External hires reported in January&ndash;October 2026 increased <b>81.6%</b> compared with the same reporting months of 2025. Yet <b>219 of 236</b> large occupational groups (at least 1,000 employees in October 2024) remained below their October 2024 staffing levels. These figures reflect OPM&rsquo;s coverage and are subject to the reporting cautions below.</p>
   <p class="fw-sub">OPM&rsquo;s data recorded
     <b data-draw="s-emp" data-source="headline" data-field="emp26txt" data-row="0">&mdash;</b> employees in October 2026,
     <b data-draw="s-chg" data-source="headline" data-field="chgPctTxt" data-row="0">&mdash;</b> fewer than in October 2024.
-    External hiring ran at <b data-draw="s-rr" data-source="headline" data-field="rr26" data-row="0">&mdash;</b> hires per exit in January&ndash;October 2026, and
+    External hiring ran at <b data-draw="s-rr" data-source="headline" data-field="rr26" data-row="0">&mdash;</b> hires per exit by report month in January&ndash;October 2026 (1.12 by effective month in records available through October), and
     <b data-draw="s-b90" data-source="headline" data-field="below90Txt" data-row="0">&mdash;</b> of October 2024 employment in the large occupational groups was in groups at least 10% below their October 2024 staffing.</p>
 
   <div class="fw-tiles">
@@ -97,35 +98,36 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
       <div class="fw-chg">vs October 2024: <span class="fw-bad" data-draw="t-empchg" data-source="headline" data-field="chgAbsTxt" data-row="0">&mdash;</span></div>
     </div>
     <div class="fw-card fw-tile" id="tile-rr" data-embeddable>
-      <h3>External hires per exit, Jan&ndash;Oct 2026</h3>
+      <h3>External hires per exit, Jan&ndash;Oct 2026 (report month)</h3>
       <div class="fw-big" data-draw="t-rr" data-source="headline" data-field="rr26" data-row="0">&mdash;</div>
-      <div class="fw-chg">2025: <span data-draw="t-rr25" data-source="headline" data-field="rr25" data-row="0">&mdash;</span> &middot; 2024: <span data-draw="t-rr24" data-source="headline" data-field="rr24" data-row="0">&mdash;</span></div>
+      <div class="fw-chg">2025: <span data-draw="t-rr25" data-source="headline" data-field="rr25" data-row="0">&mdash;</span> &middot; 2024: <span data-draw="t-rr24" data-source="headline" data-field="rr24" data-row="0">&mdash;</span><br>Effective-month 2026: 1.12 (provisional)</div>
     </div>
     <div class="fw-card fw-tile" id="tile-hiring" data-embeddable>
-      <h3>2026 external hiring vs same months of 2024</h3>
+      <h3>2026 reported external hiring vs same months of 2024</h3>
       <div class="fw-big" data-draw="t-hirechg" data-source="headline" data-field="hireChgTxt" data-row="0">&mdash;</div>
       <div class="fw-chg">hiring is back toward balance, not to its earlier volume</div>
     </div>
     <div class="fw-card fw-tile" id="tile-losing" data-embeddable>
-      <h3>Large occupational groups with fewer hires than exits</h3>
-      <div class="fw-big" data-draw="t-losing" data-source="headline" data-field="losingTxt" data-row="0">&mdash;</div>
-      <div class="fw-chg">January&ndash;October 2026</div>
+      <h3>Large occupational groups below October 2024 staffing</h3>
+      <div class="fw-big">219 of 236</div>
+      <div class="fw-chg">October 2026 vs October 2024</div>
     </div>
   </div>
 
   <section class="fw-card fw-notes" id="coverage" data-embeddable>
-    <h2>Read these numbers with four cautions</h2>
+    <h2>Read these numbers with five cautions</h2>
     <ul>
+      <li><b>Timing and revisions.</b> The main charts, tables and eight original CSV files group actions by the month in the OPM file name, not the effective month of the action. Of external hires and exits reported in January&ndash;October 2026, 49,600 took effect before 2026 (13,166 hires and 36,434 exits). Recounting by effective month across all 68 available monthly files changes the 2026 ratio from 0.96 to 1.12 and the count of large groups with fewer hires than exits from 122 to 107. The latest months are provisional: later reports are not yet available, and the August&ndash;October files are first versions. Staffing snapshot comparisons are unaffected by this change of flow-counting method. <a href="data/timing_sensitivity.csv">Download the timing comparison (CSV)</a>.</li>
       <li><b>Defense records.</b> OPM&rsquo;s release notes report missing Army status records for September 2026 and missing September 2026 personnel actions for other Defense components. Employment and personnel-action records reconcile to within <span data-draw="c-gap1" data-source="checks" data-field="value" data-where="metric=gap_2425_abs_pct">&mdash;</span>% of employment for 2024&ndash;25 but leave an unexplained gap of <span data-draw="c-gap2" data-source="checks" data-field="value" data-where="metric=gap_2526_abs_pct">&mdash;</span>% for 2025&ndash;26, <span data-draw="c-dod" data-source="checks" data-field="value" data-where="metric=gap_2526_dod_share">&mdash;</span>% of it in Defense. Excluding the Army, the share of employment at least 10% below baseline is <span data-draw="c-noarmy" data-source="checks" data-field="value" data-where="metric=below90_noarmy">&mdash;</span>%.</li>
-      <li><b>Exits with no reported occupation.</b> <span data-draw="c-unk" data-source="checks" data-field="value" data-where="metric=unk_exit_share_26">&mdash;</span>% of 2026 exits have no occupation code, mostly at Treasury, Agriculture and Defense. They count in all totals but cannot be assigned, so occupation-level ratios are slightly high; under a scenario that assigns them within each department in proportion to recorded exits, <span data-draw="c-alloc" data-source="checks" data-field="value" data-where="metric=losing_alloc">&mdash;</span> groups would have fewer hires than exits.</li>
+      <li><b>Exits with no reported occupation.</b> <span data-draw="c-unk" data-source="checks" data-field="value" data-where="metric=unk_exit_share_26">&mdash;</span>% of 2026 exits have no occupation code, mostly at Treasury, Agriculture and Defense. They count in all totals but cannot be assigned, so occupation-level ratios may be overstated; under a scenario that assigns them within each department in proportion to recorded exits, <span data-draw="c-alloc" data-source="checks" data-field="value" data-where="metric=losing_alloc">&mdash;</span> groups would have fewer hires than exits.</li>
       <li><b>Coding.</b> OPM records some moves between agencies as new hires rather than transfers. Removing the difference between recorded transfers out and transfers in from hires lowers the 2026 ratio from <span data-draw="s-rr" data-source="headline" data-field="rr26" data-row="0">&mdash;</span> to <span data-draw="c-xfer" data-source="checks" data-field="value" data-where="metric=rr26_transfer_adjusted">&mdash;</span>.</li>
       <li><b>Classifications.</b> &ldquo;Exemption-related&rdquo; is an analytical grouping of 30 occupational series against the published 2025 hiring-freeze categories, not a record of which positions were formally exempted. Wildland Fire Management (0456) and Forestry Technician (0462) are combined because a reclassification moved positions between them.</li>
     </ul>
   </section>
 
   <section class="fw-sec fw-card" id="monthly-card" data-embeddable data-source="monthly">
-    <h2>Monthly external hires and exits</h2>
-    <p class="fw-note">New hires from outside government and exits from federal service, transfers between agencies excluded. Every record is counted. The September 2025 spike is the deferred resignation deadline.</p>
+    <h2>Monthly external hires and exits (report month)</h2>
+    <p class="fw-note">Recorded new-hire accessions and non-transfer separations by file reporting month. The September 2025 spike coincides with the deferred resignation deadline. See the timing caution for effective-month results.</p>
     <div class="fw-chart" id="monthly-chart" data-draw="chart-monthly"></div>
   </section>
 
@@ -137,14 +139,14 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
     </section>
     <section class="fw-sec fw-card" id="quartile-card" data-embeddable data-source="quartiles">
       <h2>Hires per exit by skill-index quartile</h2>
-      <p class="fw-note">Occupations grouped by a pre-reduction index of education, technical designation and pay; total external hires divided by total exits in each quartile, January&ndash;October. Staffing fell by similar amounts in every quartile; the difference is in who is being hired now.</p>
+      <p class="fw-note">Occupations grouped by a pre-reduction index of education, technical designation and pay; total reported external hires divided by total reported exits in each quartile, January&ndash;October. Staffing fell by similar amounts in every quartile; the plotted ratios describe reported actions, not measured worker skills.</p>
       <div class="fw-chart" id="quartile-chart" data-draw="chart-quartiles" style="min-height:300px"></div>
     </section>
   </div>
 
   <section class="fw-sec fw-card" id="status-card" data-embeddable>
     <h2>Where each occupational group stands</h2>
-    <p class="fw-note">Two numbers per group: staffing compared with October 2024, and external hires per exit in January&ndash;October 2026. Share of employment uses October 2024.</p>
+    <p class="fw-note">Two numbers per group: staffing compared with October 2024, and external hires per exit by report month in January&ndash;October 2026. Share of employment uses October 2024. The <a href="data/timing_sensitivity.csv">timing comparison</a> provides alternative counts by effective month. Of the 219 groups below baseline, 99 had report-month hires at or above exits (113 by effective month).</p>
     <div class="fw-tablewrap" style="max-height:none">
       <table class="fw-table" data-source="status_summary" data-row-key="status">
         <thead><tr><th data-field="status">Status</th><th data-field="groups">Groups</th><th data-field="share">Share of employment (%)</th></tr></thead>
@@ -160,6 +162,7 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
     </div>
     <div class="fw-chart" id="trend-chart" data-draw="trend-chart"></div>
     <p class="fw-stats" data-draw="trend-stats">&mdash;</p>
+    <p class="fw-note">Personnel actions are grouped by report month.</p>
   </section>
 
   <section class="fw-sec fw-card" id="dept-card" data-embeddable data-source="departments">
@@ -170,7 +173,7 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
 
   <section class="fw-sec fw-card" id="dept-explorer">
     <h2>Occupations within a department or agency</h2>
-    <p class="fw-note">Occupational groups with at least 100 employees in that department in October 2024.</p>
+    <p class="fw-note">Occupational groups with at least 100 employees in that department in October 2024. Flow counts and ratios use report month.</p>
     <div class="fw-ctl">
       <select class="dash-select" id="dept-select" data-draw="dept-select" data-source="departments" aria-label="Choose a department or agency"></select>
       <span class="fw-note" style="margin:0" data-draw="dept-count">&mdash;</span>
@@ -190,7 +193,8 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
 
   <section class="fw-sec fw-card" id="explorer">
     <h2>Occupation explorer, all agencies</h2>
-    <p class="fw-note">All large occupational groups (at least 1,000 employees in October 2024). Click a column to sort; search by name or series code.</p>
+    <p class="fw-note">All large occupational groups (at least 1,000 employees in October 2024). Click a column to sort; search by name or series code. Flow counts and ratios use report month.</p>
+    <p class="fw-note">For example, Internal Revenue Agent (0512) shows 3 reported external hires and 611 exits in January&ndash;October 2026; 1 hire and 348 exits took effect within those months. Internal Revenue Officer (1169) shows 4/268 by report month and 0/126 by effective month. The effective-month totals reflect available records and may change with later reports.</p>
     <div class="fw-ctl">
       <input class="fw-search" id="occ-search" type="search" placeholder="Search occupations&hellip;" aria-label="Search occupations">
       <select class="dash-select" id="occ-filter" aria-label="Filter occupations">
@@ -225,18 +229,19 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
       <li>Find occupational groups well below their October 2024 staffing (explorer, status table).</li>
       <li>Check whether recent external hires exceed exits, comparing the same months of an earlier year (monthly trend).</li>
       <li>See whether the pattern differs across departments and agencies (department view).</li>
-      <li>Look at length of service and the share of early-career employees for succession risk (companion paper).</li>
+      <li>Look at length of service and the share of early-career employees for succession risk, using the underlying employment snapshots.</li>
       <li>Compare all of this with internal workload, mission requirements and authorized staffing before considering any action.</li>
     </ol>
   </section>
 
   <details class="fw-defs" id="definitions">
     <summary>Definitions and method</summary>
-    <p>Coverage: OPM&rsquo;s data cover federal civilian employees of the executive branch except the Postal Service, the intelligence agencies and a few other organizations. Staffing index: an occupational group&rsquo;s October 2026 employment as a percentage of its October 2024 employment. External hires: new-hire accessions (competitive, excepted and Senior Executive Service appointments, including reinstatements of former federal employees), excluding transfers in. Exits: separations other than transfers out (quits, retirements, reductions in force, terminations and other separations). Hires per exit compares the two over January&ndash;October of each year. Status: a group is below baseline if its staffing index is under 100; the second part compares its 2026 external hires with its exits, so it describes personnel flows, not changes in headcount. Quartile ratios are pooled: total hires divided by total exits in each quartile. Large groups: at least 1,000 employees in October 2024 (236 groups, 95% of employment). Skill index: mean of the standardized bachelor&rsquo;s-or-higher share, STEM-occupation share and log mean pay from the October 2024 snapshot; 17 groups with pay redacted for every employee are excluded from the main index, and two alternative versions show the same hiring pattern. All components are in the occupations data file (Sources). Exits with no reported occupation and records with an invalid occupation code are counted in all totals but not ranked.</p>
+    <p>Coverage: OPM&rsquo;s data cover federal civilian employees of the executive branch except the Postal Service, the intelligence agencies and a few other organizations. Staffing index: an occupational group&rsquo;s October 2026 employment as a percentage of its October 2024 employment. External hires: new-hire accessions (competitive, excepted and Senior Executive Service appointments, including reinstatements of former federal employees), excluding transfers in. Exits: separations other than transfers out (quits, retirements, reductions in force, terminations and other separations). Hires per exit compares the two over January&ndash;October reporting months of each year. The alternative effective-month calculation includes actions with effective months in that window across all available reports, including later reports for earlier years; recent effective-month counts may increase as late records arrive. Status: a group is below baseline if its staffing index is under 100; the second part compares its 2026 external hires with its exits, so it describes personnel flows, not changes in headcount. Quartile ratios are pooled: total hires divided by total exits in each quartile. Large groups: at least 1,000 employees in October 2024 (236 groups, 95% of employment). Skill index: mean of the standardized bachelor&rsquo;s-or-higher share, STEM-occupation share and log mean pay from the October 2024 snapshot; 17 groups with pay redacted for every employee are excluded from the main index, and two alternative versions show the same hiring pattern. All components are in the occupations data file (Sources). Exits with no reported occupation and records with an invalid occupation code are counted in all totals but not ranked.</p>
   </details>
   <details class="fw-defs" id="versions">
     <summary>Version history</summary>
     <ul>
+      <li>Version 1.2.1 (December 12, 2026): clarifies the reporting-month basis of the original measures, adds a separately downloadable effective-month sensitivity comparison, improves headline wording and updates the practitioner brief. The eight original analytical CSVs are unchanged.</li>
       <li>Version 1.2 (December 12, 2026): states the base of every share, labels each status by personnel flows, describes the Defense data gaps more precisely, presents the reconciliation figures as scenarios rather than bounds, and adds the transfer-coding check and the coverage note.</li>
       <li>Version 1.1 (December 12, 2026): counts 15,263 personnel actions with no reported occupation that version 1.0 omitted, which changes 2026 hires per exit from 1.01 to 0.96; combines series 0456 and 0462; removes the invalid occupation code from rankings; adds the status table, monthly trend, department view, hire and exit counts, skill-index components, data cautions and planning guide; uses &ldquo;exemption-related&rdquo; terminology.</li>
       <li>Version 1.0 (December 11, 2026): initial development version, not publicly released.</li>
@@ -244,7 +249,7 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
   </details>
 
   <p class="fw-foot" id="vintage">Source: U.S. Office of Personnel Management, Federal Workforce Data (data.opm.gov), release 1.18.0: employment snapshots for October 2024, 2025 and 2026 and all monthly accession and separation files, January 2024 to October 2026, downloaded December 11, 2026 (Central Time). OPM revises earlier months; figures reflect this download.</p>
-  <p class="fw-foot" id="citation">Suggested citation for the archived data: Akram, A. (2026). <em>Federal Workforce Recovery Tracker, 2024&ndash;2026</em> (Version 1.2) [Dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25137058">https://doi.org/10.5281/zenodo.25137058</a>. Interactive tracker: <a href="https://federalworkforcetracker.org/">federalworkforcetracker.org</a>.</p>
+  <p class="fw-foot" id="citation">Suggested citation for the original version 1.2 archived data: Akram, A. (2026). <em>Federal Workforce Recovery Tracker, 2024&ndash;2026</em> (Version 1.2) [Dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25137058">https://doi.org/10.5281/zenodo.25137058</a>. All releases: <a href="https://doi.org/10.5281/zenodo.25137057">https://doi.org/10.5281/zenodo.25137057</a>. Interactive tracker: <a href="https://federalworkforcetracker.org/">federalworkforcetracker.org</a>.</p>
   <p class="fw-foot" id="analytics-privacy">Privacy: This website uses aggregate analytics to measure visits, page views and website performance.</p>
   <p class="fw-foot">Not an official U.S. government website.</p>
 </div>
@@ -254,8 +259,9 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
 
 <section class="fw-sec fw-card fw-dl-sec" id="downloads" style="max-width:1100px;margin:20px auto">
   <h2>Download the data</h2>
-  <p class="fw-note">Each file is the exact table this page draws from (CSV, one row per record). The occupations file includes every skill-index component and the pay-reporting coverage for each group.</p>
+  <p class="fw-note">The eight original chart and table datasets use report month for personnel actions. The occupations file includes every skill-index component and pay-reporting coverage. The separate timing comparison includes report-month and effective-month counts for the covered workforce and all 236 large occupational groups.</p>
   <div class="fw-dl" id="fw-dl"></div>
+  <p class="fw-note"><a href="data/timing_sensitivity.csv" download>Download timing sensitivity (.csv)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25137057">Archived releases and permitted-use terms</a>.</p>
 </section>
 <script>
 (function(){
