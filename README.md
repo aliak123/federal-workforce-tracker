@@ -6,9 +6,9 @@ Which federal occupations regained staffing after the 2025 workforce reductions,
 - **Two-page brief:** [brief/Recovery_Without_Restoration_Brief_v1.2.pdf](brief/Recovery_Without_Restoration_Brief_v1.2.pdf)
 - **Methods (counting rules):** [rules.md](rules.md)
 - **Data behind the tracker (CSV):** [data/](data/)
-- **Supporting data and methods:** [reproduce/](reproduce/) contains the analytical scripts, intermediate datasets, and a source-data manifest with SHA-256 checksums for independent review.
+- **Source-data inventory:** [manifest.csv](manifest.csv)
 
-Independent workforce analytics initiative; not affiliated with or endorsed by OPM or any U.S. government agency.
+Not an official U.S. government website.
 
 ## Key numbers (version 1.2)
 
@@ -22,14 +22,12 @@ OPM's data cover federal civilian employees of the executive branch except the P
 
 ## How to cite
 
-Akram, A. (2026). *Federal Workforce Recovery Tracker, 2024–2026* (Version 1.2) [Data set and code]. https://github.com/aliak123/federal-workforce-tracker
+Akram, A. (2026). *Federal Workforce Recovery Tracker, 2024–2026* (Version 1.2) [Interactive data dashboard]. https://federalworkforcetracker.org/
 
 ## Author
 
 Ali Akram, Data Scientist, Workforce Analytics, Minneapolis, Minnesota. ORCID [0009-0004-2728-4127](https://orcid.org/0009-0004-2728-4127).
 
-## Contact and website privacy
+## Contact
 
 Questions, corrections and feedback: [contact@federalworkforcetracker.org](mailto:contact@federalworkforcetracker.org).
-
-The live website uses [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/) for aggregate traffic and performance measurements. The analytics snippet is installed only in the published root HTML, not the analytical scripts or offline dashboard template. If rebuilding the live website, retain the published analytics snippet and privacy notice.
