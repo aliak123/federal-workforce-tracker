@@ -39,7 +39,7 @@ OPM's data cover federal civilian employees of the executive branch except the P
 
 Original report-month data (version 1.2):
 
-Akram, A. (2026). *Federal Workforce Recovery Tracker, 2024–2026* (Version 1.2) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25137058
+Akram, A. (2026). *Federal Workforce Recovery Tracker, 2024–2026* (Version 1.2.1) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25138713
 
 All releases: https://doi.org/10.5281/zenodo.25137057
 
