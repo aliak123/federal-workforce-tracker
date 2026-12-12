@@ -10,7 +10,7 @@ const {Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthTy
        LevelFormat, ImageRun, ExternalHyperlink} = dx;
 const F = JSON.parse(fs.readFileSync(path.join(base, 'out2/facts.json'), 'utf8'));
 const FIG = path.join(base, 'out2/fig1_monthly.png');
-const TRACKER = 'https://aliak123.github.io/federal-workforce-tracker/';
+const TRACKER = 'https://federalworkforcetracker.org/';
 const METHODS = 'https://github.com/aliak123/federal-workforce-tracker';
 const c = n => Number(n).toLocaleString('en-US');
 const f1 = x => Number(x).toFixed(1), f2 = x => Number(x).toFixed(2);
@@ -96,7 +96,7 @@ kids.push(P(`OPM's October 2026 rule asks agencies to build annual staffing plan
  'Look at length of service and early-career share for succession risk.',
  'Compare all of this with internal workload, mission requirements and authorized staffing before acting.'].forEach(t => kids.push(Step(t)));
 kids.push(P('', {size: 4, after: 30}));
-kids.push(Link('Interactive tracker, all 236 groups and every department:', TRACKER, 'aliak123.github.io/federal-workforce-tracker'));
+kids.push(Link('Interactive tracker, all 236 groups and every department:', TRACKER, 'federalworkforcetracker.org'));
 kids.push(Link('Methods, data and code:', METHODS, 'github.com/aliak123/federal-workforce-tracker'));
 kids.push(H('What these data cannot tell you'));
 kids.push(Limit('Need.', 'The data show headcounts and personnel flows, not workload, vacancies or whether a staffing level is right.'));

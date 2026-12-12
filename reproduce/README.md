@@ -57,7 +57,7 @@ The current analytical scripts use the package folder by default; `FWRT_BASE` an
 
 ## Interactive Tracker
 
-https://aliak123.github.io/federal-workforce-tracker/
+https://federalworkforcetracker.org/
 
 ## Suggested Citation
 

@@ -2,7 +2,7 @@
 
 Which federal occupations regained staffing after the 2025 workforce reductions, which did not, and which still record more exits than external hires. Built from the Office of Personnel Management's public Federal Workforce Data (release 1.18.0, downloaded December 11, 2026).
 
-- **Interactive tracker:** https://aliak123.github.io/federal-workforce-tracker/
+- **Interactive tracker:** https://federalworkforcetracker.org/
 - **Two-page brief:** [brief/Recovery_Without_Restoration_Brief_v1.2.pdf](brief/Recovery_Without_Restoration_Brief_v1.2.pdf)
 - **Methods (counting rules):** [rules.md](rules.md)
 - **Data behind the tracker (CSV):** [data/](data/)
