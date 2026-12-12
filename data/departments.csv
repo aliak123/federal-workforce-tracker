@@ -1,0 +1,26 @@
+dept,name,n24,n25,n26,idx26,hires26,exits26,rr26
+DOD,Department of Defense,774160,711968,674692,87.1515,48412,48998,0.988
+VA,Department of Veterans Affairs,482014,451716,449243,93.2012,38670,35687,1.0836
+HS,Department of Homeland Security,228762,226161,226115,98.8429,20337,19280,1.0548
+DJ,Department of Justice,117204,108680,108617,92.6735,10363,8229,1.2593
+TR,Department of the Treasury,114966,93028,83500,72.6302,4878,11209,0.4352
+AG,Department of Agriculture,96600,76813,74516,77.1387,8884,10017,0.8869
+HE,Department of Health and Human Services,92673,76880,72841,78.6,3804,5725,0.6645
+IN,Department of the Interior,67996,61361,56437,83.0005,10864,9062,1.1989
+SZ,Social Security Administration,58338,51274,49753,85.284,2443,2518,0.9702
+TD,Department of Transportation,57148,53987,52800,92.3917,3724,4288,0.8685
+CM,Department of Commerce,48421,42080,41457,85.6178,4856,5369,0.9045
+NN,National Aeronautics and Space Administration,18149,17073,18363,101.1791,5392,2516,2.1431
+DN,Department of Energy,17456,15072,13457,77.091,904,1110,0.8144
+EP,Environmental Protection Agency,16863,15048,12278,72.8103,130,1585,0.082
+ST,Department of State,14663,11810,11211,76.4578,565,1073,0.5266
+DL,Department of Labor,14577,12568,11287,77.4302,706,1791,0.3942
+GS,General Services Administration,13387,10386,8226,61.4477,212,429,0.4942
+HU,Department of Housing and Urban Development,8400,6698,5859,69.75,224,625,0.3584
+SB,Small Business Administration,7987,6243,4890,61.2245,326,1285,0.2537
+FD,Federal Deposit Insurance Corporation,6494,5712,4947,76.178,101,777,0.13
+SE,Securities and Exchange Commission,4893,4059,3910,79.9101,127,189,0.672
+AM,U.S. Agency for International Development,4810,460,231,4.8025,23,513,0.0448
+SM,Smithsonian Institution,4501,4262,4071,90.4466,278,419,0.6635
+ED,Department of Education,4255,2535,2335,54.8766,286,316,0.9051
+OM,Office of Personnel Management,3039,2300,2054,67.588,190,112,1.6964
