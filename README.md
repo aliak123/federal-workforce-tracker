@@ -8,6 +8,8 @@ Which federal occupations regained staffing after the 2025 workforce reductions,
 - **Data behind the tracker (CSV):** [data/](data/)
 - **Supporting data and methods:** [reproduce/](reproduce/) contains the analytical scripts, intermediate datasets, and a source-data manifest with SHA-256 checksums for independent review.
 
+Independent workforce analytics initiative; not affiliated with or endorsed by OPM or any U.S. government agency.
+
 ## Key numbers (version 1.2)
 
 - Employees recorded in OPM's data: 2,313,562 in October 2024 and 2,020,602 in October 2026 (12.7% fewer).
@@ -25,3 +27,9 @@ Akram, A. (2026). *Federal Workforce Recovery Tracker, 2024–2026* (Version 1.2
 ## Author
 
 Ali Akram, Data Scientist, Workforce Analytics, Minneapolis, Minnesota. ORCID [0009-0004-2728-4127](https://orcid.org/0009-0004-2728-4127).
+
+## Contact and website privacy
+
+Questions, corrections and feedback: [contact@federalworkforcetracker.org](mailto:contact@federalworkforcetracker.org).
+
+The live website uses [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/) for aggregate traffic and performance measurements. The analytics snippet is installed only in the published root HTML, not the analytical scripts or offline dashboard template. If rebuilding the live website, retain the published analytics snippet and privacy notice.
