@@ -1,8 +1,12 @@
 # Prints a 3-page snapshot of the standalone tracker (interactive tables left out; they are in the live page and data files).
-import asyncio
+import asyncio, os
+from pathlib import Path
 from playwright.async_api import async_playwright
-SRC='file:///mnt/user-data/outputs/FederalWorkforce_Recovery_Tracker_v1.2.html'
-OUT='/mnt/user-data/outputs/FederalWorkforce_Recovery_Tracker_v1.2_Snapshot.pdf'
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[1])).resolve())
+OUTPUT_DIR = Path(os.environ.get('FWRT_OUTPUT', Path(B)/'outputs')).resolve()
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+SRC = (OUTPUT_DIR/'FederalWorkforce_Recovery_Tracker_v1.2.html').as_uri()
+OUT = str(OUTPUT_DIR/'FederalWorkforce_Recovery_Tracker_v1.2_Snapshot.pdf')
 CSS="""
 @media print{
   #dept-explorer,#explorer,.fw-dl-sec,.fw-ctl{display:none !important}
@@ -15,7 +19,8 @@ CSS="""
 """
 async def main():
     async with async_playwright() as p:
-        b=await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        browser_path = os.environ.get('FWRT_CHROMIUM')
+        b=await p.chromium.launch(**({'executable_path': browser_path} if browser_path else {}))
         pg=await b.new_page(viewport={'width':1040,'height':1200})
         await pg.goto(SRC); await pg.wait_for_timeout(1200)
         await pg.add_style_tag(content=CSS)

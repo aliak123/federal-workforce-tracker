@@ -71,7 +71,7 @@ These rules describe exactly what the code in this package does. If a rule and t
 ## 9. Products built from the same files
 
 - Paper and brief: `build_docx2.js` and `build_brief2.js` read `out2/facts.json` and the figures from `figures2.py`.
-- Dashboard: `out2/dash/*.csv` (written by `build_dash_data.py` from the outputs of `analysis2.py`; the monthly occupation file lists every group-month, with zero where a group had no hires or exits that month), drawn by `dashboard/index.html` and `dashboard/app.js`. The same two files run in the Claude dashboard and in the standalone page (`build_dash.py`).
+- Dashboard: `out2/dash/*.csv` (written by `build_dash_data.py` from the outputs of `analysis2.py`; the monthly occupation file lists every group-month, with zero where a group had no hires or exits that month), drawn by `out2/dash/index.html` and `out2/dash/app.js`. These templates are combined with the data and bundled charting library in the standalone page (`build_dash.py`).
 - Tableau workbook: `build_xlsx2.py` copies the dashboard CSV files into one workbook without retyping.
 - Printed snapshot: `build_pdf.py` prints the standalone page.
 

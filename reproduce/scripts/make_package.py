@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 # Builds manifest.csv (every raw OPM file: size, SHA-256, records) and the reproducibility zip.
 import hashlib, os, re, csv, zipfile, glob, pandas as pd
-B='/home/claude/cont'; R=f'{B}/repro'
+from pathlib import Path
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[1])).resolve())
+R = B
 def sha(p):
     h=hashlib.sha256()
     with open(p,'rb') as f:
@@ -24,7 +26,7 @@ for n,ym,v,b,h,r in SN:
 z=f'{B}/raw/flows_2024_2026.zip'
 rows.append({'file':'flows_2024_2026.zip','role':'Archive of the monthly files as downloaded (also holds a JSON copy of the November 2024 separations and the release notes, neither read)','kind':'archive','month':'','opm_file_version':'','opm_date_stamp':'2026-12-12',
              'bytes':os.path.getsize(z),'sha256':sha(z),'records':'','source':'GitHub release v2'})
-za='/mnt/user-data/uploads/19b35e60-2020-2023.zip'
+za=f'{B}/raw/2020-2023.zip'
 if os.path.exists(za):
     rows.append({'file':'2020-2023.zip','role':'Archive of the September 2020-2023 reference files as supplied','kind':'archive','month':'','opm_file_version':'','opm_date_stamp':'2026-12-12',
                  'bytes':os.path.getsize(za),'sha256':sha(za),'records':'','source':'Supplied by the author'})
@@ -32,12 +34,14 @@ with open(f'{R}/manifest.csv','w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 fl=[r for r in rows if r['kind'] in ('accessions','separations') and r['role'].startswith('Monthly')]
 print('manifest rows',len(rows),'monthly files',len(fl),'records in monthly + Sept files',sum(r['records'] for r in rows if r['kind'] in ('accessions','separations')))
-out='/mnt/user-data/outputs/Continuation_Reproducibility_Package_v1.2.zip'
+output_dir = Path(os.environ.get('FWRT_OUTPUT', Path(B)/'outputs')).resolve()
+output_dir.mkdir(parents=True, exist_ok=True)
+out = output_dir/'Continuation_Reproducibility_Package_v1.2.zip'
 files={'README.md':f'{R}/README.md','rules.md':f'{R}/rules.md','manifest.csv':f'{R}/manifest.csv'}
 for s in ('panel2.py','snap_agg.py','analysis2.py','build_dash_data.py','figures2.py','build_docx2.js','build_brief2.js','build_dash.py','build_xlsx2.py','build_pdf.py','make_package.py'):
-    files['scripts/'+s]=f'{B}/{s}'
+    files['scripts/'+s]=f'{B}/scripts/{s}'
 for s in ('pipeline.py','pipeline2.py','pipeline3.py','pipeline4.py'):
-    files['scripts/legacy_v1.0/'+s]=f'{B}/{s}'
+    files['scripts/legacy_v1.0/'+s]=f'{B}/scripts/legacy_v1.0/{s}'
 for s in ['flows_panel2.csv.gz','flows_comp2.csv.gz','flows_rawcounts.csv','dept_names.json','occ_titles.json']+[f'emp_{y}_{k}.csv' for y in ('202410','202510','202610') for k in ('occ','occdept','comp')]:
     files['agg/'+s]=f'{B}/agg/{s}'
 for p in glob.glob(f'{B}/out2/*'):

@@ -8,7 +8,8 @@ Outputs: out2/*.csv, out2/facts.json
 Rules  : see rules.md (same directory)."""
 import pandas as pd, numpy as np, json, os
 from scipy import stats
-B='/home/claude/cont'; O=f'{B}/out2'; os.makedirs(O, exist_ok=True)
+from pathlib import Path
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[1])).resolve()); O=f'{B}/out2'; os.makedirs(O, exist_ok=True)
 occ_t=json.load(open(f'{B}/agg/occ_titles.json')); dept_n=json.load(open(f'{B}/agg/dept_names.json'))
 E1={'0006','0007','0083','0085','0081','0456','0132','0180','0185','0602','0603','0610','0620','0621',
     '0630','0631','0633','0644','0645','0647','0649','0660','0661','1801','1802','1811','1895','1896','1825','2152'}

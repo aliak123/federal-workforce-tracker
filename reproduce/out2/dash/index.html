@@ -2,14 +2,14 @@
 <meta name="dash-form" content="dashboard">
 <style>
 .fw-wrap{max-width:1100px;margin:0 auto;font-variant-numeric:tabular-nums}
-.fw-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 2px}
+.fw-title{font-family:var(--fw-font-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0 0 2px}
 .fw-byline{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-sm)}
 .fw-sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-body);margin:0 0 var(--cds-gap-lg);max-width:74ch}
 .fw-sub b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
 .fw-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:var(--cds-gap-md);margin-bottom:var(--cds-gap-md)}
 .fw-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
 .fw-tile h3{margin:0 0 4px;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted)}
-.fw-big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:28px;line-height:1.1}
+.fw-big{font-family:var(--fw-font-serif);font-weight:400;font-size:28px;line-height:1.1}
 .fw-chg{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:3px}
 .fw-bad{color:var(--color-bad)}
 .fw-notes{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0 0 var(--cds-gap-lg)}
@@ -21,7 +21,7 @@
 .fw-note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-sm)}
 .fw-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:var(--cds-gap-md)}
 .fw-chart{position:relative;min-height:260px}
-.fw-chart svg text{font-family:var(--font-anthropic-sans)}
+.fw-chart svg text{font-family:var(--fw-font-sans)}
 .fw-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);border-radius:var(--cds-radius);box-shadow:var(--cds-shadow-popover);padding:6px 9px;font-size:var(--cds-font-size-caption);display:none;z-index:5;max-width:240px}
 .fw-tip b{display:block}
 .fw-ctl{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;margin-bottom:var(--cds-gap-sm)}
@@ -47,6 +47,7 @@ table.fw-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size
 <div class="fw-wrap">
   <h1 class="fw-title" id="top">Federal workforce recovery tracker, 2024&ndash;2026</h1>
   <p class="fw-byline">Ali Akram &middot; Data Scientist, Workforce Analytics, Minneapolis, MN &middot; ORCID 0009-0004-2728-4127 &middot; Version 1.2, December 12, 2026</p>
+  <p class="fw-note" id="resources"><a href="https://aliak123.github.io/federal-workforce-tracker/brief/Recovery_Without_Restoration_Brief_v1.2.pdf">Practitioner brief (PDF)</a> &middot; <a href="https://github.com/aliak123/federal-workforce-tracker/blob/main/rules.md">Methodology</a> &middot; <a href="https://github.com/aliak123/federal-workforce-tracker">Data and supporting code</a> &middot; <a href="https://data.opm.gov">OPM source</a></p>
   <p class="fw-sub">Federal hiring has moved back toward balance with departures, but staffing has not returned to its earlier level. OPM&rsquo;s data recorded
     <b data-draw="s-emp" data-source="headline" data-field="emp26txt" data-row="0">&mdash;</b> employees in October 2026,
     <b data-draw="s-chg" data-source="headline" data-field="chgPctTxt" data-row="0">&mdash;</b> fewer than in October 2024.

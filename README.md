@@ -6,7 +6,7 @@ Which federal occupations regained staffing after the 2025 workforce reductions,
 - **Two-page brief:** [brief/Recovery_Without_Restoration_Brief_v1.2.pdf](brief/Recovery_Without_Restoration_Brief_v1.2.pdf)
 - **Methods (counting rules):** [rules.md](rules.md)
 - **Data behind the tracker (CSV):** [data/](data/)
-- **Reproduce every number:** [reproduce/](reproduce/) holds the scripts, a manifest of every OPM file with its SHA-256 hash, and the intermediate data. Starting from the intermediate data, the scripts regenerate every output file exactly.
+- **Supporting data and methods:** [reproduce/](reproduce/) contains the analytical scripts, intermediate datasets, and a source-data manifest with SHA-256 checksums for independent review.
 
 ## Key numbers (version 1.2)
 

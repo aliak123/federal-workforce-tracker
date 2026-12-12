@@ -2,7 +2,8 @@
 # Re-download October snapshots (verified against recorded sha256) and aggregate by
 # occupation x department x agency x subelement x NSFTP indicator. Resumable; deletes raw after.
 import pandas as pd, hashlib, os, subprocess, sys, time
-B='/home/claude/cont'; os.makedirs(f'{B}/raw',exist_ok=True)
+from pathlib import Path
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[1])).resolve()); os.makedirs(f'{B}/raw',exist_ok=True)
 URL='https://github.com/aliak123/opm_employment_2024-2026/releases/download/v2/'
 SNAPS=[('202610','employment_202610_1_2026-12-12.txt','fd2150a2f106bc906a60a64557b333d15be8bbd63a4652a88bbf2d5eaf671986'),
        ('202510','employment_202510_4_2026-12-12.txt','0b74ea487dd852b142b7b1358c194fb2ebf2547fc0eaad577033c8d05dc3c11f'),

@@ -2,7 +2,8 @@
 # Writes the dashboard data files (out2/dash/*.csv) from analysis2.py's outputs. Nothing is typed by hand:
 # every value comes from out2/*.csv, out2/facts.json or agg/flows_rawcounts.csv.
 import pandas as pd, numpy as np, json, os, sys
-B = '/home/claude/cont'; O = f'{B}/out2'
+from pathlib import Path
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[1])).resolve()); O = f'{B}/out2'
 D = sys.argv[1] if len(sys.argv) > 1 else f'{O}/dash'
 os.makedirs(D, exist_ok=True)
 F = json.load(open(f'{O}/facts.json'))

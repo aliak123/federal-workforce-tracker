@@ -1,8 +1,8 @@
-# Federal Workforce Tracker — Supporting Data and Methods
+# Federal Workforce Recovery Tracker — Supporting Data and Methods
 
 Version 1.2 | December 12, 2026
 
-Ali Akram | Data Scientist, Workforce Analytics |
+Ali Akram | Data Scientist, Workforce Analytics | Minneapolis, Minnesota
 
 ## Overview
 
@@ -42,7 +42,7 @@ Individual source files are documented in `manifest.csv` to support independent 
 
 The analysis includes:
 
-- 1,523,592 personnel-action records.
+- 1,523,592 personnel-action records, including 1,330,462 for January 2024 through October 2026 and 193,130 in the historical reference files.
 - 2,313,562 employees recorded in October 2024.
 - 2,097,534 employees recorded in October 2025.
 - 2,020,602 employees recorded in October 2026.
@@ -50,6 +50,10 @@ The analysis includes:
 Between January and October 2026, 168,726 external hires and 175,591 exits were recorded, resulting in a replacement ratio of 0.96.
 
 Detailed methodology, coverage limitations, reconciliation checks and sensitivity analyses are documented in `rules.md`.
+
+## Technical notes
+
+The current analytical scripts use the package folder by default; `FWRT_BASE` and `FWRT_OUTPUT` can override input and output locations. The historical `scripts/legacy_v1.0/` files are retained for methodological provenance, not as the current flow-processing pipeline.
 
 ## Interactive Tracker
 

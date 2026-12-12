@@ -1,4 +1,4 @@
-// Federal Workforce Recovery Tracker v1.2 — runs in the Claude dashboard and, through a small shim, as a standalone page.
+// Federal Workforce Recovery Tracker v1.2 — interactive charts, tables and standalone-page rendering.
 window.fw = window.fw || {};
 fw.fmt = function(n){ return Number(n).toLocaleString('en-US'); };
 fw.num = function(v){ return (v === null || v === undefined || v === '') ? null : +v; };

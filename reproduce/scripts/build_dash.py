@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-# Builds the standalone HTML tracker from the SAME index.html + app.js used by the Claude dashboard.
-import pandas as pd, json, re
-D='/home/claude/cont/out2/dash'
+# Builds the standalone HTML tracker from the dashboard templates and data.
+import pandas as pd, json, re, os
+from pathlib import Path
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[1])).resolve())
+D = f'{B}/out2/dash'
 FILES=['totals','monthly','occupations','departments','quartiles','trend','occdept','checks']
 data={}
 for k in FILES:
@@ -9,8 +11,13 @@ for k in FILES:
     data[k]=[{c:(v if v!='' else None) for c,v in r.items()} for r in df.to_dict(orient='records')]
 payload=json.dumps(data, separators=(',',':')).replace('</','<\\/')
 page=open(f'{D}/index.html').read()
-lic=open('/tmp/d3t/node_modules/d3/LICENSE').read().strip()
-D3='<script>/*! d3 v7.9.0 (https://d3js.org), included so this page works offline.\n'+lic.replace('*/','* /')+'\n*/\n'+open('/tmp/d3t/node_modules/d3/dist/d3.min.js').read().replace('</script','<\\/script')+'</script>'
+# Use the bundled D3 distribution already embedded in the published tracker.
+# Preserve its complete copyright and license notice.
+site = Path(__file__).resolve().parents[2] / 'index.html'
+match = re.search(r'<script>/\*! d3 v7\.9\.0.*?</script>', site.read_text(encoding='utf-8'), re.S)
+if match is None:
+    raise RuntimeError('Bundled D3 library not found in the repository root index.html')
+D3 = match.group(0)
 page=re.sub(r'^<meta[^>]*>\n','',page,flags=re.M).replace('<script src="app.js"></script>','')
 app=open(f'{D}/app.js').read()
 SHIM=r"""
@@ -29,12 +36,12 @@ window.dash=(function(){
 """
 TOKENS="""
 :root{--color-fg:#191919;--color-fg-muted:#666666;--color-bg:#ffffff;--color-panel:#ffffff;--color-border-line:#e7e7e7;--color-ok:#0aac23;--color-warn:#fbb315;--color-bad:#dc3c3d;
---font-anthropic-sans:system-ui,-apple-system,"Segoe UI",sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif;
+--fw-font-sans:system-ui,-apple-system,"Segoe UI",sans-serif;--fw-font-serif:Georgia,"Times New Roman",serif;
 --cds-font-size-caption:12px;--cds-font-size-body:14px;--cds-font-size-heading:16px;--cds-font-size-title:26px;--cds-font-weight-medium:600;
 --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:20px;--cds-gap-xl:28px;--cds-pad-sm:8px;--cds-pad-md:12px;--cds-pad-lg:16px;--cds-radius:10px;
 --cds-chart-muted:#9dc8f7;--cds-chart-grid:#e7e7e7;--cds-chart-axis:#c2c2c2;--cds-chart-reference:#b5b5b5;--cds-chart-status-critical:#dc3c3d;
 --cds-text-secondary:#666666;--cds-surface-popover:#ffffff;--cds-border:#e7e7e7;--cds-shadow-popover:0 4px 14px rgba(0,0,0,.12)}
-body{margin:0;background:#f9f9f9;color:var(--color-fg);font:14px/1.45 var(--font-anthropic-sans)}
+body{margin:0;background:#f9f9f9;color:var(--color-fg);font:14px/1.45 var(--fw-font-sans)}
 #dash-root{padding:22px 16px}
 .dash-select{background:#fff;color:var(--color-fg);border:1px solid var(--color-border-line);border-radius:8px;padding:6px 10px;font-size:13px;max-width:100%}
 .fw-dl{display:flex;flex-wrap:wrap;gap:8px}.fw-dl button{background:#fff;border:1px solid #e7e7e7;border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
@@ -81,5 +88,7 @@ html=f"""<!DOCTYPE html>
   go(); var t=null; window.addEventListener('resize',function(){{ clearTimeout(t); t=setTimeout(function(){{ dash._runAll(); }},150); }}); }})();
 </script>
 </body></html>"""
-out='/mnt/user-data/outputs/FederalWorkforce_Recovery_Tracker_v1.2.html'
-open(out,'w').write(html); print('standalone', len(html))
+output_dir = Path(os.environ.get('FWRT_OUTPUT', Path(B)/'outputs')).resolve()
+output_dir.mkdir(parents=True, exist_ok=True)
+out = output_dir / 'FederalWorkforce_Recovery_Tracker_v1.2.html'
+out.write_text(html, encoding='utf-8'); print('standalone', len(html))

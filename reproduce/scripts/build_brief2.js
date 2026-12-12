@@ -1,11 +1,15 @@
 // Practitioner brief v1.2 — two balanced pages: findings on page 1; chart, planning steps, links and limits on page 2.
 // Every number comes from out2/facts.json; the chart is the paper's Figure 1 (figures2.py).
 const fs = require('fs');
+const path = require('path');
+const base = path.resolve(process.env.FWRT_BASE || path.join(__dirname, '..'));
+const outputDir = path.resolve(process.env.FWRT_OUTPUT || path.join(base, 'outputs'));
+fs.mkdirSync(outputDir, { recursive: true });
 const dx = require('docx');
 const {Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, AlignmentType, BorderStyle, ShadingType,
        LevelFormat, ImageRun, ExternalHyperlink} = dx;
-const F = JSON.parse(fs.readFileSync('/home/claude/cont/out2/facts.json', 'utf8'));
-const FIG = '/home/claude/cont/out2/fig1_monthly.png';
+const F = JSON.parse(fs.readFileSync(path.join(base, 'out2/facts.json'), 'utf8'));
+const FIG = path.join(base, 'out2/fig1_monthly.png');
 const TRACKER = 'https://aliak123.github.io/federal-workforce-tracker/';
 const METHODS = 'https://github.com/aliak123/federal-workforce-tracker';
 const c = n => Number(n).toLocaleString('en-US');
@@ -110,4 +114,4 @@ const doc = new Document({creator: 'Ali Akram', title: 'Recovery Without Restora
     {reference: 'dots', levels: [{level: 0, format: LevelFormat.BULLET, text: '•', alignment: AlignmentType.LEFT, style: {paragraph: {indent: {left: 360, hanging: 260}}}}]}]},
   styles: {default: {document: {run: {font: FONT, size: BODY}}}},
   sections: [{properties: {page: {size: {width: 12240, height: 15840}, margin: {top: 860, bottom: 760, left: 1008, right: 1008}}}, children: kids}]});
-Packer.toBuffer(doc).then(b => { fs.writeFileSync('/mnt/user-data/outputs/Continuation_PractitionerBrief_v1.2.docx', b); console.log('brief written', b.length); });
+Packer.toBuffer(doc).then(b => { fs.writeFileSync(path.join(outputDir, 'Continuation_PractitionerBrief_v1.2.docx'), b); console.log('brief written', b.length); });

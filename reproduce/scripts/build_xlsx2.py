@@ -6,8 +6,13 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 
-D = '/home/claude/cont/out2/dash'
-OUT = '/mnt/user-data/outputs/FederalWorkforce_Tableau_Data_v1.2.xlsx'
+import os
+from pathlib import Path
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[1])).resolve())
+D = f'{B}/out2/dash'
+OUTPUT_DIR = Path(os.environ.get('FWRT_OUTPUT', Path(B)/'outputs')).resolve()
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+OUT = str(OUTPUT_DIR/'FederalWorkforce_Tableau_Data_v1.2.xlsx')
 rd = lambda f, **k: pd.read_csv(f'{D}/{f}.csv', **k)
 occ = rd('occupations', dtype={'occ': str})
 mon = rd('monthly', dtype={'ym': str})
@@ -18,7 +23,7 @@ qt = rd('quartiles')
 ck = rd('checks', dtype={'value': str})
 tot = rd('totals')
 import json
-FACTS = json.load(open('/home/claude/cont/out2/facts.json'))
+FACTS = json.load(open(f'{B}/out2/facts.json'))
 CK = dict(zip(ck.metric, ck.value))
 assert int(ck.set_index('metric').value['records_counted']) == FACTS['records_all']
 

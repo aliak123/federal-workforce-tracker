@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # Corrected flow panel: no silent drops (blank keys filled), agency added, composition sums.
 import pandas as pd, numpy as np, glob, os, re, time
-B='/home/claude/cont'
+from pathlib import Path
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[1])).resolve())
 def log(*a): print(time.strftime('%H:%M:%S'),*a, flush=True)
 files=sorted(glob.glob(f'{B}/flows/new/*.txt'))+sorted(glob.glob(f'{B}/flows/old/*.txt'))
 files=[f for f in files if re.match(r'(accessions|separations)_\d{6}_', os.path.basename(f))]

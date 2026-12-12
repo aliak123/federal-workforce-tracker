@@ -1,5 +1,7 @@
 import pandas as pd, numpy as np, os, subprocess, hashlib, zipfile, glob, json, sys, re
-B='/home/claude/cont'
+# Historical development pipeline; its flow aggregation is superseded by panel2.py.
+from pathlib import Path
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[2])).resolve())
 URL2='https://github.com/aliak123/opm_employment_2024-2026/releases/download/v2/'
 URL1='https://github.com/aliak123/opm_employment_2024-2026/releases/download/v1/'
 URLA='https://github.com/aliak123/assen_seperation_2020_2023/releases/download/v1/'

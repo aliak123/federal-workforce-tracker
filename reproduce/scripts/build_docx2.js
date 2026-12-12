@@ -1,10 +1,14 @@
 // Paper v1.2 — every statistic interpolated from out2/facts.json (single source).
 const fs = require('fs');
+const path = require('path');
+const base = path.resolve(process.env.FWRT_BASE || path.join(__dirname, '..'));
+const outputDir = path.resolve(process.env.FWRT_OUTPUT || path.join(base, 'outputs'));
+fs.mkdirSync(outputDir, { recursive: true });
 const dx = require('docx');
 const {Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType,
        AlignmentType, ImageRun, BorderStyle, PageBreak} = dx;
-const F = JSON.parse(fs.readFileSync('/home/claude/cont/out2/facts.json','utf8'));
-const O = '/home/claude/cont/out2';
+const F = JSON.parse(fs.readFileSync(path.join(base, 'out2/facts.json'),'utf8'));
+const O = path.join(base, 'out2');
 const c = n => Number(n).toLocaleString('en-US');
 const f1 = x => Number(x).toFixed(1), f2 = x => Number(x).toFixed(2);
 const sg = r => (r<0?'−':'+')+Math.abs(r).toFixed(2);           // signed coefficient
@@ -242,4 +246,4 @@ kids.push(Note(`Pay is redacted for every employee in these groups in the Octobe
 const doc=new Document({creator:'', description:'', title:'Recovery without restoration',
   styles:{default:{document:{run:{font:FONT,size:SZ}}}},
   sections:[{properties:{page:{size:{width:12240,height:15840},margin:{top:1440,bottom:1440,left:1440,right:1440}}}, children:kids}]});
-Packer.toBuffer(doc).then(b=>{fs.writeFileSync('/mnt/user-data/outputs/Continuation_RecoveryWithoutRestoration_v1.2.docx',b); console.log('written',b.length);});
+Packer.toBuffer(doc).then(b=>{fs.writeFileSync(path.join(outputDir, 'Continuation_RecoveryWithoutRestoration_v1.2.docx'),b); console.log('written',b.length);});

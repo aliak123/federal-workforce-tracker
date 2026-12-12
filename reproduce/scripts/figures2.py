@@ -4,7 +4,10 @@ import pandas as pd, numpy as np, matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib import ticker
-O='/home/claude/cont/out2'; OI='/home/claude/cont/out'
+import os
+from pathlib import Path
+B = str(Path(os.environ.get('FWRT_BASE', Path(__file__).resolve().parents[1])).resolve())
+O = f'{B}/out2'
 BLUE='#257de0'; ORANGE='#f47230'; AQUA='#00b894'
 INK='#191919'; INK2='#666666'; GRID='#e7e7e7'; AXIS='#c2c2c2'
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':9,'axes.edgecolor':AXIS,
