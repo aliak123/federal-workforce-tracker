@@ -9,6 +9,8 @@ Occupational staffing changes and recorded external hiring and departure pattern
 - **Data behind the tracker (CSV):** [data/](data/)
 - **Timing sensitivity (report vs effective month):** [data/timing_sensitivity.csv](data/timing_sensitivity.csv)
 - **Source-data inventory:** [manifest.csv](manifest.csv)
+- **Original report-month analysis and instructions:** [reproduce/](reproduce/)
+- **Reproducible report-versus-effective-month check:** [timing_review/](timing_review/)
 
 Not an official U.S. government website.
 

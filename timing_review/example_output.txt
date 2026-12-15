@@ -1,0 +1,32 @@
+68 verified source files; 1,330,462 rows before filtering.
+Matched all four counts in 711 timing rows (236 groups + total, 3 years).
+Threshold: recorded external hires >= recorded nontransfer exits, Jan-Oct.
+2024 report to effective: 1 changes (1 to >=, 0 to <).
+2024 effective: adding later report months changes 1 groups: 1350
+2025 report to effective: 3 changes (2 to >=, 1 to <).
+2025 effective: adding later report months changes 3 groups: 1802, 6901, 7408
+2026 report to effective: 17 changes (16 to >=, 1 to <).
+2026 effective: adding later report months changes 0 groups: no later reports available
+2026 changes and selected examples: report H/E -> provisional effective H/E
+0080     1089/1094 -> 1017/895
+0107     148/156 -> 147/114
+0203     597/611 -> 569/498
+0343     2149/5235 -> 2044/3525
+0511     447/544 -> 433/397
+0525     231/276 -> 227/225
+0802     879/896 -> 860/666
+0856     354/394 -> 338/310
+1105     193/214 -> 178/173
+1170     194/211 -> 184/153
+1529     50/66 -> 47/47
+1530     104/185 -> 100/137
+1801     5053/4374 -> 2676/3590
+1805     135/140 -> 130/106
+1862     300/338 -> 290/282
+2001     210/246 -> 208/202
+2210     4762/5491 -> 4577/3897
+2606     51/56 -> 51/43
+4607     76/89 -> 68/68
+0343-TD  7/217 -> 4/88
+0343-HE  136/219 -> 134/160
+The cutoff check uses one revised extract; it cannot recreate past releases.

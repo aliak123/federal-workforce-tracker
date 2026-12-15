@@ -1,0 +1,4919 @@
+{
+  "release": "Federal Workforce Recovery Tracker v1.2.1 / DOI 10.5281/zenodo.25138713",
+  "files": [
+    {
+      "file": "accessions_202401_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202401",
+      "sha256": "598aabba98b58398056730da80b2256d4c1accfa34c97c16220348402a6c057b"
+    },
+    {
+      "file": "accessions_202402_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202402",
+      "sha256": "7e52b3160110334284a895ece47806ffb9197b1417194b284caf645bf07ea986"
+    },
+    {
+      "file": "accessions_202403_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202403",
+      "sha256": "b0cb6652fd69a0cd0b0cf66b3e83e69e2a2c0cb83b6dda43220388f635082303"
+    },
+    {
+      "file": "accessions_202404_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202404",
+      "sha256": "3b780d78e50c1f8b1b32ef84daa8cd105e613a67ba2a1ad51c733af96c97b783"
+    },
+    {
+      "file": "accessions_202405_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202405",
+      "sha256": "ebc2e18f9088ce1915bcebf33492de308d266a73e9edd2a9196af8c8144050e5"
+    },
+    {
+      "file": "accessions_202406_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202406",
+      "sha256": "80065d10efaf779d14e3c0ecf6630db108ba155951cead35d3a05268399e95d0"
+    },
+    {
+      "file": "accessions_202407_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202407",
+      "sha256": "f9ec5d675eb344a191cf8d4532d0a2d04b4783255ef1c907144398abf419c156"
+    },
+    {
+      "file": "accessions_202408_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202408",
+      "sha256": "363cf93a493757ca985e8a943ff64f69455fab653c60de845c10d455a1a65af9"
+    },
+    {
+      "file": "accessions_202409_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202409",
+      "sha256": "e9e3432461a30ac03514a3d84350349653290d6bf0e334d113692de086b7e408"
+    },
+    {
+      "file": "accessions_202410_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202410",
+      "sha256": "f168e500d5f25989bb1ef513e889cd91073ded8699632f64bb63d094828c0c25"
+    },
+    {
+      "file": "accessions_202411_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202411",
+      "sha256": "204d5910a37dba9830c0754e66f526062043bf3fbeb5d183b5781b775dc852ba"
+    },
+    {
+      "file": "accessions_202412_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202412",
+      "sha256": "804fcc01c01ec5bcdd989d43bf462bfd3fe96789fe9b051bcb59e918af79860f"
+    },
+    {
+      "file": "accessions_202501_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202501",
+      "sha256": "a88e361e1044e5c59396e4d56a4826ca8dd3a8a96844d6ff98ae010e62d6157c"
+    },
+    {
+      "file": "accessions_202502_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202502",
+      "sha256": "1732fce25895fb6e299b9726bd44a53206d9c71080665b38f2c07e3c2d61b266"
+    },
+    {
+      "file": "accessions_202503_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202503",
+      "sha256": "191181f5bdbb26de9d3d178e69e287dd35442e66a863792c56aec2129906003c"
+    },
+    {
+      "file": "accessions_202504_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202504",
+      "sha256": "2a99c408d5cdd4caa5c8097b8c8690dfe8461b103efb45427ead3f7fb10b604d"
+    },
+    {
+      "file": "accessions_202505_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202505",
+      "sha256": "ae748580a0d404626e62271a0e8e2bfdc9d0cb89513b7964ab59f21f98205670"
+    },
+    {
+      "file": "accessions_202506_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202506",
+      "sha256": "85a0a47dbcbf6996e04c0d9644b92225cd1fe4f3a41bfb5e7efae6ab5919ea09"
+    },
+    {
+      "file": "accessions_202507_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202507",
+      "sha256": "ebb7f7d21a8c5233d21716100f66d98c969459da7ecfcf3472953aef7a7d9583"
+    },
+    {
+      "file": "accessions_202508_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202508",
+      "sha256": "f14c72f2076b550a84014e03b567c1c6f9d29f58bde54a28090f8a2c01399418"
+    },
+    {
+      "file": "accessions_202509_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202509",
+      "sha256": "7c4e2e70d08311d9cdccfe9f5dea46baeb7d121ad6aa4d16cd5132f85f2166c7"
+    },
+    {
+      "file": "accessions_202510_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202510",
+      "sha256": "5b6e8623d108a3d6d4bd9048b9baf8035034aae73c8cfc5bc79c8186086faf8b"
+    },
+    {
+      "file": "accessions_202511_5_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202511",
+      "sha256": "f1b3cc837347755152d0c0e5169df943017cde122a3067952f612e47ee512a9f"
+    },
+    {
+      "file": "accessions_202512_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202512",
+      "sha256": "d69cf08f489d574ebc1dd87278e5140002f1e0fa0c7d696e516fb15d2d500104"
+    },
+    {
+      "file": "accessions_202601_3_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202601",
+      "sha256": "a19885bb4200e65f6c1676517dda5f49c3f273f1381c68724d53c2d119827361"
+    },
+    {
+      "file": "accessions_202602_3_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202602",
+      "sha256": "544ca11df179c69a42d6eb8fc3e2f03dd1a89a2aae8eb382acba22e7468468aa"
+    },
+    {
+      "file": "accessions_202603_2_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202603",
+      "sha256": "e757f1c9e34ea013a2107050aaf8aff8b3cd29ffb37bea9167ec41a5c62c3a25"
+    },
+    {
+      "file": "accessions_202604_2_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202604",
+      "sha256": "f86ef6ba44853f2f9a06bba6a1e71eed1dc6a7b6edeb08b077176a199e551812"
+    },
+    {
+      "file": "accessions_202605_2_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202605",
+      "sha256": "e9bd27f32b018876d463e210fd289fc0583bff832eabae3c78c4c2aeff4499ec"
+    },
+    {
+      "file": "accessions_202606_4_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202606",
+      "sha256": "ce474c15a5dcab1401693269df3e064b0f3b3b14870cc055e67a1236afcc2d6c"
+    },
+    {
+      "file": "accessions_202607_2_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202607",
+      "sha256": "7063aacdcab323d6006d58724f7f3a6ea919f255d7986c185b685abff05a3322"
+    },
+    {
+      "file": "accessions_202608_1_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202608",
+      "sha256": "2b85504e4044c3927f2051611452ed47a94806ce2444cf02d3b63fe19d2df4fe"
+    },
+    {
+      "file": "accessions_202609_1_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202609",
+      "sha256": "aaf70ec6f79cf5090e63d1d43a69b9892f4e3f35f4c6bba8d51878fe9bcc05af"
+    },
+    {
+      "file": "accessions_202610_1_2026-12-12.txt",
+      "kind": "accessions",
+      "month": "202610",
+      "sha256": "bd5180952eceb9f3bb94daabfd960808dfbd96b569050aa6fd7c937cb2f3749f"
+    },
+    {
+      "file": "separations_202401_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202401",
+      "sha256": "37c932cb73bf487d35fb02f5886647ef6214089afe6cffd975798c082aa38112"
+    },
+    {
+      "file": "separations_202402_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202402",
+      "sha256": "c3562bd1e6757325e6da050dc34f337ea69344810692b12add9dbed01a0f688c"
+    },
+    {
+      "file": "separations_202403_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202403",
+      "sha256": "1c3738831982ee5743b0c3da2f949b2103f125f0271f7638c412823b444234dc"
+    },
+    {
+      "file": "separations_202404_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202404",
+      "sha256": "1d8cb53aa01edd7670197ab78f47e1d4d2dbae2cc83161ad20c10ea86885a162"
+    },
+    {
+      "file": "separations_202405_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202405",
+      "sha256": "d5e1c886df58f18906857202948d51d96696d8229b650e661ca82a8f68e90a7d"
+    },
+    {
+      "file": "separations_202406_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202406",
+      "sha256": "351f7fc09eb79ab6314ade9c82460a2fc4adffc4ff59891876b4afa9b336fe8c"
+    },
+    {
+      "file": "separations_202407_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202407",
+      "sha256": "0e9264a30adddb0c6c365ffca5d74a6c46e4721308eecb3f5698416c16217657"
+    },
+    {
+      "file": "separations_202408_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202408",
+      "sha256": "836f1381c77d5cde90c1a2e8574940c56662426ef739bd21d4538d5f2736d663"
+    },
+    {
+      "file": "separations_202409_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202409",
+      "sha256": "6476c3d7394f63725c153b5a9e1cf191d93713cf90090fde413e51a4cf0134b7"
+    },
+    {
+      "file": "separations_202410_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202410",
+      "sha256": "bdc6795d941c62ab68f8636d6a0ce98c771c83871f36f0192e874bb8ee73e4a9"
+    },
+    {
+      "file": "separations_202411_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202411",
+      "sha256": "8eaca2b8c7aabc8761b70e0b345644a858b206c27c679d1abdbf928c0b50da58"
+    },
+    {
+      "file": "separations_202412_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202412",
+      "sha256": "a1479a101d95118c609628dd78c7e4d06f59c6f503ca77ef6f7d2c117172975f"
+    },
+    {
+      "file": "separations_202501_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202501",
+      "sha256": "def889e35fb7eb705e57811a29c39431ef7e794a124abc2931875b890c435c67"
+    },
+    {
+      "file": "separations_202502_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202502",
+      "sha256": "929d716c998c815048a645aa373cb2f57f98a152b37d24cbe9b6d16947e4ef7d"
+    },
+    {
+      "file": "separations_202503_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202503",
+      "sha256": "d26cb895ef202c33929a4a7a52f814abeedf4bcc49ec1677f098cbcb11ffad59"
+    },
+    {
+      "file": "separations_202504_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202504",
+      "sha256": "39625a9a1bfa291ba4cf9263d66c7d65a8aea379cc680c7c56fa9c5c6686bb0d"
+    },
+    {
+      "file": "separations_202505_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202505",
+      "sha256": "5bd0e35e85760cfcd44226e7b32baf469350b241ad71d3890fa9eae53d7a6672"
+    },
+    {
+      "file": "separations_202506_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202506",
+      "sha256": "7b0e2467975430d7b68a56a5b658e1113bc1362a264aeeda8cbfc7c9d774fc5a"
+    },
+    {
+      "file": "separations_202507_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202507",
+      "sha256": "a388b68b8cb4585da683c2c316601cbc21ab59008d4ea29d434e586a6141a17e"
+    },
+    {
+      "file": "separations_202508_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202508",
+      "sha256": "b4e424981d314c8340c873696babdd73d1123ae57cea098314ff5e3106126580"
+    },
+    {
+      "file": "separations_202509_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202509",
+      "sha256": "98416d1185985d243ba17c05352ec5d5dac784ab441f63dc44e729bf6d6f5992"
+    },
+    {
+      "file": "separations_202510_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202510",
+      "sha256": "7a440848fd4088c38aa3134f59669964ce51ab2725b9b19d03283c9ba66df48f"
+    },
+    {
+      "file": "separations_202511_5_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202511",
+      "sha256": "657f95625a91fecbdd13fe15e3064f8fc642f3458a4ca254a380cccb670ca051"
+    },
+    {
+      "file": "separations_202512_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202512",
+      "sha256": "b3e3f897886d5d489b16e49ea6e2e60fc84ec120ebbe5ba717847af5d7f46b2b"
+    },
+    {
+      "file": "separations_202601_3_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202601",
+      "sha256": "182d3aabfe4286089b65e672a5b10dd88ed529e67cd91b66d2e8b52ca917b73f"
+    },
+    {
+      "file": "separations_202602_3_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202602",
+      "sha256": "1e7faf12ef434fa1597d02fbd1f71b70aea85af32c83bf900e79026d00cd1787"
+    },
+    {
+      "file": "separations_202603_2_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202603",
+      "sha256": "acd7b31352f6d1cd4dc80af647199bbcb7e6918ced9affef5e6ad78b0120b2c7"
+    },
+    {
+      "file": "separations_202604_2_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202604",
+      "sha256": "133026de7846de3d1bcfbb392cca7311c3f363a6aa28ac1f5d2f891eb99946e6"
+    },
+    {
+      "file": "separations_202605_2_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202605",
+      "sha256": "e83c61163433b768c6cd35f392bbbb79490ad0409e829f2db099b0a2d1e77ce4"
+    },
+    {
+      "file": "separations_202606_4_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202606",
+      "sha256": "d6c6b26417cb2e23b4a696521671f7c4b0b5151751be8581d627fdfb0f8a3090"
+    },
+    {
+      "file": "separations_202607_2_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202607",
+      "sha256": "271f8f9e7d3830f44f6e5f927739bf3b3907201e57f00d19a9391ad7615bd406"
+    },
+    {
+      "file": "separations_202608_1_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202608",
+      "sha256": "1967f37d24e97f9f90e04756c63b8a53eaaa45c7f809da94122d487bd718ac7e"
+    },
+    {
+      "file": "separations_202609_1_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202609",
+      "sha256": "ffa5491ad995e0bfc27292000c6b0406b7603f4a218f80582e480ca996241ba6"
+    },
+    {
+      "file": "separations_202610_1_2026-12-12.txt",
+      "kind": "separations",
+      "month": "202610",
+      "sha256": "b86af8fe1e393c0a0cf1caaa734f0721d8e2cd15111658f61bec9de1d15630ef"
+    }
+  ],
+  "roster": {
+    "0006": "Correctional Institution Administration",
+    "0007": "Correctional Officer",
+    "0018": "Safety and Occupational Health Management",
+    "0020": "Community Planning",
+    "0025": "Park Ranger",
+    "0028": "Environmental Protection Specialist",
+    "0060": "Chaplain",
+    "0080": "Security Administration",
+    "0081": "Fire Protection and Prevention",
+    "0083": "Police",
+    "0085": "Security Guard",
+    "0086": "Security Clerical and Assistance",
+    "0089": "Emergency Management Specialist",
+    "0101": "Social Science",
+    "0102": "Social Science Aid and Technician",
+    "0105": "Social Insurance Administration",
+    "0107": "Health Insurance Administration",
+    "0110": "Economist",
+    "0130": "Foreign Affairs",
+    "0132": "Intelligence",
+    "0150": "Geography",
+    "0180": "Psychology",
+    "0185": "Social Work",
+    "0186": "Social Services Aid and Assistant",
+    "0188": "Recreation Specialist",
+    "0193": "Archeology",
+    "0201": "Human Resources Management",
+    "0203": "Human Resources Assistance",
+    "0260": "Equal Employment Opportunity",
+    "0301": "Miscellaneous Administration and Program",
+    "0303": "Miscellaneous Clerk and Assistant",
+    "0305": "Mail and File",
+    "0306": "Government Information Specialist",
+    "0308": "Records and Information Management",
+    "0318": "Secretary",
+    "0326": "Office Automation Clerical and Assistance",
+    "0340": "Program Management",
+    "0341": "Administrative Officer",
+    "0342": "Support Services Administration",
+    "0343": "Management and Program Analysis",
+    "0344": "Management and Program Clerical and Assistance",
+    "0346": "Logistics Management",
+    "0391": "Telecommunications",
+    "0399": "Administration and Office Support Student Trainee",
+    "0401": "General Natural Resources Management and Biological Sciences",
+    "0403": "Microbiology",
+    "0404": "Biological Science Technician",
+    "0408": "Ecology",
+    "0457": "Soil Conservation",
+    "0460": "Forestry",
+    "0482": "Fish Biology",
+    "0486": "Wildlife Biology",
+    "0501": "Financial Administration and Program",
+    "0503": "Financial Clerical and Assistance",
+    "0505": "Financial Management",
+    "0510": "Accounting",
+    "0511": "Auditing",
+    "0512": "Internal Revenue Agent",
+    "0525": "Accounting Technician",
+    "0544": "Civilian Pay",
+    "0545": "Military Pay",
+    "0560": "Budget Analysis",
+    "0570": "Financial Institution Examining",
+    "0592": "Tax Examining",
+    "0601": "General Health Science",
+    "0602": "Medical Officer",
+    "0603": "Physician Assistant",
+    "0610": "Nurse",
+    "0620": "Practical Nurse",
+    "0621": "Nursing Assistant",
+    "0622": "Medical Supply Aide and Technician",
+    "0630": "Dietitian and Nutritionist",
+    "0631": "Occupational Therapist",
+    "0633": "Physical Therapist",
+    "0636": "Rehabilitation Therapy Assistant",
+    "0638": "Recreation/creative Arts Therapist",
+    "0640": "Health Aid and Technician",
+    "0644": "Medical Technologist",
+    "0645": "Medical Technician",
+    "0647": "Diagnostic Radiologic Technologist",
+    "0649": "Medical Instrument Technician",
+    "0660": "Pharmacist",
+    "0661": "Pharmacy Technician",
+    "0662": "Optometrist",
+    "0665": "Speech Pathology and Audiology",
+    "0671": "Health System Specialist",
+    "0675": "Medical Records Technician",
+    "0679": "Medical Support Assistance",
+    "0680": "Dental Officer",
+    "0681": "Dental Assistant",
+    "0685": "Public Health Program Specialist",
+    "0690": "Industrial Hygiene",
+    "0696": "Consumer Safety",
+    "0701": "Veterinary Medical Science",
+    "0801": "General Engineering",
+    "0802": "Engineering Technical",
+    "0806": "Materials Engineering",
+    "0808": "Architecture",
+    "0809": "Construction Control Technical",
+    "0810": "Civil Engineering",
+    "0819": "Environmental Engineering",
+    "0828": "Construction Analyst",
+    "0830": "Mechanical Engineering",
+    "0840": "Nuclear Engineering",
+    "0850": "Electrical Engineering",
+    "0854": "Computer Engineering",
+    "0855": "Electronics Engineering",
+    "0856": "Electronics Technical",
+    "0858": "Bioengineering & Biomedical Engineering",
+    "0861": "Aerospace Engineering",
+    "0895": "Industrial Engineering Technical",
+    "0899": "Engineering and Architecture Student Trainee",
+    "0901": "General Legal and Kindred Administration",
+    "0905": "General Attorney",
+    "0930": "Hearings and Appeals",
+    "0935": "Administrative Law Judge",
+    "0950": "Paralegal Specialist",
+    "0962": "Contact Representative",
+    "0963": "Legal Instruments Examining",
+    "0967": "Passport and Visa Examining",
+    "0986": "Legal Assistance",
+    "0991": "Worker's Compensation Claims Examining",
+    "0996": "Veterans Claims Examining",
+    "0998": "Claims Assistance and Examining",
+    "1001": "General Arts and Information",
+    "1035": "Public Affairs",
+    "1082": "Writing and Editing",
+    "1083": "Technical Writing and Editing",
+    "1084": "Visual Information",
+    "1101": "General Business and Industry",
+    "1102": "Contracting",
+    "1105": "Purchasing",
+    "1109": "Grants Management",
+    "1144": "Commissary Management",
+    "1150": "Industrial Specialist",
+    "1152": "Production Control",
+    "1160": "Financial Analysis",
+    "1165": "Loan Specialist",
+    "1169": "Internal Revenue Officer",
+    "1170": "Realty",
+    "1173": "Housing Management",
+    "1176": "Building Management",
+    "1224": "Patent Examining",
+    "1301": "General Physical Science",
+    "1310": "Physics",
+    "1311": "Physical Science Technician",
+    "1315": "Hydrology",
+    "1316": "Hydrologic Technician",
+    "1320": "Chemistry",
+    "1340": "Meteorology",
+    "1350": "Geology",
+    "1421": "Archives Technician",
+    "1515": "Operations Research",
+    "1520": "Mathematics",
+    "1529": "Mathematical Statistics",
+    "1530": "Statistics",
+    "1550": "Computer Science",
+    "1560": "Data Science Series",
+    "1601": "Equipment Facilities, and Services",
+    "1640": "Facility Operations Services",
+    "1670": "Equipment Services",
+    "1701": "General Education and Training",
+    "1702": "Education and Training Technician",
+    "1710": "Education and Vocational Training",
+    "1712": "Training Instruction",
+    "1750": "Instructional Systems",
+    "1801": "General Inspection, Investigation, Enforcement, and Compliance Series",
+    "1802": "Compliance Inspection and Support",
+    "1805": "Investigative Analysis",
+    "1810": "General Investigation",
+    "1811": "Criminal Investigation",
+    "1822": "Mine Safety and Health Inspection Series",
+    "1825": "Aviation Safety",
+    "1849": "Wage and Hour Investigation Series",
+    "1862": "Consumer Safety Inspection",
+    "1889": "Import Compliance Series",
+    "1895": "Customs and Border Protection",
+    "1896": "Border Patrol Enforcement Series",
+    "1910": "Quality Assurance",
+    "1980": "Agricultural Commodity Grading",
+    "2001": "General Supply",
+    "2003": "Supply Program Management",
+    "2005": "Supply Clerical and Technician",
+    "2010": "Inventory Management",
+    "2091": "Sales Store Clerical",
+    "2101": "Transportation Specialist",
+    "2102": "Transportation Clerk and Assistant",
+    "2130": "Traffic Management",
+    "2150": "Transportation Operations",
+    "2151": "Dispatching",
+    "2152": "Air Traffic Control",
+    "2181": "Aircraft Operation",
+    "2210": "Information Technology Management",
+    "2604": "Electronics Mechanic",
+    "2606": "Electronic Industrial Controls Mechanic",
+    "2610": "Electronic Integrated Systems Mechanic",
+    "2805": "Electrician",
+    "2810": "High Voltage Electrician",
+    "2892": "Aircraft Electrician",
+    "3414": "Machining",
+    "3502": "Laboring",
+    "3566": "Custodial Working",
+    "3703": "Welding",
+    "3806": "Sheet Metal Mechanic",
+    "3820": "Shipfitting",
+    "4102": "Painting",
+    "4204": "Pipefitting",
+    "4352": "Composite/plastic Fabricating",
+    "4607": "Carpentry",
+    "4701": "Misc General Maintenance & Operations Work",
+    "4742": "Utility Systems Repairing-operating",
+    "4749": "Maintenance Mechanic",
+    "5210": "Rigging",
+    "5306": "Air Conditioning Equipment Mechanic",
+    "5334": "Marine Machinery Mechanic",
+    "5352": "Industrial Equipment Mechanic",
+    "5378": "Powered Support Systems Mechanic",
+    "5426": "Lock and Dam Operating",
+    "5703": "Motor Vehicle Operating",
+    "5716": "Engineering Equipment Operating",
+    "5801": "Misc Transportation/mobile Equipmt Maintne",
+    "5803": "Heavy Mobile Equipment Mechanic",
+    "5823": "Automotive Mechanic",
+    "6901": "Misc Warehousing and Stock Handling",
+    "6904": "Tools and Parts Attending",
+    "6907": "Materials Handler",
+    "6910": "Materials Expediting",
+    "6912": "Materials Examining and Identifying",
+    "6914": "Store Working",
+    "7404": "Cooking",
+    "7407": "Meatcutting",
+    "7408": "Food Service Working",
+    "8602": "Aircraft Engine Mechanic",
+    "8801": "Miscellaneous Aircraft Overhaul",
+    "8852": "Aircraft Mechanic",
+    "WFIRE": "Wildland Fire Management and Forestry Technician (0456 + 0462 combined)"
+  },
+  "counts": {
+    "2024/ALL": [
+      226926,
+      155370,
+      224716,
+      152446
+    ],
+    "2024/0006": [
+      14,
+      91,
+      14,
+      91
+    ],
+    "2024/0007": [
+      2161,
+      851,
+      2163,
+      845
+    ],
+    "2024/0018": [
+      351,
+      346,
+      345,
+      336
+    ],
+    "2024/0020": [
+      125,
+      42,
+      124,
+      40
+    ],
+    "2024/0025": [
+      2203,
+      1858,
+      2209,
+      1825
+    ],
+    "2024/0028": [
+      469,
+      291,
+      460,
+      284
+    ],
+    "2024/0060": [
+      202,
+      188,
+      196,
+      184
+    ],
+    "2024/0080": [
+      1727,
+      1006,
+      1707,
+      989
+    ],
+    "2024/0081": [
+      945,
+      600,
+      949,
+      598
+    ],
+    "2024/0083": [
+      1754,
+      1319,
+      1742,
+      1289
+    ],
+    "2024/0085": [
+      1043,
+      683,
+      1048,
+      676
+    ],
+    "2024/0086": [
+      486,
+      413,
+      479,
+      411
+    ],
+    "2024/0089": [
+      1398,
+      1208,
+      1393,
+      1178
+    ],
+    "2024/0101": [
+      1839,
+      834,
+      1817,
+      826
+    ],
+    "2024/0102": [
+      386,
+      332,
+      375,
+      327
+    ],
+    "2024/0105": [
+      419,
+      1011,
+      391,
+      997
+    ],
+    "2024/0107": [
+      94,
+      86,
+      94,
+      85
+    ],
+    "2024/0110": [
+      347,
+      182,
+      324,
+      177
+    ],
+    "2024/0130": [
+      532,
+      254,
+      523,
+      244
+    ],
+    "2024/0132": [
+      1271,
+      722,
+      1279,
+      709
+    ],
+    "2024/0150": [
+      83,
+      37,
+      83,
+      37
+    ],
+    "2024/0180": [
+      1619,
+      1209,
+      1582,
+      1205
+    ],
+    "2024/0185": [
+      2590,
+      1734,
+      2567,
+      1728
+    ],
+    "2024/0186": [
+      172,
+      132,
+      172,
+      133
+    ],
+    "2024/0188": [
+      54,
+      62,
+      53,
+      62
+    ],
+    "2024/0193": [
+      208,
+      85,
+      209,
+      81
+    ],
+    "2024/0201": [
+      2396,
+      1743,
+      2322,
+      1708
+    ],
+    "2024/0203": [
+      1569,
+      923,
+      1560,
+      904
+    ],
+    "2024/0260": [
+      231,
+      151,
+      222,
+      151
+    ],
+    "2024/0301": [
+      8625,
+      6536,
+      8501,
+      6397
+    ],
+    "2024/0303": [
+      9017,
+      6999,
+      8926,
+      6632
+    ],
+    "2024/0305": [
+      195,
+      207,
+      189,
+      205
+    ],
+    "2024/0306": [
+      157,
+      108,
+      152,
+      107
+    ],
+    "2024/0308": [
+      78,
+      45,
+      77,
+      43
+    ],
+    "2024/0318": [
+      879,
+      632,
+      873,
+      624
+    ],
+    "2024/0326": [
+      269,
+      208,
+      270,
+      205
+    ],
+    "2024/0340": [
+      623,
+      942,
+      625,
+      930
+    ],
+    "2024/0341": [
+      407,
+      452,
+      399,
+      444
+    ],
+    "2024/0342": [
+      168,
+      121,
+      166,
+      119
+    ],
+    "2024/0343": [
+      5141,
+      3411,
+      5087,
+      3360
+    ],
+    "2024/0344": [
+      483,
+      273,
+      484,
+      266
+    ],
+    "2024/0346": [
+      1406,
+      1171,
+      1415,
+      1147
+    ],
+    "2024/0391": [
+      343,
+      291,
+      340,
+      281
+    ],
+    "2024/0399": [
+      3013,
+      2184,
+      3008,
+      2140
+    ],
+    "2024/0401": [
+      2204,
+      1004,
+      2187,
+      989
+    ],
+    "2024/0403": [
+      86,
+      93,
+      85,
+      90
+    ],
+    "2024/0404": [
+      3010,
+      2307,
+      3009,
+      2204
+    ],
+    "2024/0408": [
+      78,
+      43,
+      77,
+      41
+    ],
+    "2024/0457": [
+      228,
+      178,
+      226,
+      171
+    ],
+    "2024/0460": [
+      95,
+      66,
+      94,
+      65
+    ],
+    "2024/0482": [
+      104,
+      87,
+      104,
+      83
+    ],
+    "2024/0486": [
+      77,
+      71,
+      73,
+      71
+    ],
+    "2024/0501": [
+      1807,
+      1278,
+      1785,
+      1267
+    ],
+    "2024/0503": [
+      1402,
+      854,
+      1394,
+      840
+    ],
+    "2024/0505": [
+      26,
+      50,
+      25,
+      49
+    ],
+    "2024/0510": [
+      621,
+      422,
+      595,
+      412
+    ],
+    "2024/0511": [
+      664,
+      455,
+      657,
+      452
+    ],
+    "2024/0512": [
+      3213,
+      456,
+      3209,
+      452
+    ],
+    "2024/0525": [
+      557,
+      335,
+      552,
+      327
+    ],
+    "2024/0544": [
+      166,
+      72,
+      165,
+      72
+    ],
+    "2024/0545": [
+      198,
+      108,
+      200,
+      107
+    ],
+    "2024/0560": [
+      883,
+      591,
+      866,
+      576
+    ],
+    "2024/0570": [
+      500,
+      322,
+      496,
+      320
+    ],
+    "2024/0592": [
+      2598,
+      1101,
+      2581,
+      1085
+    ],
+    "2024/0601": [
+      1574,
+      1052,
+      1563,
+      1040
+    ],
+    "2024/0602": [
+      3164,
+      2530,
+      3136,
+      2505
+    ],
+    "2024/0603": [
+      354,
+      237,
+      351,
+      236
+    ],
+    "2024/0610": [
+      7640,
+      6215,
+      7600,
+      6170
+    ],
+    "2024/0620": [
+      1255,
+      1355,
+      1240,
+      1341
+    ],
+    "2024/0621": [
+      1379,
+      1471,
+      1357,
+      1462
+    ],
+    "2024/0622": [
+      307,
+      259,
+      305,
+      258
+    ],
+    "2024/0630": [
+      360,
+      251,
+      355,
+      251
+    ],
+    "2024/0631": [
+      177,
+      116,
+      175,
+      114
+    ],
+    "2024/0633": [
+      305,
+      172,
+      295,
+      170
+    ],
+    "2024/0636": [
+      103,
+      90,
+      101,
+      89
+    ],
+    "2024/0638": [
+      49,
+      50,
+      49,
+      50
+    ],
+    "2024/0640": [
+      1389,
+      1349,
+      1381,
+      1331
+    ],
+    "2024/0644": [
+      452,
+      364,
+      442,
+      361
+    ],
+    "2024/0645": [
+      395,
+      323,
+      392,
+      321
+    ],
+    "2024/0647": [
+      408,
+      304,
+      400,
+      296
+    ],
+    "2024/0649": [
+      290,
+      252,
+      286,
+      251
+    ],
+    "2024/0660": [
+      1320,
+      762,
+      1309,
+      754
+    ],
+    "2024/0661": [
+      602,
+      434,
+      602,
+      426
+    ],
+    "2024/0662": [
+      296,
+      220,
+      294,
+      217
+    ],
+    "2024/0665": [
+      282,
+      234,
+      285,
+      234
+    ],
+    "2024/0671": [
+      447,
+      403,
+      444,
+      401
+    ],
+    "2024/0675": [
+      474,
+      361,
+      470,
+      359
+    ],
+    "2024/0679": [
+      4170,
+      2976,
+      4152,
+      2951
+    ],
+    "2024/0680": [
+      336,
+      299,
+      336,
+      296
+    ],
+    "2024/0681": [
+      433,
+      256,
+      430,
+      249
+    ],
+    "2024/0685": [
+      323,
+      270,
+      324,
+      269
+    ],
+    "2024/0690": [
+      109,
+      99,
+      103,
+      98
+    ],
+    "2024/0696": [
+      194,
+      86,
+      193,
+      86
+    ],
+    "2024/0701": [
+      99,
+      108,
+      98,
+      105
+    ],
+    "2024/0801": [
+      2201,
+      1402,
+      2156,
+      1386
+    ],
+    "2024/0802": [
+      1182,
+      809,
+      1171,
+      798
+    ],
+    "2024/0806": [
+      71,
+      51,
+      71,
+      49
+    ],
+    "2024/0808": [
+      203,
+      98,
+      198,
+      96
+    ],
+    "2024/0809": [
+      169,
+      108,
+      169,
+      107
+    ],
+    "2024/0810": [
+      921,
+      490,
+      914,
+      486
+    ],
+    "2024/0819": [
+      180,
+      148,
+      175,
+      147
+    ],
+    "2024/0828": [
+      46,
+      65,
+      48,
+      70
+    ],
+    "2024/0830": [
+      1058,
+      475,
+      1050,
+      471
+    ],
+    "2024/0840": [
+      284,
+      105,
+      284,
+      105
+    ],
+    "2024/0850": [
+      462,
+      206,
+      464,
+      205
+    ],
+    "2024/0854": [
+      299,
+      184,
+      292,
+      183
+    ],
+    "2024/0855": [
+      710,
+      673,
+      708,
+      673
+    ],
+    "2024/0856": [
+      468,
+      370,
+      465,
+      362
+    ],
+    "2024/0858": [
+      101,
+      30,
+      102,
+      30
+    ],
+    "2024/0861": [
+      631,
+      329,
+      621,
+      328
+    ],
+    "2024/0895": [
+      9,
+      35,
+      9,
+      35
+    ],
+    "2024/0899": [
+      1808,
+      925,
+      1806,
+      911
+    ],
+    "2024/0901": [
+      1105,
+      800,
+      1055,
+      791
+    ],
+    "2024/0905": [
+      3202,
+      2018,
+      3023,
+      1986
+    ],
+    "2024/0930": [
+      561,
+      106,
+      441,
+      105
+    ],
+    "2024/0935": [
+      8,
+      70,
+      6,
+      71
+    ],
+    "2024/0950": [
+      498,
+      510,
+      492,
+      507
+    ],
+    "2024/0962": [
+      6825,
+      3414,
+      6766,
+      3366
+    ],
+    "2024/0963": [
+      203,
+      59,
+      201,
+      59
+    ],
+    "2024/0967": [
+      338,
+      105,
+      315,
+      100
+    ],
+    "2024/0986": [
+      417,
+      310,
+      402,
+      303
+    ],
+    "2024/0991": [
+      31,
+      37,
+      29,
+      36
+    ],
+    "2024/0996": [
+      2163,
+      876,
+      2101,
+      873
+    ],
+    "2024/0998": [
+      20,
+      82,
+      21,
+      80
+    ],
+    "2024/1001": [
+      362,
+      277,
+      361,
+      273
+    ],
+    "2024/1035": [
+      774,
+      418,
+      764,
+      410
+    ],
+    "2024/1082": [
+      95,
+      63,
+      96,
+      62
+    ],
+    "2024/1083": [
+      78,
+      46,
+      79,
+      45
+    ],
+    "2024/1084": [
+      133,
+      82,
+      130,
+      77
+    ],
+    "2024/1101": [
+      3030,
+      1869,
+      3007,
+      1839
+    ],
+    "2024/1102": [
+      3623,
+      1390,
+      3544,
+      1361
+    ],
+    "2024/1105": [
+      276,
+      233,
+      274,
+      233
+    ],
+    "2024/1109": [
+      401,
+      115,
+      399,
+      112
+    ],
+    "2024/1144": [
+      6,
+      63,
+      6,
+      56
+    ],
+    "2024/1150": [
+      41,
+      44,
+      41,
+      43
+    ],
+    "2024/1152": [
+      346,
+      390,
+      347,
+      384
+    ],
+    "2024/1160": [
+      112,
+      44,
+      105,
+      43
+    ],
+    "2024/1165": [
+      632,
+      560,
+      640,
+      557
+    ],
+    "2024/1169": [
+      550,
+      209,
+      541,
+      208
+    ],
+    "2024/1170": [
+      278,
+      179,
+      273,
+      175
+    ],
+    "2024/1173": [
+      203,
+      134,
+      202,
+      132
+    ],
+    "2024/1176": [
+      81,
+      59,
+      79,
+      59
+    ],
+    "2024/1224": [
+      1191,
+      401,
+      1192,
+      396
+    ],
+    "2024/1301": [
+      823,
+      424,
+      812,
+      417
+    ],
+    "2024/1310": [
+      158,
+      109,
+      157,
+      109
+    ],
+    "2024/1311": [
+      255,
+      137,
+      256,
+      133
+    ],
+    "2024/1315": [
+      95,
+      88,
+      93,
+      87
+    ],
+    "2024/1316": [
+      217,
+      167,
+      216,
+      166
+    ],
+    "2024/1320": [
+      259,
+      205,
+      259,
+      202
+    ],
+    "2024/1340": [
+      86,
+      88,
+      85,
+      87
+    ],
+    "2024/1350": [
+      83,
+      80,
+      79,
+      79
+    ],
+    "2024/1421": [
+      237,
+      101,
+      234,
+      101
+    ],
+    "2024/1515": [
+      475,
+      225,
+      477,
+      222
+    ],
+    "2024/1520": [
+      70,
+      42,
+      68,
+      42
+    ],
+    "2024/1529": [
+      125,
+      60,
+      127,
+      60
+    ],
+    "2024/1530": [
+      272,
+      119,
+      250,
+      118
+    ],
+    "2024/1550": [
+      1084,
+      418,
+      1077,
+      416
+    ],
+    "2024/1560": [
+      411,
+      32,
+      410,
+      32
+    ],
+    "2024/1601": [
+      267,
+      259,
+      266,
+      255
+    ],
+    "2024/1640": [
+      242,
+      177,
+      239,
+      174
+    ],
+    "2024/1670": [
+      303,
+      276,
+      301,
+      272
+    ],
+    "2024/1701": [
+      2189,
+      1500,
+      2239,
+      1480
+    ],
+    "2024/1702": [
+      1389,
+      1019,
+      1378,
+      1004
+    ],
+    "2024/1710": [
+      692,
+      635,
+      694,
+      614
+    ],
+    "2024/1712": [
+      1113,
+      748,
+      1109,
+      738
+    ],
+    "2024/1750": [
+      195,
+      115,
+      195,
+      112
+    ],
+    "2024/1801": [
+      3071,
+      1630,
+      2936,
+      1594
+    ],
+    "2024/1802": [
+      7374,
+      4108,
+      7347,
+      4027
+    ],
+    "2024/1805": [
+      169,
+      55,
+      158,
+      55
+    ],
+    "2024/1810": [
+      290,
+      131,
+      281,
+      129
+    ],
+    "2024/1811": [
+      2037,
+      2009,
+      2029,
+      1964
+    ],
+    "2024/1822": [
+      85,
+      73,
+      85,
+      71
+    ],
+    "2024/1825": [
+      261,
+      214,
+      265,
+      212
+    ],
+    "2024/1849": [
+      28,
+      50,
+      28,
+      49
+    ],
+    "2024/1862": [
+      245,
+      238,
+      244,
+      230
+    ],
+    "2024/1889": [
+      84,
+      30,
+      84,
+      29
+    ],
+    "2024/1895": [
+      1071,
+      567,
+      1073,
+      551
+    ],
+    "2024/1896": [
+      903,
+      517,
+      905,
+      518
+    ],
+    "2024/1910": [
+      508,
+      508,
+      504,
+      487
+    ],
+    "2024/1980": [
+      133,
+      137,
+      130,
+      122
+    ],
+    "2024/2001": [
+      301,
+      235,
+      296,
+      231
+    ],
+    "2024/2003": [
+      449,
+      347,
+      448,
+      332
+    ],
+    "2024/2005": [
+      1256,
+      1053,
+      1248,
+      1032
+    ],
+    "2024/2010": [
+      274,
+      320,
+      274,
+      307
+    ],
+    "2024/2091": [
+      694,
+      433,
+      688,
+      416
+    ],
+    "2024/2101": [
+      637,
+      467,
+      651,
+      459
+    ],
+    "2024/2102": [
+      404,
+      271,
+      404,
+      259
+    ],
+    "2024/2130": [
+      106,
+      102,
+      104,
+      100
+    ],
+    "2024/2150": [
+      132,
+      122,
+      130,
+      119
+    ],
+    "2024/2151": [
+      330,
+      223,
+      328,
+      219
+    ],
+    "2024/2152": [
+      1756,
+      1128,
+      1758,
+      1128
+    ],
+    "2024/2181": [
+      366,
+      439,
+      365,
+      427
+    ],
+    "2024/2210": [
+      7832,
+      4217,
+      7662,
+      4128
+    ],
+    "2024/2604": [
+      327,
+      230,
+      325,
+      227
+    ],
+    "2024/2606": [
+      89,
+      67,
+      88,
+      67
+    ],
+    "2024/2610": [
+      240,
+      275,
+      238,
+      271
+    ],
+    "2024/2805": [
+      466,
+      275,
+      466,
+      271
+    ],
+    "2024/2810": [
+      138,
+      92,
+      136,
+      92
+    ],
+    "2024/2892": [
+      183,
+      166,
+      180,
+      160
+    ],
+    "2024/3414": [
+      244,
+      194,
+      245,
+      191
+    ],
+    "2024/3502": [
+      1201,
+      862,
+      1201,
+      812
+    ],
+    "2024/3566": [
+      1820,
+      1876,
+      1796,
+      1859
+    ],
+    "2024/3703": [
+      222,
+      138,
+      222,
+      135
+    ],
+    "2024/3806": [
+      566,
+      407,
+      565,
+      404
+    ],
+    "2024/3820": [
+      98,
+      49,
+      98,
+      49
+    ],
+    "2024/4102": [
+      378,
+      229,
+      378,
+      223
+    ],
+    "2024/4204": [
+      253,
+      165,
+      252,
+      164
+    ],
+    "2024/4352": [
+      87,
+      88,
+      86,
+      87
+    ],
+    "2024/4607": [
+      103,
+      80,
+      103,
+      81
+    ],
+    "2024/4701": [
+      139,
+      174,
+      139,
+      172
+    ],
+    "2024/4742": [
+      157,
+      115,
+      154,
+      113
+    ],
+    "2024/4749": [
+      1864,
+      1392,
+      1856,
+      1352
+    ],
+    "2024/5210": [
+      139,
+      105,
+      139,
+      99
+    ],
+    "2024/5306": [
+      248,
+      128,
+      249,
+      128
+    ],
+    "2024/5334": [
+      267,
+      154,
+      263,
+      152
+    ],
+    "2024/5352": [
+      59,
+      45,
+      58,
+      45
+    ],
+    "2024/5378": [
+      179,
+      174,
+      179,
+      168
+    ],
+    "2024/5426": [
+      114,
+      68,
+      115,
+      67
+    ],
+    "2024/5703": [
+      566,
+      474,
+      552,
+      467
+    ],
+    "2024/5716": [
+      272,
+      240,
+      270,
+      234
+    ],
+    "2024/5801": [
+      895,
+      766,
+      897,
+      750
+    ],
+    "2024/5803": [
+      485,
+      421,
+      495,
+      418
+    ],
+    "2024/5823": [
+      95,
+      68,
+      96,
+      65
+    ],
+    "2024/6901": [
+      324,
+      211,
+      321,
+      202
+    ],
+    "2024/6904": [
+      169,
+      88,
+      170,
+      86
+    ],
+    "2024/6907": [
+      809,
+      543,
+      807,
+      526
+    ],
+    "2024/6910": [
+      115,
+      75,
+      114,
+      73
+    ],
+    "2024/6912": [
+      219,
+      128,
+      220,
+      124
+    ],
+    "2024/6914": [
+      491,
+      368,
+      487,
+      352
+    ],
+    "2024/7404": [
+      273,
+      323,
+      276,
+      322
+    ],
+    "2024/7407": [
+      63,
+      82,
+      63,
+      80
+    ],
+    "2024/7408": [
+      997,
+      799,
+      995,
+      792
+    ],
+    "2024/8602": [
+      169,
+      272,
+      170,
+      264
+    ],
+    "2024/8801": [
+      44,
+      112,
+      43,
+      110
+    ],
+    "2024/8852": [
+      1265,
+      1046,
+      1263,
+      1013
+    ],
+    "2024/WFIRE": [
+      8117,
+      4929,
+      8139,
+      4838
+    ],
+    "2025/ALL": [
+      92916,
+      295218,
+      100120,
+      318915
+    ],
+    "2025/0006": [
+      5,
+      218,
+      4,
+      217
+    ],
+    "2025/0007": [
+      1212,
+      1393,
+      1233,
+      1395
+    ],
+    "2025/0018": [
+      125,
+      657,
+      129,
+      676
+    ],
+    "2025/0020": [
+      19,
+      243,
+      19,
+      261
+    ],
+    "2025/0025": [
+      1617,
+      1130,
+      1664,
+      1619
+    ],
+    "2025/0028": [
+      115,
+      892,
+      118,
+      929
+    ],
+    "2025/0060": [
+      82,
+      186,
+      95,
+      193
+    ],
+    "2025/0080": [
+      577,
+      2170,
+      603,
+      2261
+    ],
+    "2025/0081": [
+      403,
+      693,
+      420,
+      715
+    ],
+    "2025/0083": [
+      1055,
+      1449,
+      1092,
+      1512
+    ],
+    "2025/0085": [
+      349,
+      709,
+      356,
+      744
+    ],
+    "2025/0086": [
+      131,
+      546,
+      140,
+      577
+    ],
+    "2025/0089": [
+      386,
+      1625,
+      394,
+      1735
+    ],
+    "2025/0101": [
+      484,
+      2226,
+      493,
+      2303
+    ],
+    "2025/0102": [
+      123,
+      280,
+      128,
+      304
+    ],
+    "2025/0105": [
+      3,
+      2511,
+      3,
+      2545
+    ],
+    "2025/0107": [
+      62,
+      454,
+      61,
+      496
+    ],
+    "2025/0110": [
+      40,
+      879,
+      44,
+      905
+    ],
+    "2025/0130": [
+      187,
+      1171,
+      211,
+      1260
+    ],
+    "2025/0132": [
+      452,
+      1305,
+      468,
+      1378
+    ],
+    "2025/0150": [
+      25,
+      135,
+      25,
+      141
+    ],
+    "2025/0180": [
+      1186,
+      1775,
+      1267,
+      1829
+    ],
+    "2025/0185": [
+      1475,
+      2318,
+      1635,
+      2415
+    ],
+    "2025/0186": [
+      52,
+      148,
+      54,
+      152
+    ],
+    "2025/0188": [
+      15,
+      111,
+      15,
+      116
+    ],
+    "2025/0193": [
+      42,
+      230,
+      42,
+      238
+    ],
+    "2025/0201": [
+      609,
+      5675,
+      620,
+      6023
+    ],
+    "2025/0203": [
+      322,
+      1801,
+      326,
+      1875
+    ],
+    "2025/0260": [
+      39,
+      604,
+      42,
+      643
+    ],
+    "2025/0301": [
+      4862,
+      21032,
+      5086,
+      21820
+    ],
+    "2025/0303": [
+      3450,
+      9769,
+      3530,
+      10428
+    ],
+    "2025/0305": [
+      28,
+      334,
+      30,
+      354
+    ],
+    "2025/0306": [
+      26,
+      420,
+      25,
+      469
+    ],
+    "2025/0308": [
+      18,
+      167,
+      19,
+      181
+    ],
+    "2025/0318": [
+      210,
+      1326,
+      209,
+      1422
+    ],
+    "2025/0326": [
+      45,
+      360,
+      42,
+      376
+    ],
+    "2025/0340": [
+      341,
+      2935,
+      374,
+      3150
+    ],
+    "2025/0341": [
+      110,
+      1459,
+      113,
+      1532
+    ],
+    "2025/0342": [
+      28,
+      387,
+      28,
+      433
+    ],
+    "2025/0343": [
+      1139,
+      15585,
+      1175,
+      16701
+    ],
+    "2025/0344": [
+      90,
+      774,
+      93,
+      920
+    ],
+    "2025/0346": [
+      415,
+      2298,
+      419,
+      2389
+    ],
+    "2025/0391": [
+      100,
+      500,
+      99,
+      522
+    ],
+    "2025/0399": [
+      404,
+      1166,
+      404,
+      1186
+    ],
+    "2025/0401": [
+      398,
+      3690,
+      401,
+      3777
+    ],
+    "2025/0403": [
+      15,
+      193,
+      16,
+      201
+    ],
+    "2025/0404": [
+      1116,
+      2019,
+      1170,
+      2324
+    ],
+    "2025/0408": [
+      10,
+      194,
+      10,
+      200
+    ],
+    "2025/0457": [
+      45,
+      617,
+      45,
+      625
+    ],
+    "2025/0460": [
+      10,
+      186,
+      11,
+      193
+    ],
+    "2025/0482": [
+      18,
+      282,
+      17,
+      285
+    ],
+    "2025/0486": [
+      13,
+      212,
+      17,
+      216
+    ],
+    "2025/0501": [
+      401,
+      3943,
+      408,
+      4448
+    ],
+    "2025/0503": [
+      627,
+      1570,
+      632,
+      1852
+    ],
+    "2025/0505": [
+      12,
+      216,
+      14,
+      225
+    ],
+    "2025/0510": [
+      128,
+      1611,
+      126,
+      1678
+    ],
+    "2025/0511": [
+      188,
+      1568,
+      189,
+      1604
+    ],
+    "2025/0512": [
+      462,
+      3191,
+      463,
+      3563
+    ],
+    "2025/0525": [
+      160,
+      754,
+      163,
+      787
+    ],
+    "2025/0544": [
+      39,
+      186,
+      38,
+      192
+    ],
+    "2025/0545": [
+      49,
+      208,
+      50,
+      214
+    ],
+    "2025/0560": [
+      205,
+      2105,
+      215,
+      2213
+    ],
+    "2025/0570": [
+      16,
+      939,
+      17,
+      940
+    ],
+    "2025/0592": [
+      275,
+      3970,
+      278,
+      4491
+    ],
+    "2025/0601": [
+      458,
+      2900,
+      497,
+      2985
+    ],
+    "2025/0602": [
+      1897,
+      3670,
+      2029,
+      3873
+    ],
+    "2025/0603": [
+      204,
+      304,
+      228,
+      328
+    ],
+    "2025/0610": [
+      4256,
+      8174,
+      4596,
+      8585
+    ],
+    "2025/0620": [
+      872,
+      1617,
+      976,
+      1695
+    ],
+    "2025/0621": [
+      1019,
+      1375,
+      1164,
+      1466
+    ],
+    "2025/0622": [
+      201,
+      296,
+      226,
+      309
+    ],
+    "2025/0630": [
+      261,
+      411,
+      285,
+      420
+    ],
+    "2025/0631": [
+      95,
+      148,
+      104,
+      152
+    ],
+    "2025/0633": [
+      208,
+      242,
+      220,
+      257
+    ],
+    "2025/0636": [
+      41,
+      102,
+      46,
+      106
+    ],
+    "2025/0638": [
+      17,
+      102,
+      18,
+      107
+    ],
+    "2025/0640": [
+      721,
+      1291,
+      773,
+      1371
+    ],
+    "2025/0644": [
+      236,
+      340,
+      276,
+      361
+    ],
+    "2025/0645": [
+      182,
+      281,
+      200,
+      303
+    ],
+    "2025/0647": [
+      230,
+      382,
+      250,
+      400
+    ],
+    "2025/0649": [
+      189,
+      300,
+      215,
+      324
+    ],
+    "2025/0660": [
+      838,
+      1079,
+      908,
+      1109
+    ],
+    "2025/0661": [
+      332,
+      528,
+      359,
+      547
+    ],
+    "2025/0662": [
+      231,
+      244,
+      240,
+      247
+    ],
+    "2025/0665": [
+      233,
+      278,
+      250,
+      286
+    ],
+    "2025/0671": [
+      157,
+      786,
+      169,
+      804
+    ],
+    "2025/0675": [
+      169,
+      623,
+      185,
+      653
+    ],
+    "2025/0679": [
+      2233,
+      3600,
+      2509,
+      3811
+    ],
+    "2025/0680": [
+      289,
+      361,
+      313,
+      368
+    ],
+    "2025/0681": [
+      230,
+      273,
+      256,
+      288
+    ],
+    "2025/0685": [
+      81,
+      1407,
+      88,
+      1423
+    ],
+    "2025/0690": [
+      42,
+      143,
+      43,
+      152
+    ],
+    "2025/0696": [
+      11,
+      318,
+      12,
+      328
+    ],
+    "2025/0701": [
+      29,
+      296,
+      32,
+      304
+    ],
+    "2025/0801": [
+      591,
+      3763,
+      616,
+      3942
+    ],
+    "2025/0802": [
+      291,
+      1361,
+      298,
+      1416
+    ],
+    "2025/0806": [
+      23,
+      96,
+      25,
+      99
+    ],
+    "2025/0808": [
+      44,
+      283,
+      43,
+      293
+    ],
+    "2025/0809": [
+      32,
+      186,
+      31,
+      194
+    ],
+    "2025/0810": [
+      195,
+      1563,
+      197,
+      1649
+    ],
+    "2025/0819": [
+      31,
+      378,
+      32,
+      387
+    ],
+    "2025/0828": [
+      5,
+      222,
+      4,
+      242
+    ],
+    "2025/0830": [
+      357,
+      1307,
+      358,
+      1361
+    ],
+    "2025/0840": [
+      114,
+      236,
+      116,
+      240
+    ],
+    "2025/0850": [
+      131,
+      554,
+      132,
+      582
+    ],
+    "2025/0854": [
+      67,
+      484,
+      67,
+      501
+    ],
+    "2025/0855": [
+      198,
+      1501,
+      207,
+      1559
+    ],
+    "2025/0856": [
+      166,
+      618,
+      172,
+      644
+    ],
+    "2025/0858": [
+      45,
+      96,
+      47,
+      101
+    ],
+    "2025/0861": [
+      227,
+      797,
+      232,
+      818
+    ],
+    "2025/0895": [
+      3,
+      82,
+      3,
+      83
+    ],
+    "2025/0899": [
+      162,
+      910,
+      154,
+      924
+    ],
+    "2025/0901": [
+      50,
+      1124,
+      46,
+      1163
+    ],
+    "2025/0905": [
+      1699,
+      8052,
+      1821,
+      8317
+    ],
+    "2025/0930": [
+      64,
+      429,
+      61,
+      501
+    ],
+    "2025/0935": [
+      2,
+      168,
+      2,
+      169
+    ],
+    "2025/0950": [
+      213,
+      1233,
+      205,
+      1255
+    ],
+    "2025/0962": [
+      719,
+      8117,
+      753,
+      8536
+    ],
+    "2025/0963": [
+      37,
+      186,
+      38,
+      191
+    ],
+    "2025/0967": [
+      89,
+      96,
+      98,
+      110
+    ],
+    "2025/0986": [
+      105,
+      608,
+      106,
+      626
+    ],
+    "2025/0991": [
+      0,
+      126,
+      0,
+      129
+    ],
+    "2025/0996": [
+      21,
+      1601,
+      13,
+      1641
+    ],
+    "2025/0998": [
+      1,
+      162,
+      1,
+      176
+    ],
+    "2025/1001": [
+      54,
+      1032,
+      54,
+      1053
+    ],
+    "2025/1035": [
+      258,
+      1685,
+      265,
+      1765
+    ],
+    "2025/1082": [
+      21,
+      326,
+      21,
+      341
+    ],
+    "2025/1083": [
+      11,
+      204,
+      11,
+      211
+    ],
+    "2025/1084": [
+      58,
+      282,
+      56,
+      302
+    ],
+    "2025/1101": [
+      608,
+      5603,
+      614,
+      5856
+    ],
+    "2025/1102": [
+      951,
+      6081,
+      983,
+      6270
+    ],
+    "2025/1105": [
+      68,
+      490,
+      85,
+      511
+    ],
+    "2025/1109": [
+      76,
+      1006,
+      79,
+      1031
+    ],
+    "2025/1144": [
+      0,
+      89,
+      0,
+      95
+    ],
+    "2025/1150": [
+      14,
+      112,
+      14,
+      112
+    ],
+    "2025/1152": [
+      136,
+      535,
+      139,
+      550
+    ],
+    "2025/1160": [
+      9,
+      276,
+      9,
+      285
+    ],
+    "2025/1165": [
+      37,
+      1685,
+      33,
+      1698
+    ],
+    "2025/1169": [
+      33,
+      904,
+      32,
+      1090
+    ],
+    "2025/1170": [
+      62,
+      669,
+      63,
+      704
+    ],
+    "2025/1173": [
+      61,
+      221,
+      66,
+      229
+    ],
+    "2025/1176": [
+      8,
+      249,
+      8,
+      259
+    ],
+    "2025/1224": [
+      625,
+      712,
+      642,
+      714
+    ],
+    "2025/1301": [
+      191,
+      1353,
+      191,
+      1377
+    ],
+    "2025/1310": [
+      30,
+      235,
+      33,
+      244
+    ],
+    "2025/1311": [
+      99,
+      244,
+      99,
+      261
+    ],
+    "2025/1315": [
+      9,
+      249,
+      11,
+      257
+    ],
+    "2025/1316": [
+      29,
+      223,
+      31,
+      230
+    ],
+    "2025/1320": [
+      60,
+      492,
+      69,
+      513
+    ],
+    "2025/1340": [
+      17,
+      276,
+      17,
+      279
+    ],
+    "2025/1350": [
+      24,
+      167,
+      24,
+      173
+    ],
+    "2025/1421": [
+      17,
+      180,
+      18,
+      186
+    ],
+    "2025/1515": [
+      112,
+      724,
+      116,
+      761
+    ],
+    "2025/1520": [
+      20,
+      123,
+      20,
+      127
+    ],
+    "2025/1529": [
+      9,
+      258,
+      9,
+      263
+    ],
+    "2025/1530": [
+      40,
+      726,
+      36,
+      752
+    ],
+    "2025/1550": [
+      208,
+      1312,
+      215,
+      1352
+    ],
+    "2025/1560": [
+      83,
+      332,
+      85,
+      348
+    ],
+    "2025/1601": [
+      106,
+      469,
+      125,
+      485
+    ],
+    "2025/1640": [
+      56,
+      378,
+      57,
+      389
+    ],
+    "2025/1670": [
+      66,
+      512,
+      68,
+      530
+    ],
+    "2025/1701": [
+      1087,
+      1504,
+      1351,
+      1559
+    ],
+    "2025/1702": [
+      619,
+      1257,
+      648,
+      1325
+    ],
+    "2025/1710": [
+      470,
+      769,
+      513,
+      776
+    ],
+    "2025/1712": [
+      474,
+      1306,
+      476,
+      1390
+    ],
+    "2025/1750": [
+      42,
+      309,
+      41,
+      335
+    ],
+    "2025/1801": [
+      3340,
+      3734,
+      3821,
+      4022
+    ],
+    "2025/1802": [
+      5496,
+      5336,
+      5602,
+      5959
+    ],
+    "2025/1805": [
+      88,
+      241,
+      89,
+      261
+    ],
+    "2025/1810": [
+      54,
+      337,
+      57,
+      341
+    ],
+    "2025/1811": [
+      2517,
+      2890,
+      2673,
+      2966
+    ],
+    "2025/1822": [
+      1,
+      104,
+      1,
+      103
+    ],
+    "2025/1825": [
+      246,
+      357,
+      268,
+      390
+    ],
+    "2025/1849": [
+      1,
+      102,
+      1,
+      104
+    ],
+    "2025/1862": [
+      127,
+      372,
+      138,
+      413
+    ],
+    "2025/1889": [
+      72,
+      68,
+      72,
+      70
+    ],
+    "2025/1895": [
+      1475,
+      638,
+      1503,
+      641
+    ],
+    "2025/1896": [
+      1610,
+      678,
+      1634,
+      693
+    ],
+    "2025/1910": [
+      198,
+      736,
+      205,
+      771
+    ],
+    "2025/1980": [
+      63,
+      179,
+      69,
+      190
+    ],
+    "2025/2001": [
+      127,
+      382,
+      129,
+      401
+    ],
+    "2025/2003": [
+      90,
+      506,
+      91,
+      536
+    ],
+    "2025/2005": [
+      392,
+      1237,
+      430,
+      1301
+    ],
+    "2025/2010": [
+      97,
+      635,
+      110,
+      656
+    ],
+    "2025/2091": [
+      178,
+      351,
+      193,
+      387
+    ],
+    "2025/2101": [
+      479,
+      840,
+      510,
+      876
+    ],
+    "2025/2102": [
+      108,
+      502,
+      112,
+      537
+    ],
+    "2025/2130": [
+      44,
+      191,
+      50,
+      196
+    ],
+    "2025/2150": [
+      37,
+      249,
+      40,
+      255
+    ],
+    "2025/2151": [
+      133,
+      204,
+      137,
+      215
+    ],
+    "2025/2152": [
+      1817,
+      1336,
+      1839,
+      1398
+    ],
+    "2025/2181": [
+      161,
+      369,
+      169,
+      395
+    ],
+    "2025/2210": [
+      1963,
+      13575,
+      2012,
+      14545
+    ],
+    "2025/2604": [
+      93,
+      263,
+      105,
+      278
+    ],
+    "2025/2606": [
+      18,
+      72,
+      18,
+      76
+    ],
+    "2025/2610": [
+      98,
+      242,
+      132,
+      250
+    ],
+    "2025/2805": [
+      131,
+      280,
+      175,
+      296
+    ],
+    "2025/2810": [
+      21,
+      77,
+      25,
+      80
+    ],
+    "2025/2892": [
+      49,
+      119,
+      66,
+      122
+    ],
+    "2025/3414": [
+      83,
+      184,
+      92,
+      188
+    ],
+    "2025/3502": [
+      308,
+      294,
+      503,
+      447
+    ],
+    "2025/3566": [
+      871,
+      1653,
+      1384,
+      1959
+    ],
+    "2025/3703": [
+      67,
+      149,
+      80,
+      154
+    ],
+    "2025/3806": [
+      158,
+      384,
+      174,
+      400
+    ],
+    "2025/3820": [
+      35,
+      66,
+      40,
+      66
+    ],
+    "2025/4102": [
+      85,
+      259,
+      102,
+      263
+    ],
+    "2025/4204": [
+      107,
+      180,
+      125,
+      195
+    ],
+    "2025/4352": [
+      18,
+      48,
+      22,
+      51
+    ],
+    "2025/4607": [
+      39,
+      91,
+      44,
+      108
+    ],
+    "2025/4701": [
+      22,
+      143,
+      28,
+      164
+    ],
+    "2025/4742": [
+      43,
+      154,
+      72,
+      174
+    ],
+    "2025/4749": [
+      858,
+      928,
+      1157,
+      1509
+    ],
+    "2025/5210": [
+      44,
+      110,
+      45,
+      112
+    ],
+    "2025/5306": [
+      74,
+      132,
+      101,
+      154
+    ],
+    "2025/5334": [
+      110,
+      169,
+      121,
+      175
+    ],
+    "2025/5352": [
+      15,
+      58,
+      20,
+      61
+    ],
+    "2025/5378": [
+      51,
+      173,
+      64,
+      179
+    ],
+    "2025/5426": [
+      46,
+      63,
+      50,
+      66
+    ],
+    "2025/5703": [
+      168,
+      435,
+      239,
+      528
+    ],
+    "2025/5716": [
+      64,
+      224,
+      82,
+      274
+    ],
+    "2025/5801": [
+      296,
+      726,
+      352,
+      763
+    ],
+    "2025/5803": [
+      158,
+      341,
+      202,
+      356
+    ],
+    "2025/5823": [
+      24,
+      77,
+      28,
+      87
+    ],
+    "2025/6901": [
+      173,
+      208,
+      304,
+      210
+    ],
+    "2025/6904": [
+      36,
+      83,
+      41,
+      85
+    ],
+    "2025/6907": [
+      275,
+      545,
+      489,
+      569
+    ],
+    "2025/6910": [
+      43,
+      49,
+      45,
+      51
+    ],
+    "2025/6912": [
+      85,
+      151,
+      140,
+      152
+    ],
+    "2025/6914": [
+      92,
+      364,
+      98,
+      385
+    ],
+    "2025/7404": [
+      118,
+      327,
+      186,
+      366
+    ],
+    "2025/7407": [
+      21,
+      87,
+      26,
+      94
+    ],
+    "2025/7408": [
+      573,
+      766,
+      916,
+      914
+    ],
+    "2025/8602": [
+      41,
+      176,
+      58,
+      180
+    ],
+    "2025/8801": [
+      10,
+      86,
+      10,
+      91
+    ],
+    "2025/8852": [
+      363,
+      940,
+      505,
+      968
+    ],
+    "2025/WFIRE": [
+      5138,
+      4455,
+      5295,
+      4731
+    ],
+    "2026/ALL": [
+      168726,
+      175591,
+      155560,
+      139157
+    ],
+    "2026/0006": [
+      9,
+      172,
+      9,
+      116
+    ],
+    "2026/0007": [
+      2861,
+      1428,
+      2790,
+      1310
+    ],
+    "2026/0018": [
+      261,
+      403,
+      251,
+      287
+    ],
+    "2026/0020": [
+      21,
+      47,
+      21,
+      34
+    ],
+    "2026/0025": [
+      1994,
+      1014,
+      1946,
+      950
+    ],
+    "2026/0028": [
+      127,
+      448,
+      119,
+      290
+    ],
+    "2026/0060": [
+      210,
+      163,
+      197,
+      154
+    ],
+    "2026/0080": [
+      1089,
+      1094,
+      1017,
+      895
+    ],
+    "2026/0081": [
+      833,
+      542,
+      790,
+      461
+    ],
+    "2026/0083": [
+      1884,
+      1126,
+      1780,
+      1016
+    ],
+    "2026/0085": [
+      796,
+      444,
+      756,
+      374
+    ],
+    "2026/0086": [
+      307,
+      329,
+      278,
+      280
+    ],
+    "2026/0089": [
+      527,
+      1314,
+      514,
+      1113
+    ],
+    "2026/0101": [
+      1187,
+      1060,
+      1145,
+      894
+    ],
+    "2026/0102": [
+      212,
+      172,
+      203,
+      152
+    ],
+    "2026/0105": [
+      804,
+      929,
+      804,
+      840
+    ],
+    "2026/0107": [
+      148,
+      156,
+      147,
+      114
+    ],
+    "2026/0110": [
+      187,
+      312,
+      178,
+      193
+    ],
+    "2026/0130": [
+      144,
+      263,
+      121,
+      191
+    ],
+    "2026/0132": [
+      705,
+      839,
+      642,
+      675
+    ],
+    "2026/0150": [
+      13,
+      32,
+      12,
+      27
+    ],
+    "2026/0180": [
+      1615,
+      1425,
+      1524,
+      1357
+    ],
+    "2026/0185": [
+      2657,
+      2023,
+      2477,
+      1888
+    ],
+    "2026/0186": [
+      63,
+      86,
+      57,
+      74
+    ],
+    "2026/0188": [
+      31,
+      71,
+      31,
+      57
+    ],
+    "2026/0193": [
+      40,
+      64,
+      33,
+      59
+    ],
+    "2026/0201": [
+      1239,
+      2318,
+      1173,
+      1665
+    ],
+    "2026/0203": [
+      597,
+      611,
+      569,
+      498
+    ],
+    "2026/0260": [
+      77,
+      207,
+      72,
+      137
+    ],
+    "2026/0301": [
+      5136,
+      8613,
+      4736,
+      6769
+    ],
+    "2026/0303": [
+      5962,
+      5758,
+      5685,
+      4618
+    ],
+    "2026/0305": [
+      83,
+      159,
+      78,
+      133
+    ],
+    "2026/0306": [
+      54,
+      151,
+      54,
+      102
+    ],
+    "2026/0308": [
+      32,
+      89,
+      30,
+      62
+    ],
+    "2026/0318": [
+      302,
+      573,
+      287,
+      431
+    ],
+    "2026/0326": [
+      50,
+      107,
+      47,
+      78
+    ],
+    "2026/0340": [
+      389,
+      1500,
+      349,
+      999
+    ],
+    "2026/0341": [
+      183,
+      579,
+      175,
+      424
+    ],
+    "2026/0342": [
+      40,
+      151,
+      36,
+      95
+    ],
+    "2026/0343": [
+      2149,
+      5235,
+      2044,
+      3525
+    ],
+    "2026/0344": [
+      64,
+      281,
+      54,
+      173
+    ],
+    "2026/0346": [
+      764,
+      1379,
+      724,
+      970
+    ],
+    "2026/0391": [
+      180,
+      295,
+      174,
+      222
+    ],
+    "2026/0399": [
+      673,
+      377,
+      652,
+      349
+    ],
+    "2026/0401": [
+      580,
+      1241,
+      552,
+      988
+    ],
+    "2026/0403": [
+      19,
+      99,
+      16,
+      86
+    ],
+    "2026/0404": [
+      1827,
+      1033,
+      1748,
+      846
+    ],
+    "2026/0408": [
+      8,
+      85,
+      6,
+      63
+    ],
+    "2026/0457": [
+      2,
+      217,
+      0,
+      189
+    ],
+    "2026/0460": [
+      3,
+      75,
+      1,
+      62
+    ],
+    "2026/0482": [
+      13,
+      83,
+      13,
+      72
+    ],
+    "2026/0486": [
+      30,
+      76,
+      25,
+      70
+    ],
+    "2026/0501": [
+      775,
+      1757,
+      742,
+      1111
+    ],
+    "2026/0503": [
+      875,
+      724,
+      859,
+      589
+    ],
+    "2026/0505": [
+      26,
+      90,
+      22,
+      68
+    ],
+    "2026/0510": [
+      400,
+      610,
+      389,
+      435
+    ],
+    "2026/0511": [
+      447,
+      544,
+      433,
+      397
+    ],
+    "2026/0512": [
+      3,
+      611,
+      1,
+      348
+    ],
+    "2026/0525": [
+      231,
+      276,
+      227,
+      225
+    ],
+    "2026/0544": [
+      81,
+      53,
+      79,
+      45
+    ],
+    "2026/0545": [
+      66,
+      102,
+      62,
+      78
+    ],
+    "2026/0560": [
+      501,
+      720,
+      475,
+      501
+    ],
+    "2026/0570": [
+      66,
+      563,
+      64,
+      335
+    ],
+    "2026/0592": [
+      1665,
+      1296,
+      1650,
+      887
+    ],
+    "2026/0601": [
+      1168,
+      1337,
+      1102,
+      1208
+    ],
+    "2026/0602": [
+      2883,
+      3404,
+      2721,
+      3130
+    ],
+    "2026/0603": [
+      378,
+      289,
+      347,
+      256
+    ],
+    "2026/0610": [
+      8864,
+      7101,
+      8355,
+      6556
+    ],
+    "2026/0620": [
+      1586,
+      1378,
+      1464,
+      1261
+    ],
+    "2026/0621": [
+      1966,
+      1448,
+      1802,
+      1341
+    ],
+    "2026/0622": [
+      409,
+      318,
+      379,
+      301
+    ],
+    "2026/0630": [
+      445,
+      352,
+      418,
+      337
+    ],
+    "2026/0631": [
+      155,
+      100,
+      142,
+      97
+    ],
+    "2026/0633": [
+      336,
+      217,
+      313,
+      201
+    ],
+    "2026/0636": [
+      79,
+      79,
+      74,
+      68
+    ],
+    "2026/0638": [
+      62,
+      48,
+      61,
+      43
+    ],
+    "2026/0640": [
+      1134,
+      1180,
+      1066,
+      1082
+    ],
+    "2026/0644": [
+      464,
+      327,
+      414,
+      297
+    ],
+    "2026/0645": [
+      400,
+      305,
+      364,
+      275
+    ],
+    "2026/0647": [
+      434,
+      336,
+      406,
+      318
+    ],
+    "2026/0649": [
+      334,
+      291,
+      304,
+      263
+    ],
+    "2026/0660": [
+      1417,
+      1027,
+      1336,
+      979
+    ],
+    "2026/0661": [
+      597,
+      430,
+      561,
+      400
+    ],
+    "2026/0662": [
+      287,
+      223,
+      280,
+      217
+    ],
+    "2026/0665": [
+      347,
+      236,
+      329,
+      224
+    ],
+    "2026/0671": [
+      312,
+      479,
+      282,
+      395
+    ],
+    "2026/0675": [
+      538,
+      338,
+      499,
+      299
+    ],
+    "2026/0679": [
+      4515,
+      3384,
+      4157,
+      3094
+    ],
+    "2026/0680": [
+      386,
+      323,
+      356,
+      313
+    ],
+    "2026/0681": [
+      375,
+      268,
+      342,
+      242
+    ],
+    "2026/0685": [
+      65,
+      259,
+      56,
+      243
+    ],
+    "2026/0690": [
+      99,
+      98,
+      93,
+      79
+    ],
+    "2026/0696": [
+      185,
+      158,
+      184,
+      146
+    ],
+    "2026/0701": [
+      101,
+      120,
+      86,
+      104
+    ],
+    "2026/0801": [
+      2467,
+      2049,
+      2403,
+      1624
+    ],
+    "2026/0802": [
+      879,
+      896,
+      860,
+      666
+    ],
+    "2026/0806": [
+      85,
+      77,
+      84,
+      67
+    ],
+    "2026/0808": [
+      57,
+      128,
+      55,
+      99
+    ],
+    "2026/0809": [
+      54,
+      102,
+      52,
+      56
+    ],
+    "2026/0810": [
+      216,
+      590,
+      206,
+      381
+    ],
+    "2026/0819": [
+      42,
+      277,
+      39,
+      130
+    ],
+    "2026/0828": [
+      32,
+      160,
+      28,
+      132
+    ],
+    "2026/0830": [
+      1049,
+      664,
+      1038,
+      508
+    ],
+    "2026/0840": [
+      203,
+      112,
+      201,
+      105
+    ],
+    "2026/0850": [
+      487,
+      317,
+      482,
+      269
+    ],
+    "2026/0854": [
+      423,
+      304,
+      417,
+      234
+    ],
+    "2026/0855": [
+      468,
+      818,
+      448,
+      626
+    ],
+    "2026/0856": [
+      354,
+      394,
+      338,
+      310
+    ],
+    "2026/0858": [
+      80,
+      58,
+      77,
+      54
+    ],
+    "2026/0861": [
+      981,
+      823,
+      972,
+      758
+    ],
+    "2026/0895": [
+      3,
+      24,
+      3,
+      20
+    ],
+    "2026/0899": [
+      1048,
+      346,
+      1040,
+      324
+    ],
+    "2026/0901": [
+      404,
+      489,
+      358,
+      433
+    ],
+    "2026/0905": [
+      3641,
+      3543,
+      3365,
+      2973
+    ],
+    "2026/0930": [
+      70,
+      203,
+      70,
+      143
+    ],
+    "2026/0935": [
+      26,
+      93,
+      26,
+      87
+    ],
+    "2026/0950": [
+      433,
+      425,
+      423,
+      348
+    ],
+    "2026/0962": [
+      2677,
+      3117,
+      2312,
+      2655
+    ],
+    "2026/0963": [
+      125,
+      85,
+      119,
+      71
+    ],
+    "2026/0967": [
+      108,
+      80,
+      99,
+      72
+    ],
+    "2026/0986": [
+      333,
+      268,
+      302,
+      231
+    ],
+    "2026/0991": [
+      2,
+      168,
+      0,
+      26
+    ],
+    "2026/0996": [
+      411,
+      990,
+      382,
+      966
+    ],
+    "2026/0998": [
+      14,
+      88,
+      14,
+      63
+    ],
+    "2026/1001": [
+      90,
+      199,
+      85,
+      162
+    ],
+    "2026/1035": [
+      338,
+      555,
+      310,
+      410
+    ],
+    "2026/1082": [
+      35,
+      69,
+      32,
+      51
+    ],
+    "2026/1083": [
+      24,
+      71,
+      23,
+      51
+    ],
+    "2026/1084": [
+      33,
+      100,
+      30,
+      70
+    ],
+    "2026/1101": [
+      1404,
+      2306,
+      1357,
+      1759
+    ],
+    "2026/1102": [
+      1833,
+      1802,
+      1738,
+      1366
+    ],
+    "2026/1105": [
+      193,
+      214,
+      178,
+      173
+    ],
+    "2026/1109": [
+      94,
+      183,
+      88,
+      144
+    ],
+    "2026/1144": [
+      6,
+      74,
+      5,
+      69
+    ],
+    "2026/1150": [
+      13,
+      63,
+      13,
+      51
+    ],
+    "2026/1152": [
+      256,
+      288,
+      252,
+      258
+    ],
+    "2026/1160": [
+      38,
+      93,
+      38,
+      47
+    ],
+    "2026/1165": [
+      181,
+      351,
+      170,
+      276
+    ],
+    "2026/1169": [
+      4,
+      268,
+      0,
+      126
+    ],
+    "2026/1170": [
+      194,
+      211,
+      184,
+      153
+    ],
+    "2026/1173": [
+      151,
+      138,
+      147,
+      106
+    ],
+    "2026/1176": [
+      6,
+      46,
+      6,
+      27
+    ],
+    "2026/1224": [
+      830,
+      682,
+      813,
+      639
+    ],
+    "2026/1301": [
+      251,
+      597,
+      241,
+      395
+    ],
+    "2026/1310": [
+      81,
+      120,
+      77,
+      107
+    ],
+    "2026/1311": [
+      149,
+      115,
+      146,
+      92
+    ],
+    "2026/1315": [
+      14,
+      86,
+      9,
+      59
+    ],
+    "2026/1316": [
+      136,
+      96,
+      135,
+      86
+    ],
+    "2026/1320": [
+      123,
+      229,
+      112,
+      178
+    ],
+    "2026/1340": [
+      198,
+      95,
+      186,
+      77
+    ],
+    "2026/1350": [
+      18,
+      69,
+      17,
+      53
+    ],
+    "2026/1421": [
+      77,
+      100,
+      75,
+      95
+    ],
+    "2026/1515": [
+      194,
+      321,
+      186,
+      227
+    ],
+    "2026/1520": [
+      25,
+      57,
+      25,
+      49
+    ],
+    "2026/1529": [
+      50,
+      66,
+      47,
+      47
+    ],
+    "2026/1530": [
+      104,
+      185,
+      100,
+      137
+    ],
+    "2026/1550": [
+      830,
+      479,
+      810,
+      396
+    ],
+    "2026/1560": [
+      217,
+      82,
+      204,
+      67
+    ],
+    "2026/1601": [
+      205,
+      339,
+      190,
+      268
+    ],
+    "2026/1640": [
+      137,
+      201,
+      132,
+      142
+    ],
+    "2026/1670": [
+      127,
+      305,
+      120,
+      211
+    ],
+    "2026/1701": [
+      1966,
+      1075,
+      1456,
+      862
+    ],
+    "2026/1702": [
+      943,
+      800,
+      913,
+      699
+    ],
+    "2026/1710": [
+      682,
+      572,
+      625,
+      536
+    ],
+    "2026/1712": [
+      459,
+      831,
+      435,
+      652
+    ],
+    "2026/1750": [
+      71,
+      143,
+      67,
+      97
+    ],
+    "2026/1801": [
+      5053,
+      4374,
+      2676,
+      3590
+    ],
+    "2026/1802": [
+      3257,
+      6013,
+      3103,
+      5163
+    ],
+    "2026/1805": [
+      135,
+      140,
+      130,
+      106
+    ],
+    "2026/1810": [
+      52,
+      321,
+      42,
+      291
+    ],
+    "2026/1811": [
+      3543,
+      2825,
+      2747,
+      2376
+    ],
+    "2026/1822": [
+      43,
+      71,
+      40,
+      46
+    ],
+    "2026/1825": [
+      400,
+      355,
+      370,
+      294
+    ],
+    "2026/1849": [
+      7,
+      93,
+      7,
+      38
+    ],
+    "2026/1862": [
+      300,
+      338,
+      290,
+      282
+    ],
+    "2026/1889": [
+      71,
+      55,
+      68,
+      45
+    ],
+    "2026/1895": [
+      2284,
+      877,
+      2177,
+      757
+    ],
+    "2026/1896": [
+      4270,
+      955,
+      4222,
+      841
+    ],
+    "2026/1910": [
+      282,
+      544,
+      272,
+      441
+    ],
+    "2026/1980": [
+      131,
+      144,
+      124,
+      125
+    ],
+    "2026/2001": [
+      210,
+      246,
+      208,
+      202
+    ],
+    "2026/2003": [
+      90,
+      306,
+      88,
+      256
+    ],
+    "2026/2005": [
+      836,
+      705,
+      785,
+      602
+    ],
+    "2026/2010": [
+      179,
+      357,
+      164,
+      309
+    ],
+    "2026/2091": [
+      426,
+      295,
+      395,
+      265
+    ],
+    "2026/2101": [
+      776,
+      544,
+      718,
+      436
+    ],
+    "2026/2102": [
+      234,
+      228,
+      222,
+      189
+    ],
+    "2026/2130": [
+      86,
+      112,
+      82,
+      86
+    ],
+    "2026/2150": [
+      110,
+      92,
+      106,
+      75
+    ],
+    "2026/2151": [
+      241,
+      162,
+      230,
+      151
+    ],
+    "2026/2152": [
+      2188,
+      1454,
+      2167,
+      1355
+    ],
+    "2026/2181": [
+      273,
+      264,
+      262,
+      228
+    ],
+    "2026/2210": [
+      4762,
+      5491,
+      4577,
+      3897
+    ],
+    "2026/2604": [
+      282,
+      221,
+      263,
+      173
+    ],
+    "2026/2606": [
+      51,
+      56,
+      51,
+      43
+    ],
+    "2026/2610": [
+      217,
+      165,
+      175,
+      150
+    ],
+    "2026/2805": [
+      397,
+      240,
+      344,
+      214
+    ],
+    "2026/2810": [
+      106,
+      89,
+      101,
+      78
+    ],
+    "2026/2892": [
+      96,
+      79,
+      78,
+      68
+    ],
+    "2026/3414": [
+      206,
+      143,
+      189,
+      122
+    ],
+    "2026/3502": [
+      926,
+      523,
+      701,
+      366
+    ],
+    "2026/3566": [
+      2158,
+      2066,
+      1982,
+      1869
+    ],
+    "2026/3703": [
+      137,
+      98,
+      122,
+      84
+    ],
+    "2026/3806": [
+      483,
+      289,
+      457,
+      249
+    ],
+    "2026/3820": [
+      133,
+      41,
+      125,
+      40
+    ],
+    "2026/4102": [
+      288,
+      194,
+      254,
+      175
+    ],
+    "2026/4204": [
+      236,
+      164,
+      221,
+      147
+    ],
+    "2026/4352": [
+      74,
+      56,
+      69,
+      48
+    ],
+    "2026/4607": [
+      76,
+      89,
+      68,
+      68
+    ],
+    "2026/4701": [
+      210,
+      167,
+      203,
+      141
+    ],
+    "2026/4742": [
+      154,
+      137,
+      129,
+      113
+    ],
+    "2026/4749": [
+      1917,
+      1557,
+      1651,
+      970
+    ],
+    "2026/5210": [
+      91,
+      81,
+      90,
+      74
+    ],
+    "2026/5306": [
+      188,
+      157,
+      166,
+      132
+    ],
+    "2026/5334": [
+      264,
+      127,
+      248,
+      120
+    ],
+    "2026/5352": [
+      68,
+      41,
+      66,
+      28
+    ],
+    "2026/5378": [
+      225,
+      147,
+      199,
+      134
+    ],
+    "2026/5426": [
+      57,
+      37,
+      43,
+      29
+    ],
+    "2026/5703": [
+      454,
+      457,
+      368,
+      376
+    ],
+    "2026/5716": [
+      142,
+      235,
+      124,
+      161
+    ],
+    "2026/5801": [
+      902,
+      507,
+      798,
+      468
+    ],
+    "2026/5803": [
+      525,
+      302,
+      441,
+      241
+    ],
+    "2026/5823": [
+      87,
+      79,
+      80,
+      56
+    ],
+    "2026/6901": [
+      396,
+      173,
+      245,
+      170
+    ],
+    "2026/6904": [
+      127,
+      60,
+      116,
+      58
+    ],
+    "2026/6907": [
+      746,
+      504,
+      557,
+      453
+    ],
+    "2026/6910": [
+      68,
+      42,
+      64,
+      27
+    ],
+    "2026/6912": [
+      207,
+      110,
+      152,
+      102
+    ],
+    "2026/6914": [
+      395,
+      261,
+      379,
+      234
+    ],
+    "2026/7404": [
+      299,
+      400,
+      246,
+      336
+    ],
+    "2026/7407": [
+      83,
+      90,
+      78,
+      84
+    ],
+    "2026/7408": [
+      1348,
+      975,
+      1172,
+      879
+    ],
+    "2026/8602": [
+      166,
+      185,
+      141,
+      158
+    ],
+    "2026/8801": [
+      24,
+      76,
+      23,
+      65
+    ],
+    "2026/8852": [
+      1228,
+      681,
+      1045,
+      614
+    ],
+    "2026/WFIRE": [
+      7505,
+      4943,
+      7341,
+      4828
+    ]
+  }
+}
