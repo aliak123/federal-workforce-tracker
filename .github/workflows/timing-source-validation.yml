@@ -1,0 +1,37 @@
+name: Raw timing-source validation
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "timing_review/**"
+      - ".github/workflows/timing-source-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  timing-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download fixed archived personnel-action source
+        run: >-
+          curl --fail --location --retry 3
+          https://github.com/aliak123/opm_employment_2024-2026/releases/download/v2/flows_2024_2026.zip
+          --output flows_2024_2026.zip
+      - name: Reproduce timing analysis
+        run: >-
+          python timing_review/timing_review.py flows_2024_2026.zip
+          | tee timing-review-output.txt
+      - name: Compare with reference output
+        run: diff -u timing_review/example_output.txt timing-review-output.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: raw-timing-validation
+          path: timing-review-output.txt
+          retention-days: 30
