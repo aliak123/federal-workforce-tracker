@@ -1,0 +1,36 @@
+name: Tracker validation
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "reproduce/**"
+      - "data/**"
+      - ".github/workflows/tracker-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: reproduce/requirements.txt
+      - run: python -m pip install -r reproduce/requirements.txt
+      - run: python reproduce/scripts/analysis2.py
+      - run: python reproduce/scripts/build_dash_data.py
+      - run: python reproduce/scripts/figures2.py
+      - run: python reproduce/scripts/verify_release.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: archived-release-validation
+          path: reproduce/out2/
+          retention-days: 30
