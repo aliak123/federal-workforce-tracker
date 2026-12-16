@@ -1,7 +1,7 @@
 # Which staffing signals depend on the date we count?
 
 **A reproducibility check for Federal Workforce Recovery Tracker v1.2.1.**
-This is a new, retrospective implementation of the timing comparison, not the original tracker code, an outside review, or a replication with independent source data. It was prepared with AI-assisted development and recomputes results from the archived monthly OPM personnel-action records. The statistics describe OPM-covered actions, not individuals, vacancies, staffing needs or lost skills.
+This is a new, retrospective implementation of the timing comparison, not the original tracker code, an outside review, or a replication with independent source data. It recomputes results from the archived monthly OPM personnel-action records. The statistics describe OPM-covered actions, not individuals, vacancies, staffing needs or lost skills.
 
 ## Run locally
 

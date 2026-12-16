@@ -1,6 +1,6 @@
 # Reproduce the original report-month analysis
 
-This folder restores the report-month analytical pipeline and aggregate inputs from the earlier version 1.2 repository archive. The original analytical expressions are retained. Local file paths, input verification and execution instructions were updated with AI-assisted development; the supplied aggregates remain unchanged. The separate [timing review](../timing_review/) is a retrospective implementation of the version 1.2.1 timing comparison, not the original production script or an independent expert review.
+This folder restores the report-month analytical pipeline and aggregate inputs from the earlier version 1.2 repository archive. The original analytical expressions are retained. Local file paths, input verification and execution instructions were updated for public reproducibility; the supplied aggregates remain unchanged. The separate [timing review](../timing_review/) is a retrospective implementation of the version 1.2.1 timing comparison, not the original production script or an independent expert review.
 
 ## Quick start: reproduce the eight published report-month CSVs
 
